@@ -1,0 +1,7723 @@
+[
+  {
+    "id": "1password",
+    "title": "1Password",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://1password.com",
+    "route": {
+      "light": "/library/1password-light.svg",
+      "dark": "/library/1password-dark.svg"
+    }
+  },
+  {
+    "id": "abacatepay",
+    "title": "AbacatePay",
+    "categories": [
+      "Payment"
+    ],
+    "url": "https://abacatepay.com",
+    "route": "/library/abacatepay.svg",
+    "wordmark": "/library/abacatepay-wordmark.svg"
+  },
+  {
+    "id": "acrobat-reader",
+    "title": "Acrobat Reader",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design"
+    ],
+    "url": "https://www.adobe.com/acrobat/pdf-reader.html",
+    "route": "/library/acrobat-reader.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "acrobat-reader-2",
+    "title": "Acrobat Reader",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design"
+    ],
+    "url": "https://www.adobe.com/acrobat/pdf-reader.html",
+    "route": "/library/reader_appicon_64_grayscale.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "acrobat-scan",
+    "title": "Acrobat Scan",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Entertainment"
+    ],
+    "url": "https://www.adobe.com/acrobat/mobile/acrobat-scan.html",
+    "route": "/library/acrobat-scan.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "adobe",
+    "title": "Adobe",
+    "categories": [
+      "Adobe",
+      "Design",
+      "Platform"
+    ],
+    "url": "https://www.adobe.com/",
+    "route": "/library/adobe.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "adobe-aero",
+    "title": "Adobe Aero",
+    "categories": [
+      "Adobe",
+      "Design",
+      "Software",
+      "Entertainment"
+    ],
+    "url": "https://www.adobe.com/products/aero",
+    "route": "/library/aero.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "adobe-fonts",
+    "title": "Adobe Fonts",
+    "categories": [
+      "Adobe",
+      "Design",
+      "Software"
+    ],
+    "url": "https://fonts.adobe.com",
+    "route": "/library/fonts.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "adobe-sign",
+    "title": "Adobe Sign",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Platform",
+      "Communications"
+    ],
+    "url": "https://www.adobe.com/sign",
+    "route": "/library/adobe-sign.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "adobe-stock",
+    "title": "Adobe Stock",
+    "categories": [
+      "Adobe",
+      "Design",
+      "Marketplace"
+    ],
+    "url": "https://stock.adobe.com",
+    "route": "/library/stock.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "affinity",
+    "title": "Affinity",
+    "categories": [
+      "Design",
+      "Software"
+    ],
+    "url": "https://www.affinity.studio/",
+    "route": "/library/affinity.svg"
+  },
+  {
+    "id": "affinity-designer",
+    "title": "Affinity Designer",
+    "categories": [
+      "Design"
+    ],
+    "url": "https://affinity.serif.com/en-us/designer/",
+    "route": "/library/affinity_designer.svg"
+  },
+  {
+    "id": "affinity-photo",
+    "title": "Affinity Photo",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://affinity.serif.com/en-us/photo/",
+    "route": "/library/affinity_photo.svg"
+  },
+  {
+    "id": "affinity-publisher",
+    "title": "Affinity Publisher",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://affinity.serif.com/en-us/publisher/",
+    "route": "/library/affinity_publisher.svg"
+  },
+  {
+    "id": "after-effects",
+    "title": "After Effects",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design",
+      "Entertainment"
+    ],
+    "url": "https://www.adobe.com/products/aftereffects",
+    "route": "/library/after-effects.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "ahooks",
+    "title": "ahooks",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://ahooks.js.org/",
+    "route": "/library/ahooks.svg",
+    "wordmark": {
+      "light": "/library/ahooks-wordmark-light.svg",
+      "dark": "/library/ahooks-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "ahrefs",
+    "title": "Ahrefs",
+    "categories": [
+      "Platform"
+    ],
+    "url": "https://ahrefs.com/",
+    "route": "/library/ahrefs.svg",
+    "wordmark": {
+      "light": "/library/ahrefs-wordmark-light.svg",
+      "dark": "/library/ahrefs-wordmark-dark.svg"
+    },
+    "brandUrl": "https://ahrefs.com/logo"
+  },
+  {
+    "id": "airbnb",
+    "title": "Airbnb",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.airbnb.com",
+    "route": "/library/airbnb.svg",
+    "wordmark": "/library/airbnb-wordmark.svg"
+  },
+  {
+    "id": "alacritty",
+    "title": "Alacritty",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://alacritty.org",
+    "route": "/library/alacritty.svg"
+  },
+  {
+    "id": "algolia",
+    "title": "Algolia",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://www.algolia.com/",
+    "route": "/library/algolia.svg"
+  },
+  {
+    "id": "algorand",
+    "title": "Algorand",
+    "categories": [
+      "Crypto"
+    ],
+    "url": "https://algorand.org/",
+    "route": "/library/algorand.svg"
+  },
+  {
+    "id": "aliexpress",
+    "title": "Aliexpress",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://aliexpress.com/",
+    "route": "/library/aliexpress-icon.svg",
+    "wordmark": "/library/aliexpress-logo.svg"
+  },
+  {
+    "id": "amazon-q",
+    "title": "Amazon Q",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://aws.amazon.com/q",
+    "route": "/library/amazon-q.svg"
+  },
+  {
+    "id": "amazon-web-services",
+    "title": "Amazon Web Services",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://aws.amazon.com/",
+    "route": {
+      "light": "/library/aws_light.svg",
+      "dark": "/library/aws_dark.svg"
+    }
+  },
+  {
+    "id": "amp",
+    "title": "AMP",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://amp.dev/",
+    "route": "/library/amp.svg"
+  },
+  {
+    "id": "android",
+    "title": "Android",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.android.com/",
+    "route": "/library/android-icon.svg"
+  },
+  {
+    "id": "angular",
+    "title": "Angular",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://angular.dev/",
+    "route": "/library/angular.svg",
+    "brandUrl": "https://angular.dev/press-kit"
+  },
+  {
+    "id": "animate",
+    "title": "Animate",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design"
+    ],
+    "url": "https://www.adobe.com/products/animate",
+    "route": "/library/animate.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "ant-design",
+    "title": "Ant Design",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://ant.design/",
+    "route": "/library/ant-design-dark-theme.svg"
+  },
+  {
+    "id": "anthropic",
+    "title": "Anthropic",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://www.anthropic.com/",
+    "route": {
+      "light": "/library/anthropic_black.svg",
+      "dark": "/library/anthropic_white.svg"
+    },
+    "wordmark": {
+      "light": "/library/anthropic_black_wordmark.svg",
+      "dark": "/library/anthropic_white_wordmark.svg"
+    }
+  },
+  {
+    "id": "apache-kafka",
+    "title": "Apache Kafka",
+    "categories": [
+      "Analytics"
+    ],
+    "url": "https://kafka.apache.org/",
+    "route": {
+      "light": "/library/apache-kafka-light.svg",
+      "dark": "/library/apache-kafka-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/apache-kafka-wordmark-light.svg",
+      "dark": "/library/apache-kafka-wordmark-dark.svg"
+    },
+    "brandUrl": "https://kafka.apache.org/brand"
+  },
+  {
+    "id": "apidog",
+    "title": "Apidog",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://apidog.com/",
+    "route": "/library/apidog.svg"
+  },
+  {
+    "id": "apollo-io",
+    "title": "Apollo.io",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.apollo.io/",
+    "route": "/library/apollo-io.svg"
+  },
+  {
+    "id": "app-store",
+    "title": "App Store",
+    "categories": [
+      "Marketplace",
+      "Software",
+      "Platform"
+    ],
+    "url": "https://www.apple.com/app-store/",
+    "route": "/library/appstore.svg"
+  },
+  {
+    "id": "apple",
+    "title": "Apple",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.apple.com",
+    "route": {
+      "light": "/library/apple.svg",
+      "dark": "/library/apple_dark.svg"
+    }
+  },
+  {
+    "id": "apple-music",
+    "title": "Apple Music",
+    "categories": [
+      "Music"
+    ],
+    "url": "https://music.apple.com/",
+    "route": "/library/apple-music-icon.svg",
+    "wordmark": {
+      "light": "/library/apple-music-wordmark-light.svg",
+      "dark": "/library/apple-music-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "appwrite",
+    "title": "Appwrite",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://appwrite.io/",
+    "route": "/library/appwrite.svg"
+  },
+  {
+    "id": "arc",
+    "title": "Arc",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://arc.dev",
+    "route": {
+      "light": "/library/arc.svg",
+      "dark": "/library/arc_dark.svg"
+    }
+  },
+  {
+    "id": "arc-2",
+    "title": "Arc",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://arc.tech",
+    "route": {
+      "light": "/library/arc_fintech_light.svg",
+      "dark": "/library/arc_fintech_dark.svg"
+    }
+  },
+  {
+    "id": "arc-3",
+    "title": "Arc",
+    "categories": [
+      "Browser"
+    ],
+    "url": "https://arc.net/",
+    "route": "/library/arc_browser.svg"
+  },
+  {
+    "id": "ark-ui",
+    "title": "Ark UI",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://ark-ui.com/",
+    "route": "/library/ark-ui.svg"
+  },
+  {
+    "id": "asana",
+    "title": "Asana",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://asana.com",
+    "route": "/library/asana-logo.svg",
+    "wordmark": {
+      "light": "/library/asana-wordmark-light.svg",
+      "dark": "/library/asana-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "astro",
+    "title": "Astro",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://astro.build",
+    "route": {
+      "light": "/library/astro-icon-light.svg",
+      "dark": "/library/astro-icon-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/astro-wordmark-light.svg",
+      "dark": "/library/astro-wordmark-dark.svg"
+    },
+    "brandUrl": "https://astro.build/press"
+  },
+  {
+    "id": "atlassian",
+    "title": "Atlassian",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.atlassian.com/",
+    "route": "/library/atlassian.svg"
+  },
+  {
+    "id": "atom",
+    "title": "Atom",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://atom.io/",
+    "route": "/library/atom.svg"
+  },
+  {
+    "id": "attio",
+    "title": "Attio",
+    "categories": [
+      "Software",
+      "Platform"
+    ],
+    "url": "https://attio.com/",
+    "route": {
+      "light": "/library/attio-light.svg",
+      "dark": "/library/attio-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/attio-wordmark-light.svg",
+      "dark": "/library/attio-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "audition",
+    "title": "Audition",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design",
+      "Entertainment",
+      "Music"
+    ],
+    "url": "https://www.adobe.com/products/audition",
+    "route": "/library/audition.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "auth-js",
+    "title": "Auth.js",
+    "categories": [
+      "Authentication"
+    ],
+    "url": "https://authjs.dev",
+    "route": "/library/authjs.svg"
+  },
+  {
+    "id": "auth0",
+    "title": "Auth0",
+    "categories": [
+      "Library",
+      "Authentication"
+    ],
+    "url": "https://auth0.com/",
+    "route": "/library/auth0.svg"
+  },
+  {
+    "id": "authy",
+    "title": "Authy",
+    "categories": [
+      "Software",
+      "Authentication"
+    ],
+    "url": "https://authy.com/",
+    "route": "/library/authy.svg"
+  },
+  {
+    "id": "axiom",
+    "title": "Axiom",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://axiom.co/",
+    "route": {
+      "light": "/library/axiom-light.svg",
+      "dark": "/library/axiom-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/axiom-wordmark-light.svg",
+      "dark": "/library/axiom-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "axure",
+    "title": "Axure",
+    "categories": [
+      "Design"
+    ],
+    "url": "https://www.axure.com/",
+    "route": "/library/axure.svg"
+  },
+  {
+    "id": "babel",
+    "title": "Babel",
+    "categories": [
+      "Compiler"
+    ],
+    "url": "https://babeljs.io/",
+    "route": "/library/babel.svg"
+  },
+  {
+    "id": "base-ui",
+    "title": "Base UI",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://base-ui.com/",
+    "route": {
+      "light": "/library/base-ui.svg",
+      "dark": "/library/base-ui-dark.svg"
+    }
+  },
+  {
+    "id": "basewell",
+    "title": "Basewell",
+    "categories": [
+      "AI",
+      "Software"
+    ],
+    "url": "https://www.basewell.com/",
+    "route": "/library/basewell.svg"
+  },
+  {
+    "id": "bash",
+    "title": "Bash",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://www.gnu.org/software/bash/",
+    "route": {
+      "light": "/library/bash.svg",
+      "dark": "/library/bash_dark.svg"
+    }
+  },
+  {
+    "id": "beacon",
+    "title": "Beacon",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.beacon.com",
+    "route": "/library/Beacon-Logo.svg"
+  },
+  {
+    "id": "behance",
+    "title": "Behance",
+    "categories": [
+      "Adobe",
+      "Design",
+      "Social",
+      "Community",
+      "Entertainment"
+    ],
+    "url": "https://www.behance.net",
+    "route": "/library/behance.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "bento",
+    "title": "Bento",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://bento.me/home",
+    "route": "/library/bento.svg"
+  },
+  {
+    "id": "better-auth",
+    "title": "Better Auth",
+    "categories": [
+      "Authentication",
+      "Library"
+    ],
+    "url": "https://www.better-auth.com/",
+    "route": {
+      "light": "/library/better-auth_light.svg",
+      "dark": "/library/better-auth_dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/better-auth_wordmark_light.svg",
+      "dark": "/library/better-auth_wordmark_dark.svg"
+    }
+  },
+  {
+    "id": "binance",
+    "title": "Binance",
+    "categories": [
+      "Crypto"
+    ],
+    "url": "https://binance.com/",
+    "route": "/library/binance.svg"
+  },
+  {
+    "id": "bing",
+    "title": "Bing",
+    "categories": [
+      "Browser"
+    ],
+    "url": "https://www.bing.com/",
+    "route": "/library/bing.svg"
+  },
+  {
+    "id": "biomejs",
+    "title": "Biomejs",
+    "categories": [
+      "Compiler"
+    ],
+    "url": "https://biomejs.dev/",
+    "route": "/library/biomejs.svg"
+  },
+  {
+    "id": "bitcoin",
+    "title": "Bitcoin",
+    "categories": [
+      "Crypto"
+    ],
+    "url": "https://bitcoin.org/",
+    "route": "/library/btc.svg"
+  },
+  {
+    "id": "bitwarden",
+    "title": "Bitwarden",
+    "categories": [
+      "Software",
+      "Authentication"
+    ],
+    "url": "https://bitwarden.com/",
+    "route": "/library/bitwarden.svg",
+    "brandUrl": "https://bitwarden.com/brand/"
+  },
+  {
+    "id": "bklit",
+    "title": "Bklit",
+    "categories": [
+      "Analytics",
+      "Software"
+    ],
+    "url": "https://bklit.com/",
+    "route": {
+      "light": "/library/bklit-light.svg",
+      "dark": "/library/bklit-dark.svg"
+    },
+    "brandUrl": "https://bklit.com/branding"
+  },
+  {
+    "id": "blender",
+    "title": "Blender",
+    "categories": [
+      "Software",
+      "Design"
+    ],
+    "url": "https://blender.org/",
+    "route": "/library/blender.svg",
+    "brandUrl": "https://www.blender.org/about/logo/"
+  },
+  {
+    "id": "blitz",
+    "title": "Blitz",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://blitzjs.com/",
+    "route": "/library/blitzjs.svg"
+  },
+  {
+    "id": "bluesky",
+    "title": "Bluesky",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://blueskyweb.xyz/",
+    "route": "/library/bluesky.svg"
+  },
+  {
+    "id": "bnb",
+    "title": "BNB",
+    "categories": [
+      "Crypto"
+    ],
+    "url": "https://www.bnbchain.org/",
+    "route": "/library/bnb.svg"
+  },
+  {
+    "id": "bolt",
+    "title": "bolt",
+    "categories": [
+      "Devtool"
+    ],
+    "url": "https://bolt.new/",
+    "route": {
+      "light": "/library/bolt-new.svg",
+      "dark": "/library/bolt-new_dark.svg"
+    }
+  },
+  {
+    "id": "bootstrap",
+    "title": "Bootstrap",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://getbootstrap.com/",
+    "route": "/library/bootstrap.svg",
+    "brandUrl": "https://getbootstrap.com/docs/4.0/about/brand/"
+  },
+  {
+    "id": "brave-browser",
+    "title": "Brave Browser",
+    "categories": [
+      "Browser"
+    ],
+    "url": "https://brave.com/",
+    "route": "/library/brave.svg",
+    "brandUrl": "https://brave.com/brave-branding-assets/"
+  },
+  {
+    "id": "bridge",
+    "title": "Bridge",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design"
+    ],
+    "url": "https://www.adobe.com/products/bridge",
+    "route": "/library/bridge.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "builder",
+    "title": "Builder",
+    "categories": [
+      "CMS"
+    ],
+    "url": "https://builder.io/",
+    "route": "/library/builder.svg"
+  },
+  {
+    "id": "buildship",
+    "title": "BuildShip",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://buildship.com/",
+    "route": "/library/buildship.svg"
+  },
+  {
+    "id": "bun",
+    "title": "Bun",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://bun.sh",
+    "route": "/library/bun.svg",
+    "brandUrl": "https://bun.sh/press-kit"
+  },
+  {
+    "id": "buy-me-a-coffee",
+    "title": "Buy Me a Coffee",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://buymeacoffee.com/",
+    "route": "/library/bmc.svg",
+    "brandUrl": "https://buymeacoffee.com/brand"
+  },
+  {
+    "id": "c",
+    "title": "C",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://en.wikipedia.org/wiki/C_(programming_language)",
+    "route": "/library/c.svg"
+  },
+  {
+    "id": "c-2",
+    "title": "C#",
+    "categories": [
+      "Language",
+      "Microsoft"
+    ],
+    "url": "https://dotnet.microsoft.com/languages/csharp",
+    "route": "/library/csharp.svg"
+  },
+  {
+    "id": "c-plus-plus",
+    "title": "C++",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://en.wikipedia.org/wiki/C%2B%2B",
+    "route": "/library/c-plusplus.svg"
+  },
+  {
+    "id": "cal-com",
+    "title": "Cal.com",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://cal.com",
+    "route": {
+      "light": "/library/cal.svg",
+      "dark": "/library/cal_dark.svg"
+    },
+    "brandUrl": "https://design.cal.com/"
+  },
+  {
+    "id": "calendly",
+    "title": "Calendly",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://calendly.com/",
+    "route": "/library/calendly.svg"
+  },
+  {
+    "id": "canva",
+    "title": "Canva",
+    "categories": [
+      "Design"
+    ],
+    "url": "https://www.canva.com/",
+    "route": "/library/canva.svg"
+  },
+  {
+    "id": "captivate",
+    "title": "Captivate",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design",
+      "Education",
+      "Entertainment"
+    ],
+    "url": "https://www.adobe.com/products/captivate",
+    "route": "/library/captivate.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "captivate-prime",
+    "title": "Captivate Prime",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Platform",
+      "Analytics",
+      "Communications",
+      "Education"
+    ],
+    "url": "https://www.adobe.com/learning/learningmanager.html",
+    "route": "/library/captivate-prime.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "capture",
+    "title": "Capture",
+    "categories": [
+      "Adobe",
+      "Design",
+      "Software",
+      "Entertainment"
+    ],
+    "url": "https://www.adobe.com/products/capture",
+    "route": "/library/capture.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "carrd",
+    "title": "Carrd",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://carrd.co/",
+    "route": "/library/carrd.svg"
+  },
+  {
+    "id": "cerebras",
+    "title": "Cerebras",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://www.cerebras.ai/",
+    "route": {
+      "light": "/library/cerebras-dark.svg",
+      "dark": "/library/cerebras.svg"
+    },
+    "wordmark": {
+      "light": "/library/cerebras-wordmark.svg",
+      "dark": "/library/cerebras-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "chakra-ui",
+    "title": "Chakra UI",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://chakra-ui.com",
+    "route": "/library/chakra-ui.svg"
+  },
+  {
+    "id": "character-animator",
+    "title": "Character Animator",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design",
+      "Entertainment"
+    ],
+    "url": "https://www.adobe.com/products/character-animator",
+    "route": "/library/character-animator.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "chart-js",
+    "title": "Chart.js",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://www.chartjs.org/",
+    "route": "/library/chartjs.svg"
+  },
+  {
+    "id": "chrome",
+    "title": "Chrome",
+    "categories": [
+      "Browser"
+    ],
+    "url": "https://chrome.com/",
+    "route": "/library/chrome.svg"
+  },
+  {
+    "id": "chromium",
+    "title": "Chromium",
+    "categories": [
+      "Browser"
+    ],
+    "url": "https://www.chromium.org",
+    "route": "/library/chromium.svg"
+  },
+  {
+    "id": "cisco",
+    "title": "Cisco",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.cisco.com/",
+    "route": {
+      "light": "/library/cisco_light.svg",
+      "dark": "/library/cisco_dark.svg"
+    }
+  },
+  {
+    "id": "claude-ai",
+    "title": "Claude AI",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://claude.ai/",
+    "route": "/library/claude-ai-icon.svg",
+    "wordmark": {
+      "light": "/library/claude-ai-wordmark-icon_light.svg",
+      "dark": "/library/claude-ai-wordmark-icon_dark.svg"
+    }
+  },
+  {
+    "id": "claude-code",
+    "title": "Claude Code",
+    "categories": [
+      "AI",
+      "Devtool"
+    ],
+    "url": "https://claude.com/product/claude-code",
+    "route": "/library/claude-code.svg"
+  },
+  {
+    "id": "clerk",
+    "title": "Clerk",
+    "categories": [
+      "Software",
+      "Authentication"
+    ],
+    "url": "https://clerk.com",
+    "route": {
+      "light": "/library/clerk-icon-light.svg",
+      "dark": "/library/clerk-icon-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/clerk-wordmark-light.svg",
+      "dark": "/library/clerk-wordmark-dark.svg"
+    },
+    "brandUrl": "https://clerk.com/design"
+  },
+  {
+    "id": "clickup",
+    "title": "ClickUp",
+    "categories": [
+      "Software",
+      "Platform"
+    ],
+    "url": "https://clickup.com/",
+    "route": "/library/clickup.svg",
+    "wordmark": {
+      "light": "/library/clickup-wordmark.svg",
+      "dark": "/library/clickup-wordmark-dark.svg"
+    },
+    "brandUrl": "https://clickup.com/brand"
+  },
+  {
+    "id": "cloudflare",
+    "title": "Cloudflare",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.cloudflare.com/",
+    "route": "/library/cloudflare.svg"
+  },
+  {
+    "id": "cloudflare-workers",
+    "title": "Cloudflare Workers",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://workers.cloudflare.com/",
+    "route": "/library/cloudflare-workers.svg"
+  },
+  {
+    "id": "cloudinary",
+    "title": "Cloudinary",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://cloudinary.com/",
+    "route": "/library/cloudinary.svg"
+  },
+  {
+    "id": "cobol",
+    "title": "Cobol",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://en.wikipedia.org/wiki/COBOL",
+    "route": "/library/cobol.svg"
+  },
+  {
+    "id": "cockroach-labs",
+    "title": "Cockroach Labs",
+    "categories": [
+      "Database"
+    ],
+    "url": "https://www.cockroachlabs.com/",
+    "route": {
+      "light": "/library/cockroachlabs-light.svg",
+      "dark": "/library/cockroachlabs-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/cockroachlabs-wordmark-light.svg",
+      "dark": "/library/cockroachlabs-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "codesandbox",
+    "title": "Codesandbox",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://codesandbox.io/",
+    "route": "/library/codesandbox-square.svg"
+  },
+  {
+    "id": "codex",
+    "title": "Codex",
+    "categories": [
+      "AI",
+      "Software"
+    ],
+    "url": "https://openai.com/codex/",
+    "route": {
+      "light": "/library/codex_light.svg",
+      "dark": "/library/codex_dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/codex_wordmark_light.svg",
+      "dark": "/library/codex_wordmark_dark.svg"
+    }
+  },
+  {
+    "id": "codium",
+    "title": "Codium",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://www.codium.ai/",
+    "route": "/library/codium.svg"
+  },
+  {
+    "id": "cody",
+    "title": "Cody",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://about.sourcegraph.com/",
+    "route": "/library/cody.svg"
+  },
+  {
+    "id": "cohere",
+    "title": "Cohere",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://cohere.com/",
+    "route": "/library/cohere.svg",
+    "wordmark": "/library/cohere_wordmark.svg"
+  },
+  {
+    "id": "coinbase",
+    "title": "Coinbase",
+    "categories": [
+      "Crypto"
+    ],
+    "url": "https://www.coinbase.com/",
+    "route": "/library/coinbase.svg",
+    "wordmark": {
+      "light": "/library/coinbase-wordmark-light.svg",
+      "dark": "/library/coinbase-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "coldfusion",
+    "title": "ColdFusion",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Devtool",
+      "Database"
+    ],
+    "url": "https://www.adobe.com/products/coldfusion",
+    "route": "/library/coldfusion.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "coldfusion-builder",
+    "title": "ColdFusion Builder",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Devtool"
+    ],
+    "url": "https://www.adobe.com/products/coldfusion",
+    "route": "/library/coldfusion-builder.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "conductor",
+    "title": "Conductor",
+    "categories": [
+      "AI",
+      "Software",
+      "Devtool"
+    ],
+    "url": "https://www.conductor.build/",
+    "route": {
+      "light": "/library/conductor_light.svg",
+      "dark": "/library/conductor_dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/conductor-wordmark_light.svg",
+      "dark": "/library/conductor-wordmark_dark.svg"
+    },
+    "brandUrl": "https://www.conductor.build/brandkit"
+  },
+  {
+    "id": "connect",
+    "title": "Connect",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Communications",
+      "Platform"
+    ],
+    "url": "https://www.adobe.com/products/adobe-connect",
+    "route": "/library/connect.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "convex",
+    "title": "Convex",
+    "categories": [
+      "Database",
+      "Software"
+    ],
+    "url": "https://www.convex.dev/",
+    "route": "/library/convex.svg",
+    "wordmark": {
+      "light": "/library/convex_wordmark_light.svg",
+      "dark": "/library/convex_wordmark_dark.svg"
+    }
+  },
+  {
+    "id": "coursera",
+    "title": "Coursera",
+    "categories": [
+      "Education"
+    ],
+    "url": "https://www.coursera.org/",
+    "route": "/library/coursera.svg"
+  },
+  {
+    "id": "cpanel",
+    "title": "cPanel",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://cpanel.net/",
+    "route": "/library/cP_orange.svg",
+    "wordmark": "/library/cPanel_orange_wordmark.svg",
+    "brandUrl": "https://cpanel.net/company/cpanel-brand-guide/"
+  },
+  {
+    "id": "crossplane",
+    "title": "Crossplane",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://crossplane.io/",
+    "route": "/library/crossplane.svg"
+  },
+  {
+    "id": "css",
+    "title": "CSS",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://es.wikipedia.org/wiki/CSS",
+    "route": "/library/css_old.svg"
+  },
+  {
+    "id": "css-new",
+    "title": "CSS (New)",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://es.wikipedia.org/wiki/CSS",
+    "route": "/library/css.svg"
+  },
+  {
+    "id": "curseforge",
+    "title": "CurseForge",
+    "categories": [
+      "Marketplace",
+      "Community"
+    ],
+    "url": "https://curseforge.com/",
+    "route": {
+      "light": "/library/curseforge.svg",
+      "dark": "/library/curseforge-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/curseforge-wordmark.svg",
+      "dark": "/library/curseforge-wordmark-dark.svg"
+    },
+    "brandUrl": "https://www.figma.com/file/YYn36CxVpcT6aPKDXIH9JG/CurseForge-Brandbook?type=design&node-id=0-1&t=dvC0gPtyP36PQdsi-0"
+  },
+  {
+    "id": "cursor",
+    "title": "Cursor",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.cursor.com",
+    "route": {
+      "light": "/library/cursor_light.svg",
+      "dark": "/library/cursor_dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/cursor_wordmark_light.svg",
+      "dark": "/library/cursor_wordmark_dark.svg"
+    },
+    "brandUrl": "https://cursor.com/brand"
+  },
+  {
+    "id": "cypress",
+    "title": "Cypress",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://www.cypress.io/",
+    "route": "/library/cypress.svg"
+  },
+  {
+    "id": "d3-js",
+    "title": "D3.js",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://d3js.org/",
+    "route": "/library/D3.svg"
+  },
+  {
+    "id": "daily-dev",
+    "title": "daily.dev",
+    "categories": [
+      "Social",
+      "Community"
+    ],
+    "url": "https://daily.dev/",
+    "route": {
+      "light": "/library/daily-dev-ligth.svg",
+      "dark": "/library/daily-dev-dark.svg"
+    }
+  },
+  {
+    "id": "daisyui",
+    "title": "daisyUI",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://daisyui.com/",
+    "route": "/library/daisyui.svg"
+  },
+  {
+    "id": "dart",
+    "title": "Dart",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://dart.dev/",
+    "route": "/library/dart.svg"
+  },
+  {
+    "id": "datadog",
+    "title": "Datadog",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.datadoghq.com/",
+    "route": "/library/datadog.svg"
+  },
+  {
+    "id": "deepseek",
+    "title": "DeepSeek",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://deepseek.com/",
+    "route": "/library/deepseek.svg",
+    "wordmark": "/library/deepseek_wordmark.svg"
+  },
+  {
+    "id": "deno",
+    "title": "Deno",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://deno.com/",
+    "route": {
+      "light": "/library/deno.svg",
+      "dark": "/library/deno_dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/deno_wordmark.svg",
+      "dark": "/library/deno_wordmark_dark.svg"
+    },
+    "brandUrl": "https://deno.com/brand"
+  },
+  {
+    "id": "depot",
+    "title": "Depot",
+    "categories": [
+      "Devtool",
+      "Software",
+      "Platform"
+    ],
+    "url": "https://depot.dev/",
+    "route": {
+      "light": "/library/depot-light.svg",
+      "dark": "/library/depot-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/depot-wordmark-light.svg",
+      "dark": "/library/depot-wordmark-dark.svg"
+    },
+    "brandUrl": "https://depot.dev/about/brand-assets"
+  },
+  {
+    "id": "designali",
+    "title": "Designali",
+    "categories": [
+      "Software",
+      "Design"
+    ],
+    "url": "https://designali.in",
+    "route": "/library/designali.svg"
+  },
+  {
+    "id": "developer-student-club",
+    "title": "Developer Student Club",
+    "categories": [
+      "Community"
+    ],
+    "url": "https://gdsc.community.dev/",
+    "route": "/library/gdsc.svg"
+  },
+  {
+    "id": "devin",
+    "title": "Devin",
+    "categories": [
+      "AI",
+      "Devtool"
+    ],
+    "url": "https://devin.ai/",
+    "route": "/library/devin.svg"
+  },
+  {
+    "id": "devto",
+    "title": "Devto",
+    "categories": [
+      "Community"
+    ],
+    "url": "https://dev.to/",
+    "route": {
+      "light": "/library/devto-light.svg",
+      "dark": "/library/devto-dark.svg"
+    }
+  },
+  {
+    "id": "digital-editions",
+    "title": "Digital Editions",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Entertainment"
+    ],
+    "url": "https://www.adobe.com/solutions/ebook/digital-editions",
+    "route": "/library/digital-editions.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "digital-ocean",
+    "title": "Digital Ocean",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.digitalocean.com/",
+    "route": "/library/digitalocean.svg"
+  },
+  {
+    "id": "dingocoin",
+    "title": "Dingocoin",
+    "categories": [
+      "Crypto"
+    ],
+    "url": "https://dingocoin.com/",
+    "route": "/library/dingocoin.svg"
+  },
+  {
+    "id": "directus",
+    "title": "Directus",
+    "categories": [
+      "CMS"
+    ],
+    "url": "https://directus.io/",
+    "route": "/library/directus.svg"
+  },
+  {
+    "id": "discord",
+    "title": "Discord",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://discord.com/",
+    "route": "/library/discord.svg",
+    "brandUrl": "https://discord.com/branding"
+  },
+  {
+    "id": "discord-js",
+    "title": "Discord.js",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://discord.js.org/",
+    "route": "/library/djs.svg"
+  },
+  {
+    "id": "discourse",
+    "title": "Discourse",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://discourse.org/",
+    "route": "/library/discourse.svg"
+  },
+  {
+    "id": "disney-plus",
+    "title": "Disney+",
+    "categories": [
+      "Entertainment"
+    ],
+    "url": "https://www.disneyplus.com/",
+    "route": "/library/disneyplus.svg"
+  },
+  {
+    "id": "django",
+    "title": "Django",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://www.djangoproject.com/",
+    "route": "/library/django.svg",
+    "brandUrl": "https://www.djangoproject.com/community/logos/"
+  },
+  {
+    "id": "docker",
+    "title": "Docker",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.docker.com/",
+    "route": "/library/docker.svg",
+    "brandUrl": "https://www.docker.com/company/newsroom/media-resources/"
+  },
+  {
+    "id": "docker-new",
+    "title": "Docker (New)",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.docker.com/",
+    "route": {
+      "light": "/library/docker-new-light.svg",
+      "dark": "/library/docker-new-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/docker-new-wordmark-light.svg",
+      "dark": "/library/docker-new-wordmark-dark.svg"
+    },
+    "brandUrl": "https://www.docker.com/company/newsroom/media-resources/"
+  },
+  {
+    "id": "documenso",
+    "title": "Documenso",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://documenso.com",
+    "route": {
+      "light": "/library/documenso.svg",
+      "dark": "/library/documenso_dark.svg"
+    }
+  },
+  {
+    "id": "docus",
+    "title": "Docus",
+    "categories": [
+      "Software",
+      "Nuxt"
+    ],
+    "url": "https://docus.dev/",
+    "route": {
+      "light": "/library/docus-light.svg",
+      "dark": "/library/docus-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/docus-wordmark-light.svg",
+      "dark": "/library/docus-wordmark-dark.svg"
+    },
+    "brandUrl": "https://nuxt.com/design-kit"
+  },
+  {
+    "id": "docusaurus",
+    "title": "Docusaurus",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://docusaurus.io/",
+    "route": "/library/docusaurus.svg"
+  },
+  {
+    "id": "dodo-payments",
+    "title": "Dodo Payments",
+    "categories": [
+      "Software",
+      "Payment"
+    ],
+    "url": "https://dodopayments.com/",
+    "route": "/library/dodo-payments.svg",
+    "wordmark": {
+      "light": "/library/dodo-payments-wordmark-light.svg",
+      "dark": "/library/dodo-payments-wordmark-dark.svg"
+    },
+    "brandUrl": "https://dodopayments.com/brand"
+  },
+  {
+    "id": "dogecoin",
+    "title": "Dogecoin",
+    "categories": [
+      "Crypto"
+    ],
+    "url": "https://dogecoin.com/",
+    "route": "/library/doge.svg"
+  },
+  {
+    "id": "dotenv",
+    "title": "dotenv",
+    "categories": [
+      "Config",
+      "Library",
+      "Devtool"
+    ],
+    "url": "https://github.com/motdotla/dotenv",
+    "route": "/library/dotenv.svg"
+  },
+  {
+    "id": "dotenvx",
+    "title": "dotenvx",
+    "categories": [
+      "Secrets",
+      "Config",
+      "Devtool"
+    ],
+    "url": "https://dotenvx.com",
+    "route": "/library/dotenvx.svg"
+  },
+  {
+    "id": "dracula",
+    "title": "Dracula",
+    "categories": [
+      "Themes"
+    ],
+    "url": "https://draculatheme.com/",
+    "route": {
+      "light": "/library/dracula-dark.svg",
+      "dark": "/library/dracula.svg"
+    }
+  },
+  {
+    "id": "dreamweaver",
+    "title": "Dreamweaver",
+    "categories": [
+      "Adobe",
+      "Software"
+    ],
+    "url": "https://www.adobe.com/products/dreamweaver.html",
+    "route": "/library/dw.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "dribbble",
+    "title": "Dribbble",
+    "categories": [
+      "Design",
+      "Community",
+      "Platform"
+    ],
+    "url": "https://dribbble.com/",
+    "route": "/library/dribbble.svg",
+    "wordmark": {
+      "light": "/library/dribbble-wordmark-light.svg",
+      "dark": "/library/dribbble-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "drizzle-orm",
+    "title": "Drizzle ORM",
+    "categories": [
+      "Library",
+      "Database"
+    ],
+    "url": "https://orm.drizzle.team/",
+    "route": {
+      "light": "/library/drizzle-orm_light.svg",
+      "dark": "/library/drizzle-orm_dark.svg"
+    }
+  },
+  {
+    "id": "dropbox",
+    "title": "Dropbox",
+    "categories": [
+      "Hosting",
+      "Software"
+    ],
+    "url": "https://www.dropbox.com/",
+    "route": "/library/dropbox.svg",
+    "wordmark": {
+      "light": "/library/dropbox_wordmark.svg",
+      "dark": "/library/dropbox_wordmark_dark.svg"
+    },
+    "brandUrl": "https://brand.dropbox.com/"
+  },
+  {
+    "id": "dub",
+    "title": "Dub",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://dub.co",
+    "route": {
+      "light": "/library/dub.svg",
+      "dark": "/library/dub_dark_logo.svg"
+    },
+    "wordmark": {
+      "light": "/library/dub_light_wordmark.svg",
+      "dark": "/library/dub_dark_wordmark.svg"
+    },
+    "brandUrl": "https://dub.co/brand"
+  },
+  {
+    "id": "duckduckgo",
+    "title": "DuckDuckGo",
+    "categories": [
+      "Software",
+      "Browser"
+    ],
+    "url": "https://duckduckgo.com/",
+    "route": "/library/duckduckgo.svg",
+    "wordmark": "/library/duckduckgo-wordmark.svg"
+  },
+  {
+    "id": "ebay",
+    "title": "Ebay",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.ebay.com",
+    "route": "/library/ebay.svg"
+  },
+  {
+    "id": "eclipse-ide",
+    "title": "Eclipse IDE",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.eclipse.org/",
+    "route": "/library/eclipse.svg"
+  },
+  {
+    "id": "edge",
+    "title": "Edge",
+    "categories": [
+      "Browser",
+      "Microsoft"
+    ],
+    "url": "https://www.microsoft.com/en-us/edge",
+    "route": "/library/edge.svg"
+  },
+  {
+    "id": "effect-ts",
+    "title": "Effect TS",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://effect.website/",
+    "route": {
+      "light": "/library/effect_light.svg",
+      "dark": "/library/effect_dark.svg"
+    },
+    "brandUrl": "https://sparkling-lancer-5bd.notion.site/Effect-logo-guidelines-14280adbc6354eaa8bd173e1bc0128a4"
+  },
+  {
+    "id": "electron",
+    "title": "Electron",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://www.electronjs.org",
+    "route": "/library/electron.svg"
+  },
+  {
+    "id": "elementor",
+    "title": "Elementor",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://elementor.com/",
+    "route": "/library/elementor.svg"
+  },
+  {
+    "id": "elysiajs",
+    "title": "ElysiaJS",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://elysiajs.com/",
+    "route": "/library/elysiajs.svg"
+  },
+  {
+    "id": "emacs",
+    "title": "Emacs",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.gnu.org/software/emacs/",
+    "route": "/library/emacs.svg"
+  },
+  {
+    "id": "ember",
+    "title": "Ember",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://emberjs.com/",
+    "route": "/library/ember.svg"
+  },
+  {
+    "id": "epic-games",
+    "title": "Epic Games",
+    "categories": [
+      "Entertainment",
+      "Platform",
+      "Software",
+      "Marketplace",
+      "Devtool"
+    ],
+    "url": "https://www.epicgames.com/",
+    "route": {
+      "light": "/library/epicgames-icon-light.svg",
+      "dark": "/library/epicgames-icon-dark.svg"
+    }
+  },
+  {
+    "id": "esbuild",
+    "title": "Esbuild",
+    "categories": [
+      "Compiler"
+    ],
+    "url": "https://esbuild.github.io/",
+    "route": "/library/esbuild.svg"
+  },
+  {
+    "id": "eslint",
+    "title": "ESLint",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://eslint.org",
+    "route": {
+      "light": "/library/eslint-icon-light.svg",
+      "dark": "/library/eslint-icon-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/eslint-wordmark-light.svg",
+      "dark": "/library/eslint-wordmark-dark.svg"
+    },
+    "brandUrl": "https://eslint.org/branding"
+  },
+  {
+    "id": "ethereum",
+    "title": "Ethereum",
+    "categories": [
+      "Crypto"
+    ],
+    "url": "https://ethereum.org/",
+    "route": "/library/eth.svg"
+  },
+  {
+    "id": "eve",
+    "title": "eve",
+    "categories": [
+      "AI",
+      "Framework",
+      "Vercel"
+    ],
+    "url": "https://vercel.com/eve",
+    "route": {
+      "light": "/library/eve-light.svg",
+      "dark": "/library/eve-dark.svg"
+    },
+    "brandUrl": "https://vercel.com/eve"
+  },
+  {
+    "id": "exome",
+    "title": "Exome",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://exome.dev/",
+    "route": "/library/exome.svg"
+  },
+  {
+    "id": "experience-platform",
+    "title": "Experience Platform",
+    "categories": [
+      "Adobe",
+      "Platform",
+      "Software",
+      "Analytics"
+    ],
+    "url": "https://business.adobe.com/products/adobe-experience-platform",
+    "route": "/library/experience-platform.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "expo",
+    "title": "Expo",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://expo.dev/",
+    "route": "/library/expo.svg"
+  },
+  {
+    "id": "express-js",
+    "title": "Express.js",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://expressjs.com",
+    "route": {
+      "light": "/library/expressjs.svg",
+      "dark": "/library/expressjs_dark.svg"
+    }
+  },
+  {
+    "id": "facebook",
+    "title": "Facebook",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://www.facebook.com",
+    "route": "/library/facebook-icon.svg",
+    "wordmark": "/library/facebook-wordmark.svg",
+    "brandUrl": "https://about.meta.com/brand/resources/facebook/logo"
+  },
+  {
+    "id": "fastapi",
+    "title": "FastAPI",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://fastapi.tiangolo.com/",
+    "route": "/library/fastapi.svg"
+  },
+  {
+    "id": "fastify",
+    "title": "Fastify",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://www.fastify.io",
+    "route": {
+      "light": "/library/fastify.svg",
+      "dark": "/library/fastify_dark.svg"
+    }
+  },
+  {
+    "id": "figma",
+    "title": "Figma",
+    "categories": [
+      "Design"
+    ],
+    "url": "https://www.figma.com/",
+    "route": "/library/figma.svg",
+    "brandUrl": "https://www.figma.com/using-the-figma-brand/"
+  },
+  {
+    "id": "fill-and-sign",
+    "title": "Fill and Sign",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Communications"
+    ],
+    "url": "https://www.adobe.com/acrobat/online/fill-pdf",
+    "route": "/library/fill-and-sign.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "firebase",
+    "title": "Firebase",
+    "categories": [
+      "Hosting",
+      "Google"
+    ],
+    "url": "https://firebase.google.com/",
+    "route": "/library/firebase.svg",
+    "wordmark": "/library/firebase-wordmark.svg"
+  },
+  {
+    "id": "firebase-studio",
+    "title": "Firebase Studio",
+    "categories": [
+      "AI",
+      "Google"
+    ],
+    "url": "https://firebase.studio/",
+    "route": "/library/firebase-studio.svg"
+  },
+  {
+    "id": "firecrawl",
+    "title": "Firecrawl",
+    "categories": [
+      "AI",
+      "Software"
+    ],
+    "url": "https://www.firecrawl.dev/",
+    "route": {
+      "light": "/library/firecrawl.svg",
+      "dark": "/library/firecrawl-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/firecrawl-wordmark.svg",
+      "dark": "/library/firecrawl-dark-wordmark.svg"
+    },
+    "brandUrl": "https://www.firecrawl.dev/brand"
+  },
+  {
+    "id": "firefox",
+    "title": "Firefox",
+    "categories": [
+      "Browser"
+    ],
+    "url": "https://www.mozilla.org/en-US/firefox/",
+    "route": "/library/firefox.svg",
+    "brandUrl": "https://mozilla.design/firefox/"
+  },
+  {
+    "id": "flask",
+    "title": "Flask",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://flask.palletsprojects.com/",
+    "route": {
+      "light": "/library/flask-light.svg",
+      "dark": "/library/flask-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/flask-wordmark-light.svg",
+      "dark": "/library/flask-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "flow-launcher",
+    "title": "Flow Launcher",
+    "categories": [
+      "Software",
+      "Devtool"
+    ],
+    "url": "https://www.flowlauncher.com/",
+    "route": "/library/FlowLauncher.svg"
+  },
+  {
+    "id": "flowbite",
+    "title": "Flowbite",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://flowbite.com/",
+    "route": "/library/flowbite.svg"
+  },
+  {
+    "id": "flutter",
+    "title": "Flutter",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://flutter.dev/",
+    "route": "/library/flutter.svg",
+    "brandUrl": "https://flutter.dev/brand"
+  },
+  {
+    "id": "fly",
+    "title": "Fly",
+    "categories": [
+      "Hosting"
+    ],
+    "url": "https://fly.io",
+    "route": "/library/fly.svg",
+    "brandUrl": "https://fly.io/docs/about/brand/"
+  },
+  {
+    "id": "fontfolio",
+    "title": "Fontfolio",
+    "categories": [
+      "Adobe",
+      "Design",
+      "Software"
+    ],
+    "url": "https://www.adobe.com/creativecloud/services-fonts.html",
+    "route": "/library/fontfolio.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "formance",
+    "title": "Formance",
+    "categories": [
+      "Software",
+      "Payment"
+    ],
+    "url": "https://www.formance.com/",
+    "route": {
+      "light": "/library/formance-light.svg",
+      "dark": "/library/formance-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/formance-wordmark-light.svg",
+      "dark": "/library/formance-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "fortran",
+    "title": "Fortran",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://fortran-lang.org/",
+    "route": "/library/fortran.svg"
+  },
+  {
+    "id": "framemaker",
+    "title": "FrameMaker",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design"
+    ],
+    "url": "https://www.adobe.com/products/framemaker",
+    "route": "/library/framemaker.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "framemaker-server",
+    "title": "FrameMaker Server",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Platform"
+    ],
+    "url": "https://www.adobe.com/products/framemaker",
+    "route": "/library/framemaker-server.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "framer",
+    "title": "Framer",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://framer.com/",
+    "route": {
+      "light": "/library/framer.svg",
+      "dark": "/library/framer_dark.svg"
+    }
+  },
+  {
+    "id": "fresco",
+    "title": "Fresco",
+    "categories": [
+      "Adobe",
+      "Design",
+      "Software",
+      "Entertainment"
+    ],
+    "url": "https://www.adobe.com/products/fresco",
+    "route": "/library/fresco.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "fresh",
+    "title": "Fresh",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://fresh.deno.dev/",
+    "route": "/library/fresh.svg"
+  },
+  {
+    "id": "front",
+    "title": "Front",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://front.com",
+    "route": "/library/front.svg"
+  },
+  {
+    "id": "fx",
+    "title": "fx",
+    "categories": [
+      "AI",
+      "Devtool"
+    ],
+    "url": "https://fx.sh/",
+    "route": "/library/fx.svg",
+    "wordmark": {
+      "light": "/library/fx-wordmark-light.svg",
+      "dark": "/library/fx-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "gatsby",
+    "title": "Gatsby",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://www.gatsbyjs.org/",
+    "route": "/library/gatsby.svg"
+  },
+  {
+    "id": "gemini",
+    "title": "Gemini",
+    "categories": [
+      "Google",
+      "AI"
+    ],
+    "url": "https://gemini.google.com/",
+    "route": "/library/gemini.svg",
+    "wordmark": "/library/gemini_wordmark.svg"
+  },
+  {
+    "id": "ghostty",
+    "title": "Ghostty",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://ghostty.org/",
+    "route": "/library/ghostty.svg",
+    "wordmark": {
+      "light": "/library/ghostty_wordmark_light.svg",
+      "dark": "/library/ghostty_wordmark_dark.svg"
+    }
+  },
+  {
+    "id": "gimp",
+    "title": "Gimp",
+    "categories": [
+      "Design"
+    ],
+    "url": "https://www.gimp.org/",
+    "route": "/library/gimp.svg"
+  },
+  {
+    "id": "git",
+    "title": "Git",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://git-scm.com/",
+    "route": "/library/git.svg"
+  },
+  {
+    "id": "github",
+    "title": "GitHub",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://github.com/",
+    "route": {
+      "light": "/library/github_light.svg",
+      "dark": "/library/github_dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/github_wordmark_light.svg",
+      "dark": "/library/github_wordmark_dark.svg"
+    },
+    "brandUrl": "https://brand.github.com/"
+  },
+  {
+    "id": "github-copilot",
+    "title": "GitHub Copilot",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://github.com/features/copilot",
+    "route": {
+      "light": "/library/copilot.svg",
+      "dark": "/library/copilot_dark.svg"
+    }
+  },
+  {
+    "id": "gitlab",
+    "title": "GitLab",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://gitlab.com/",
+    "route": "/library/gitlab.svg"
+  },
+  {
+    "id": "gleam",
+    "title": "Gleam",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://gleam.run/",
+    "route": "/library/gleam.svg"
+  },
+  {
+    "id": "glide",
+    "title": "Glide",
+    "categories": [
+      "AI",
+      "Software"
+    ],
+    "url": "https://www.glideapps.com/",
+    "route": {
+      "light": "/library/glide_light.svg",
+      "dark": "/library/glide_dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/glide_light_wordmark.svg",
+      "dark": "/library/glide_dark_wordmark.svg"
+    },
+    "brandUrl": "https://brand.glide.page/dl/brand-assets"
+  },
+  {
+    "id": "gmail",
+    "title": "Gmail",
+    "categories": [
+      "Google",
+      "Software"
+    ],
+    "url": "https://www.gmail.com",
+    "route": "/library/gmail.svg"
+  },
+  {
+    "id": "go",
+    "title": "Go",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://go.dev/",
+    "route": {
+      "light": "/library/golang.svg",
+      "dark": "/library/golang_dark.svg"
+    }
+  },
+  {
+    "id": "godaddy",
+    "title": "GoDaddy",
+    "categories": [
+      "Hosting"
+    ],
+    "url": "https://www.godaddy.com/",
+    "route": {
+      "light": "/library/godaddy.svg",
+      "dark": "/library/godaddy_dark.svg"
+    }
+  },
+  {
+    "id": "godot-engine",
+    "title": "Godot Engine",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://godotengine.org/",
+    "route": "/library/godot_engine.svg"
+  },
+  {
+    "id": "goil",
+    "title": "Goil",
+    "categories": [
+      "Software",
+      "AI"
+    ],
+    "url": "https://www.goil.app/",
+    "route": {
+      "light": "/library/goil.svg",
+      "dark": "/library/goil-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/goil-wordmark.svg",
+      "dark": "/library/goil-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "google",
+    "title": "Google",
+    "categories": [
+      "Google"
+    ],
+    "url": "https://www.google.com/",
+    "route": "/library/google.svg",
+    "wordmark": "/library/google-wordmark.svg"
+  },
+  {
+    "id": "google-analytics",
+    "title": "Google Analytics",
+    "categories": [
+      "Google",
+      "Software"
+    ],
+    "url": "https://analytics.google.com/",
+    "route": "/library/google-analytics.svg"
+  },
+  {
+    "id": "google-antigravity",
+    "title": "Google Antigravity",
+    "categories": [
+      "Google"
+    ],
+    "url": "https://www.google.com/antigravity",
+    "route": "/library/antigravity.svg",
+    "wordmark": "/library/antigravity-wordmark.svg"
+  },
+  {
+    "id": "google-calendar",
+    "title": "Google Calendar",
+    "categories": [
+      "Google",
+      "Software"
+    ],
+    "url": "https://calendar.google.com/",
+    "route": "/library/google-calendar.svg"
+  },
+  {
+    "id": "google-chat",
+    "title": "Google Chat",
+    "categories": [
+      "Google",
+      "Software"
+    ],
+    "url": "https://chat.google.com/",
+    "route": "/library/google-chat.svg"
+  },
+  {
+    "id": "google-classroom",
+    "title": "Google Classroom",
+    "categories": [
+      "Google",
+      "Education"
+    ],
+    "url": "https://edu.google.com/workspace-for-education/products/classroom/",
+    "route": "/library/google-classroom.svg",
+    "brandUrl": "https://developers.google.com/workspace/classroom/brand"
+  },
+  {
+    "id": "google-cloud",
+    "title": "Google Cloud",
+    "categories": [
+      "Google",
+      "Hosting"
+    ],
+    "url": "https://cloud.google.com/",
+    "route": "/library/google-cloud.svg"
+  },
+  {
+    "id": "google-colaboratory",
+    "title": "Google Colaboratory",
+    "categories": [
+      "Google",
+      "Software"
+    ],
+    "url": "https://colab.research.google.com/",
+    "route": "/library/Google_Colaboratory.svg"
+  },
+  {
+    "id": "google-drive",
+    "title": "Google Drive",
+    "categories": [
+      "Google"
+    ],
+    "url": "https://www.google.com/drive/",
+    "route": "/library/drive.svg"
+  },
+  {
+    "id": "google-idx",
+    "title": "Google Idx",
+    "categories": [
+      "Software",
+      "Google"
+    ],
+    "url": "https://idx.dev/",
+    "route": "/library/google-idx.svg"
+  },
+  {
+    "id": "google-maps",
+    "title": "Google Maps",
+    "categories": [
+      "Google"
+    ],
+    "url": "https://www.google.com/maps/",
+    "route": "/library/googleMaps.svg"
+  },
+  {
+    "id": "google-meet",
+    "title": "Google Meet",
+    "categories": [
+      "Google",
+      "Software"
+    ],
+    "url": "https://meet.google.com/",
+    "route": "/library/google-meet.svg"
+  },
+  {
+    "id": "google-palm",
+    "title": "Google PaLM",
+    "categories": [
+      "AI",
+      "Google"
+    ],
+    "url": "https://ai.google/discover/palm2/",
+    "route": "/library/google-palm.svg"
+  },
+  {
+    "id": "google-play",
+    "title": "Google Play",
+    "categories": [
+      "Marketplace",
+      "Platform",
+      "Software",
+      "Google"
+    ],
+    "url": "https://play.google.com",
+    "route": "/library/googleplay.svg",
+    "wordmark": {
+      "light": "/library/googleplay-wordmark-light.svg",
+      "dark": "/library/googleplay-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "google-sheets",
+    "title": "Google Sheets",
+    "categories": [
+      "Google",
+      "Software"
+    ],
+    "url": "https://sheets.google.com/",
+    "route": "/library/google-sheets.svg"
+  },
+  {
+    "id": "google-slides",
+    "title": "Google Slides",
+    "categories": [
+      "Google",
+      "Software"
+    ],
+    "url": "https://slides.google.com/",
+    "route": "/library/google-slides.svg"
+  },
+  {
+    "id": "gradio",
+    "title": "Gradio",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.gradio.app/",
+    "route": "/library/gradio.svg"
+  },
+  {
+    "id": "grafana",
+    "title": "Grafana",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://grafana.com/",
+    "route": "/library/grafana.svg"
+  },
+  {
+    "id": "granola",
+    "title": "Granola",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://www.granola.ai/",
+    "route": {
+      "light": "/library/granola-light.svg",
+      "dark": "/library/granola-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/granola-wordmark-light.svg",
+      "dark": "/library/granola-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "graphql",
+    "title": "GraphQL",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://graphql.org/",
+    "route": "/library/graphql.svg"
+  },
+  {
+    "id": "grida",
+    "title": "Grida",
+    "categories": [
+      "Design"
+    ],
+    "url": "https://grida.co",
+    "route": {
+      "light": "/library/grida-light.svg",
+      "dark": "/library/grida-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/grida-wordmark-light.svg",
+      "dark": "/library/grida-wordmark-dark.svg"
+    },
+    "brandUrl": "https://grida.co/brand"
+  },
+  {
+    "id": "grok",
+    "title": "Grok",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://grok.com/",
+    "route": {
+      "light": "/library/grok-light.svg",
+      "dark": "/library/grok-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/grok-wordmark-light.svg",
+      "dark": "/library/grok-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "groq",
+    "title": "Groq",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://groq.com/",
+    "route": "/library/groq.svg",
+    "wordmark": {
+      "light": "/library/groq_wordmark_light.svg",
+      "dark": "/library/groq_wordmark_dark.svg"
+    }
+  },
+  {
+    "id": "hack-the-box",
+    "title": "Hack The Box",
+    "categories": [
+      "Cybersecurity"
+    ],
+    "url": "https://www.hackthebox.com/",
+    "route": "/library/hack-the-box.svg",
+    "wordmark": {
+      "light": "/library/hack-the-box-wordmark-light.svg",
+      "dark": "/library/hack-the-box-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "hashnode",
+    "title": "Hashnode",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://hashnode.com",
+    "route": "/library/hashnode.svg"
+  },
+  {
+    "id": "haskell",
+    "title": "Haskell",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://www.haskell.org/",
+    "route": "/library/haskell.svg"
+  },
+  {
+    "id": "hcaptcha",
+    "title": "hCaptcha",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.hcaptcha.com/",
+    "route": "/library/hcaptcha.svg"
+  },
+  {
+    "id": "headless-ui",
+    "title": "Headless UI",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://headlessui.dev/",
+    "route": "/library/headlessui.svg"
+  },
+  {
+    "id": "heptabase",
+    "title": "Heptabase",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://heptabase.com/",
+    "route": "/library/heptabase.svg"
+  },
+  {
+    "id": "heroku",
+    "title": "Heroku",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.heroku.com/",
+    "route": "/library/heroku.svg"
+  },
+  {
+    "id": "heroui",
+    "title": "HeroUI",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://www.heroui.com/",
+    "route": {
+      "light": "/library/heroui_black.svg",
+      "dark": "/library/heroui_light.svg"
+    }
+  },
+  {
+    "id": "home-assistant",
+    "title": "Home Assistant",
+    "categories": [
+      "IoT",
+      "Software"
+    ],
+    "url": "https://github.com/home-assistant/assets/tree/master/logo",
+    "route": "/library/home-assistant.svg",
+    "wordmark": {
+      "light": "/library/home-assistant-wordmark.svg",
+      "dark": "/library/home-assistant-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "homebrew",
+    "title": "Homebrew",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://brew.sh/",
+    "route": "/library/homebrew.svg"
+  },
+  {
+    "id": "hono",
+    "title": "Hono",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://hono.dev/",
+    "route": "/library/hono.svg"
+  },
+  {
+    "id": "hoppscotch",
+    "title": "Hoppscotch",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://hoppscotch.com",
+    "route": "/library/hoppscotch.svg",
+    "brandUrl": "https://hoppscotch.com/brand"
+  },
+  {
+    "id": "hostgator",
+    "title": "Hostgator",
+    "categories": [
+      "Hosting"
+    ],
+    "url": "https://www.hostgator.com/",
+    "route": "/library/hostgator.svg"
+  },
+  {
+    "id": "hotmart",
+    "title": "Hotmart",
+    "categories": [
+      "Marketplace"
+    ],
+    "url": "https://www.hotmart.com/",
+    "route": "/library/hotmart.svg",
+    "wordmark": "/library/hotmart-wordmark.svg"
+  },
+  {
+    "id": "html5",
+    "title": "HTML5",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://es.wikipedia.org/wiki/HTML5",
+    "route": "/library/html5.svg"
+  },
+  {
+    "id": "http-dynamic-streaming",
+    "title": "HTTP Dynamic Streaming",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Hosting",
+      "Entertainment"
+    ],
+    "url": "https://www.adobe.com/flash/technology.html",
+    "route": "/library/http-dynamic-streaming.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "hugging-face",
+    "title": "Hugging Face",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://huggingface.co/",
+    "route": "/library/hugging_face.svg",
+    "brandUrl": "https://huggingface.co/brand"
+  },
+  {
+    "id": "hugo",
+    "title": "Hugo",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://gohugo.io/",
+    "route": "/library/hugo.svg"
+  },
+  {
+    "id": "hulu",
+    "title": "Hulu",
+    "categories": [
+      "Entertainment"
+    ],
+    "url": "https://www.hulu.com/",
+    "route": {
+      "light": "/library/hulu.svg",
+      "dark": "/library/hulu-dark.svg"
+    }
+  },
+  {
+    "id": "hume-ai",
+    "title": "Hume AI",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://hume.ai/",
+    "route": "/library/hume-ai.svg"
+  },
+  {
+    "id": "ibm",
+    "title": "IBM",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.ibm.com",
+    "route": "/library/ibm.svg"
+  },
+  {
+    "id": "illustrator",
+    "title": "Illustrator",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design"
+    ],
+    "url": "https://www.adobe.com/products/illustrator",
+    "route": "/library/illustrator.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "illustrator-2",
+    "title": "Illustrator",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design"
+    ],
+    "url": "https://www.adobe.com/products/illustrator",
+    "route": "/library/ai_appicon_64_grayscale.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "incopy",
+    "title": "InCopy",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design"
+    ],
+    "url": "https://www.adobe.com/products/incopy",
+    "route": "/library/incopy.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "indesign",
+    "title": "InDesign",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design"
+    ],
+    "url": "https://www.adobe.com/products/indesign",
+    "route": "/library/indesign.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "indesign-server",
+    "title": "InDesign Server",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design",
+      "Platform"
+    ],
+    "url": "https://www.adobe.com/products/indesign",
+    "route": "/library/indesign-server.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "inflection-ai",
+    "title": "Inflection AI",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://inflection.ai/",
+    "route": {
+      "light": "/library/inflectionai_light.svg",
+      "dark": "/library/inflectionai_dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/inflectionai_wordmark_light.svg",
+      "dark": "/library/inflectionai_wordmark_dark.svg"
+    }
+  },
+  {
+    "id": "infojobs",
+    "title": "Infojobs",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://www.infojobs.net/",
+    "route": "/library/infojobs-logo.svg"
+  },
+  {
+    "id": "inngest",
+    "title": "Inngest",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://inngest.com/",
+    "route": {
+      "light": "/library/inngest-light.svg",
+      "dark": "/library/inngest-dark.svg"
+    }
+  },
+  {
+    "id": "instagram",
+    "title": "Instagram",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://www.instagram.com/",
+    "route": "/library/instagram-icon.svg",
+    "wordmark": "/library/instagram-wordmark.svg",
+    "brandUrl": "https://about.instagram.com/brand"
+  },
+  {
+    "id": "instatus",
+    "title": "Instatus",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://instatus.com",
+    "route": {
+      "light": "/library/instatus.svg",
+      "dark": "/library/instatus_dark.svg"
+    }
+  },
+  {
+    "id": "intellij-idea",
+    "title": "IntelliJ IDEA",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.jetbrains.com/idea/",
+    "route": "/library/intellijidea.svg"
+  },
+  {
+    "id": "intello",
+    "title": "Intello",
+    "categories": [
+      "Platform"
+    ],
+    "url": "https://intelloai.com/",
+    "route": {
+      "light": "/library/intello-dark.svg",
+      "dark": "/library/intello-light.svg"
+    },
+    "wordmark": {
+      "light": "/library/intello_wordmark_dark.svg",
+      "dark": "/library/intello_wordmark_light.svg"
+    }
+  },
+  {
+    "id": "interfere",
+    "title": "Interfere",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://interfere.com/",
+    "route": {
+      "light": "/library/interfere_black.svg",
+      "dark": "/library/interfere_white.svg"
+    },
+    "wordmark": {
+      "light": "/library/interfere_wordmark_black.svg",
+      "dark": "/library/interfere_wordmark_white.svg"
+    }
+  },
+  {
+    "id": "intlayer",
+    "title": "Intlayer",
+    "categories": [
+      "AI",
+      "Devtool",
+      "CMS"
+    ],
+    "url": "https://intlayer.org",
+    "route": {
+      "light": "/library/intlayer-light.svg",
+      "dark": "/library/intlayer-dark.svg"
+    }
+  },
+  {
+    "id": "ivy-framework",
+    "title": "Ivy Framework",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://github.com/Ivy-Interactive/Ivy-Framework",
+    "route": "/library/ivy-framework.svg"
+  },
+  {
+    "id": "jasmine",
+    "title": "Jasmine",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://jasmine.github.io/",
+    "route": "/library/jasmine.svg"
+  },
+  {
+    "id": "java",
+    "title": "Java",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://www.java.com/",
+    "route": "/library/java.svg"
+  },
+  {
+    "id": "javascript",
+    "title": "JavaScript",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://developer.mozilla.org/docs/Web/JavaScript",
+    "route": "/library/javascript.svg"
+  },
+  {
+    "id": "jcode",
+    "title": "jcode",
+    "categories": [
+      "AI",
+      "Devtool"
+    ],
+    "url": "https://jcode.sh/",
+    "route": {
+      "light": "/library/jcode-light.svg",
+      "dark": "/library/jcode-dark.svg"
+    }
+  },
+  {
+    "id": "jest",
+    "title": "Jest",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://jestjs.io/",
+    "route": "/library/jest.svg"
+  },
+  {
+    "id": "jetbrains",
+    "title": "JetBrains",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.jetbrains.com/",
+    "route": "/library/jetbrains.svg",
+    "brandUrl": "https://www.jetbrains.com/company/brand/"
+  },
+  {
+    "id": "jetbrains-2",
+    "title": "JetBrains",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.jetbrains.com/",
+    "route": "/library/jetbrainsSolid.svg"
+  },
+  {
+    "id": "jetbrains-fleet",
+    "title": "JetBrains Fleet",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.jetbrains.com/fleet/",
+    "route": "/library/fleet.svg"
+  },
+  {
+    "id": "jetbrains-phpstorm",
+    "title": "JetBrains PhpStorm",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.jetbrains.com/phpstorm/",
+    "route": "/library/phpstorm.svg"
+  },
+  {
+    "id": "jetbrains-pycharm",
+    "title": "JetBrains PyCharm",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.jetbrains.com/pycharm/",
+    "route": "/library/pycharm.svg"
+  },
+  {
+    "id": "jetbrains-rider",
+    "title": "JetBrains Rider",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.jetbrains.com/rider/",
+    "route": "/library/rider.svg"
+  },
+  {
+    "id": "jetbrains-rubymine",
+    "title": "JetBrains RubyMine",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.jetbrains.com/ruby/",
+    "route": "/library/rubymine.svg"
+  },
+  {
+    "id": "jetbrains-space",
+    "title": "Jetbrains Space",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.jetbrains.com/space/",
+    "route": "/library/jetbrains-space.svg"
+  },
+  {
+    "id": "jetbrains-webstorm",
+    "title": "JetBrains WebStorm",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.jetbrains.com/webstorm/",
+    "route": "/library/webstorm.svg"
+  },
+  {
+    "id": "jquery",
+    "title": "jQuery",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://jquery.com",
+    "route": {
+      "light": "/library/jquery.svg",
+      "dark": "/library/jquery_dark.svg"
+    }
+  },
+  {
+    "id": "json",
+    "title": "JSON",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://json.org/",
+    "route": "/library/json.svg"
+  },
+  {
+    "id": "json-schema",
+    "title": "JSON Schema",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://json-schema.org/",
+    "route": "/library/json-schema.svg"
+  },
+  {
+    "id": "julia",
+    "title": "Julia",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://julialang.org/",
+    "route": "/library/julia.svg"
+  },
+  {
+    "id": "jwt",
+    "title": "JWT",
+    "categories": [
+      "Library",
+      "Authentication"
+    ],
+    "url": "https://jwt.io/",
+    "route": "/library/jwt.svg"
+  },
+  {
+    "id": "keycloak",
+    "title": "Keycloak",
+    "categories": [
+      "Authentication"
+    ],
+    "url": "https://keycloak.org",
+    "route": "/library/keycloak.svg"
+  },
+  {
+    "id": "kibo-ui",
+    "title": "Kibo UI",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://kibo-ui.com/",
+    "route": {
+      "light": "/library/kibo-ui-light.svg",
+      "dark": "/library/kibo-ui-dark.svg"
+    }
+  },
+  {
+    "id": "kick",
+    "title": "Kick",
+    "categories": [
+      "Entertainment"
+    ],
+    "url": "https://kick.com/",
+    "route": {
+      "light": "/library/kick-light.svg",
+      "dark": "/library/kick-dark.svg"
+    }
+  },
+  {
+    "id": "kilo-code",
+    "title": "Kilo Code",
+    "categories": [
+      "AI",
+      "Devtool"
+    ],
+    "url": "https://kilocode.ai/",
+    "route": {
+      "light": "/library/kilocode-light.svg",
+      "dark": "/library/kilocode-dark.svg"
+    }
+  },
+  {
+    "id": "kimi",
+    "title": "Kimi",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://kimi.ai",
+    "route": "/library/kimi-icon.svg",
+    "wordmark": {
+      "light": "/library/kimi-wordmark-light.svg",
+      "dark": "/library/kimi-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "kiro",
+    "title": "Kiro",
+    "categories": [
+      "AI",
+      "Devtool"
+    ],
+    "url": "https://kiro.dev/",
+    "route": "/library/kiro.svg",
+    "wordmark": {
+      "light": "/library/kiro-wordmark-light.svg",
+      "dark": "/library/kiro-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "kokonut-ui",
+    "title": "Kokonut UI",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://kokonutui.com/",
+    "route": {
+      "light": "/library/kokonutui-light.svg",
+      "dark": "/library/kokonutui-dark.svg"
+    }
+  },
+  {
+    "id": "kotlin",
+    "title": "Kotlin",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://kotlinlang.org/",
+    "route": "/library/kotlin.svg"
+  },
+  {
+    "id": "krakenjs",
+    "title": "KrakenJS",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://krakenjs.com/",
+    "route": "/library/krakenjs.svg"
+  },
+  {
+    "id": "kubernetes",
+    "title": "Kubernetes",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://kubernetes.io/",
+    "route": "/library/kubernetes.svg"
+  },
+  {
+    "id": "langchain",
+    "title": "LangChain",
+    "categories": [
+      "AI",
+      "Framework",
+      "Library"
+    ],
+    "url": "https://www.langchain.com/",
+    "route": "/library/langchain-logo.svg",
+    "wordmark": {
+      "light": "/library/langchain-wordmark-light.svg",
+      "dark": "/library/langchain-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "laravel",
+    "title": "Laravel",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://laravel.com/",
+    "route": "/library/laravel.svg"
+  },
+  {
+    "id": "layers",
+    "title": "Layers",
+    "categories": [
+      "Design"
+    ],
+    "url": "https://layers.to/",
+    "route": {
+      "light": "/library/layers_light.svg",
+      "dark": "/library/layers_dark.svg"
+    }
+  },
+  {
+    "id": "leap-wallet",
+    "title": "Leap Wallet",
+    "categories": [
+      "Crypto",
+      "Software",
+      "Payment"
+    ],
+    "url": "https://leapwallet.io/",
+    "route": "/library/leap-wallet.svg",
+    "wordmark": {
+      "light": "/library/leap-wallet-wordmark-light.svg",
+      "dark": "/library/leap-wallet-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "learnthis",
+    "title": "LearnThis",
+    "categories": [
+      "Education"
+    ],
+    "url": "https://learnthisacademy.com",
+    "route": "/library/learnthis.svg"
+  },
+  {
+    "id": "leedlime",
+    "title": "Leedlime",
+    "categories": [
+      "AI",
+      "Software",
+      "Automation"
+    ],
+    "url": "https://leedlime.com",
+    "route": "/library/leedlime.svg"
+  },
+  {
+    "id": "lemon-squeezy",
+    "title": "Lemon Squeezy",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.lemonsqueezy.com",
+    "route": "/library/lemonsqueezy.svg"
+  },
+  {
+    "id": "lightroom",
+    "title": "Lightroom",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design"
+    ],
+    "url": "https://www.adobe.com/products/photoshop-lightroom",
+    "route": "/library/lightroom.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "lightroom-classic",
+    "title": "Lightroom Classic",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design"
+    ],
+    "url": "https://www.adobe.com/products/photoshop-lightroom-classic",
+    "route": "/library/lightroom-classic.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "linear",
+    "title": "Linear",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://linear.app/",
+    "route": "/library/linear.svg"
+  },
+  {
+    "id": "link",
+    "title": "Link",
+    "categories": [
+      "Crypto"
+    ],
+    "url": "https://chain.link/",
+    "route": "/library/link.svg",
+    "wordmark": {
+      "light": "/library/link-wordmark-light.svg",
+      "dark": "/library/link-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "linkedin",
+    "title": "LinkedIn",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://www.linkedin.com/",
+    "route": "/library/linkedin.svg",
+    "brandUrl": "https://brand.linkedin.com/"
+  },
+  {
+    "id": "linux",
+    "title": "Linux",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.linux.org/",
+    "route": "/library/linux.svg"
+  },
+  {
+    "id": "lit",
+    "title": "Lit",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://lit.dev/",
+    "route": "/library/lit.svg"
+  },
+  {
+    "id": "litecoin",
+    "title": "Litecoin",
+    "categories": [
+      "Crypto"
+    ],
+    "url": "https://litecoin.org/",
+    "route": "/library/litecoin.svg"
+  },
+  {
+    "id": "locofy",
+    "title": "Locofy",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://www.locofy.ai/",
+    "route": "/library/locofy.svg"
+  },
+  {
+    "id": "logbrew",
+    "title": "LogBrew",
+    "categories": [
+      "Devtool",
+      "Software"
+    ],
+    "url": "https://logbrew.co/",
+    "route": "/library/logbrew.svg",
+    "wordmark": {
+      "light": "/library/logbrew-wordmark-light.svg",
+      "dark": "/library/logbrew-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "loom",
+    "title": "Loom",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.loom.com/",
+    "route": "/library/loom.svg"
+  },
+  {
+    "id": "lottiefiles",
+    "title": "LottieFiles",
+    "categories": [
+      "Design"
+    ],
+    "url": "https://lottiefiles.com/",
+    "route": "/library/lottiefiles.svg",
+    "wordmark": {
+      "light": "/library/lottiefiles-wordmark-light.svg",
+      "dark": "/library/lottiefiles-wordmark-dark.svg"
+    },
+    "brandUrl": "https://lottiefiles.com/brand-assets"
+  },
+  {
+    "id": "lottielab",
+    "title": "Lottielab",
+    "categories": [
+      "Design"
+    ],
+    "url": "https://www.lottielab.com/",
+    "route": "/library/lottielab.svg"
+  },
+  {
+    "id": "lovable",
+    "title": "Lovable",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://lovable.dev/",
+    "route": "/library/lovable.svg",
+    "brandUrl": "https://lovable.dev/brand"
+  },
+  {
+    "id": "lua",
+    "title": "Lua",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://lua.org/",
+    "route": "/library/lua.svg"
+  },
+  {
+    "id": "magic-ui",
+    "title": "Magic UI",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://magicui.design/",
+    "route": "/library/magicui.svg"
+  },
+  {
+    "id": "manifest",
+    "title": "Manifest",
+    "categories": [
+      "Software",
+      "AI",
+      "Database"
+    ],
+    "url": "https://manifest.build",
+    "route": "/library/manifest.svg",
+    "brandUrl": "https://manifest.build/brand-assets"
+  },
+  {
+    "id": "mantine",
+    "title": "Mantine",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://mantine.dev",
+    "route": "/library/mantine.svg"
+  },
+  {
+    "id": "manus",
+    "title": "Manus",
+    "categories": [
+      "AI",
+      "Software"
+    ],
+    "url": "https://www.manus.ai/",
+    "route": {
+      "light": "/library/manus.svg",
+      "dark": "/library/manus-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/manus-wordmark.svg",
+      "dark": "/library/manus-wordmark-dark.svg"
+    },
+    "brandUrl": "https://www.manus.ai/brand"
+  },
+  {
+    "id": "manzdev",
+    "title": "ManzDev",
+    "categories": [
+      "Community"
+    ],
+    "url": "https://manz.dev/",
+    "route": "/library/manzdev.svg"
+  },
+  {
+    "id": "mariadb",
+    "title": "MariaDB",
+    "categories": [
+      "Database"
+    ],
+    "url": "https://mariadb.org/",
+    "route": "/library/mariadb.svg"
+  },
+  {
+    "id": "markdown",
+    "title": "Markdown",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://www.markdownguide.org/",
+    "route": {
+      "light": "/library/markdown-light.svg",
+      "dark": "/library/markdown-dark.svg"
+    }
+  },
+  {
+    "id": "mastodon",
+    "title": "Mastodon",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://joinmastodon.org/",
+    "route": "/library/mastodon.svg"
+  },
+  {
+    "id": "mastra",
+    "title": "Mastra",
+    "categories": [
+      "AI",
+      "Framework"
+    ],
+    "url": "https://mastra.ai/",
+    "route": {
+      "light": "/library/mastra-icon-light.svg",
+      "dark": "/library/mastra-icon-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/mastra-wordmark-light.svg",
+      "dark": "/library/mastra-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "material-ui",
+    "title": "Material UI",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://mui.com/",
+    "route": "/library/materialui.svg"
+  },
+  {
+    "id": "matlab",
+    "title": "matlab",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://www.mathworks.com/products/matlab.html",
+    "route": "/library/matlab.svg"
+  },
+  {
+    "id": "matrix",
+    "title": "Matrix",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://matrix.org/",
+    "route": {
+      "light": "/library/matrix-light.svg",
+      "dark": "/library/matrix-dark.svg"
+    }
+  },
+  {
+    "id": "mattermost",
+    "title": "Mattermost",
+    "categories": [
+      "Software"
+    ],
+    "url": "http://mattermost.com/",
+    "route": {
+      "light": "/library/mattermost-light.svg",
+      "dark": "/library/mattermost-dark.svg"
+    }
+  },
+  {
+    "id": "media-encoder",
+    "title": "Media Encoder",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design",
+      "Entertainment"
+    ],
+    "url": "https://www.adobe.com/products/media-encoder",
+    "route": "/library/media-encoder.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "media-server",
+    "title": "Media Server",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Hosting",
+      "Entertainment"
+    ],
+    "url": "https://www.adobe.com/products/flashmediaserver",
+    "route": "/library/media-server.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "mediawiki",
+    "title": "MediaWiki",
+    "categories": [
+      "Software",
+      "CMS"
+    ],
+    "url": "https://www.mediawiki.org/",
+    "route": "/library/mediawiki.svg",
+    "wordmark": {
+      "light": "/library/mediawiki-wordmark-light.svg",
+      "dark": "/library/mediawiki-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "medusa",
+    "title": "Medusa",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://medusajs.com/",
+    "route": "/library/medusa.svg"
+  },
+  {
+    "id": "mercado-libre",
+    "title": "Mercado Libre",
+    "categories": [
+      "Marketplace",
+      "Platform"
+    ],
+    "url": "https://www.mercadolibre.com",
+    "route": "/library/mercado-libre.svg",
+    "wordmark": "/library/mercado-libre-wordmark.svg"
+  },
+  {
+    "id": "mercado-pago",
+    "title": "Mercado Pago",
+    "categories": [
+      "Payment"
+    ],
+    "url": "https://www.mercadopago.com/developers/",
+    "route": "/library/mercado-pago.svg",
+    "wordmark": "/library/mercado-pago-wordmark.svg"
+  },
+  {
+    "id": "mermaid",
+    "title": "Mermaid",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://mermaid.js.org/",
+    "route": {
+      "light": "/library/mermaid-logo-light.svg",
+      "dark": "/library/mermaid-logo-dark.svg"
+    }
+  },
+  {
+    "id": "messenger",
+    "title": "Messenger",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://www.messenger.com/",
+    "route": "/library/messenger.svg"
+  },
+  {
+    "id": "meta",
+    "title": "Meta",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://about.meta.com/es/",
+    "route": "/library/meta.svg",
+    "brandUrl": "https://about.meta.com/brand/resources/"
+  },
+  {
+    "id": "metamask",
+    "title": "MetaMask",
+    "categories": [
+      "Crypto"
+    ],
+    "url": "https://metamask.io/",
+    "route": "/library/metamask.svg"
+  },
+  {
+    "id": "microsoft",
+    "title": "Microsoft",
+    "categories": [
+      "Software",
+      "Microsoft"
+    ],
+    "url": "https://www.microsoft.com/",
+    "route": "/library/microsoft.svg"
+  },
+  {
+    "id": "microsoft-net",
+    "title": "Microsoft .NET",
+    "categories": [
+      "Framework",
+      "Library",
+      "Devtool",
+      "Microsoft"
+    ],
+    "url": "https://dotnet.microsoft.com",
+    "route": "/library/dotnet.svg"
+  },
+  {
+    "id": "microsoft-access",
+    "title": "Microsoft Access",
+    "categories": [
+      "Database",
+      "Microsoft"
+    ],
+    "url": "https://www.microsoft.com/microsoft-365/access",
+    "route": "/library/microsoft-access.svg"
+  },
+  {
+    "id": "microsoft-azure",
+    "title": "Microsoft Azure",
+    "categories": [
+      "Software",
+      "Microsoft"
+    ],
+    "url": "https://azure.microsoft.com/",
+    "route": "/library/azure.svg"
+  },
+  {
+    "id": "microsoft-clipchamp",
+    "title": "Microsoft Clipchamp",
+    "categories": [
+      "Software",
+      "Design",
+      "Entertainment",
+      "Microsoft"
+    ],
+    "url": "https://clipchamp.com/",
+    "route": "/library/microsoft-clipchamp.svg"
+  },
+  {
+    "id": "microsoft-copilot",
+    "title": "Microsoft Copilot",
+    "categories": [
+      "AI",
+      "Software",
+      "Devtool",
+      "Microsoft"
+    ],
+    "url": "https://copilot.microsoft.com/",
+    "route": "/library/microsoft-copilot.svg"
+  },
+  {
+    "id": "microsoft-defender",
+    "title": "Microsoft Defender",
+    "categories": [
+      "Cybersecurity",
+      "Software",
+      "Microsoft"
+    ],
+    "url": "https://www.microsoft.com/microsoft-365/microsoft-defender-for-individuals",
+    "route": "/library/microsoft-defender.svg"
+  },
+  {
+    "id": "microsoft-designer",
+    "title": "Microsoft Designer",
+    "categories": [
+      "Design",
+      "AI",
+      "Software",
+      "Microsoft"
+    ],
+    "url": "https://designer.microsoft.com/",
+    "route": "/library/microsoft-designer.svg"
+  },
+  {
+    "id": "microsoft-editor",
+    "title": "Microsoft Editor",
+    "categories": [
+      "Software",
+      "AI",
+      "Microsoft"
+    ],
+    "url": "https://www.microsoft.com/microsoft-365/microsoft-editor",
+    "route": "/library/microsoft-editor.svg"
+  },
+  {
+    "id": "microsoft-excel",
+    "title": "Microsoft Excel",
+    "categories": [
+      "Software",
+      "Microsoft"
+    ],
+    "url": "https://www.microsoft.com/microsoft-365/excel",
+    "route": "/library/microsoft-excel.svg"
+  },
+  {
+    "id": "microsoft-office",
+    "title": "Microsoft Office",
+    "categories": [
+      "Microsoft",
+      "Software"
+    ],
+    "url": "https://www.office.com/",
+    "route": "/library/microsoft-office.svg"
+  },
+  {
+    "id": "microsoft-onedrive",
+    "title": "Microsoft OneDrive",
+    "categories": [
+      "Hosting",
+      "Software",
+      "Microsoft"
+    ],
+    "url": "https://www.microsoft.com/microsoft-365/onedrive/online-cloud-storage",
+    "route": "/library/microsoft-onedrive.svg"
+  },
+  {
+    "id": "microsoft-onenote",
+    "title": "Microsoft OneNote",
+    "categories": [
+      "Software",
+      "Microsoft"
+    ],
+    "url": "https://www.microsoft.com/microsoft-365/onenote/digital-note-taking-app",
+    "route": "/library/microsoft-onenote.svg"
+  },
+  {
+    "id": "microsoft-outlook",
+    "title": "Microsoft Outlook",
+    "categories": [
+      "Software",
+      "Microsoft"
+    ],
+    "url": "https://www.microsoft.com/microsoft-365/outlook/email-and-calendar-software-application",
+    "route": "/library/microsoft-outlook.svg"
+  },
+  {
+    "id": "microsoft-powerpoint",
+    "title": "Microsoft PowerPoint",
+    "categories": [
+      "Software",
+      "Design",
+      "Microsoft"
+    ],
+    "url": "https://www.microsoft.com/microsoft-365/powerpoint",
+    "route": "/library/microsoft-powerpoint.svg"
+  },
+  {
+    "id": "microsoft-sharepoint",
+    "title": "Microsoft SharePoint",
+    "categories": [
+      "Hosting",
+      "Software",
+      "Community",
+      "Microsoft"
+    ],
+    "url": "https://www.microsoft.com/microsoft-365/sharepoint/collaboration-software",
+    "route": "/library/microsoft-sharepoint.svg"
+  },
+  {
+    "id": "microsoft-sql-server",
+    "title": "Microsoft SQL Server",
+    "categories": [
+      "Database",
+      "Microsoft"
+    ],
+    "url": "https://www.microsoft.com/en-us/sql-server/",
+    "route": "/library/sql-server.svg"
+  },
+  {
+    "id": "microsoft-teams",
+    "title": "Microsoft Teams",
+    "categories": [
+      "Software",
+      "Community",
+      "Microsoft"
+    ],
+    "url": "https://www.microsoft.com/microsoft-teams/group-chat-software",
+    "route": "/library/microsoft-teams.svg"
+  },
+  {
+    "id": "microsoft-todo",
+    "title": "Microsoft Todo",
+    "categories": [
+      "Software",
+      "Microsoft"
+    ],
+    "url": "https://to-do.office.com/",
+    "route": "/library/microsoft-todo.svg"
+  },
+  {
+    "id": "microsoft-word",
+    "title": "Microsoft Word",
+    "categories": [
+      "Software",
+      "Microsoft"
+    ],
+    "url": "https://www.microsoft.com/microsoft-365/word",
+    "route": "/library/microsoft-word.svg"
+  },
+  {
+    "id": "midday",
+    "title": "Midday",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://midday.ai/",
+    "route": "/library/midday.svg"
+  },
+  {
+    "id": "midjourney",
+    "title": "Midjourney",
+    "categories": [
+      "AI",
+      "Software"
+    ],
+    "url": "https://www.midjourney.com/",
+    "route": {
+      "light": "/library/midjourney.svg",
+      "dark": "/library/midjourney-dark.svg"
+    }
+  },
+  {
+    "id": "midudev",
+    "title": "midudev",
+    "categories": [
+      "Community"
+    ],
+    "url": "https://midu.dev",
+    "route": "/library/midudev.svg"
+  },
+  {
+    "id": "milanote",
+    "title": "Milanote",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://milanote.com",
+    "route": {
+      "light": "/library/milanote-light.svg",
+      "dark": "/library/milanote-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/milanote-wordmark-light.svg",
+      "dark": "/library/milanote-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "million",
+    "title": "Million",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://million.dev/",
+    "route": "/library/million.svg"
+  },
+  {
+    "id": "mintlify",
+    "title": "Mintlify",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://mintlify.com/",
+    "route": "/library/mintlify.svg",
+    "wordmark": {
+      "light": "/library/mintlify_wordmark_light.svg",
+      "dark": "/library/mintlify_wordmark_dark.svg"
+    }
+  },
+  {
+    "id": "mistral-ai",
+    "title": "Mistral AI",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://mistral.ai/",
+    "route": "/library/mistral-ai_logo.svg",
+    "wordmark": "/library/mistral-ai_wordmark.svg"
+  },
+  {
+    "id": "mocha",
+    "title": "Mocha",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://getmocha.com/",
+    "route": {
+      "light": "/library/mocha-light.svg",
+      "dark": "/library/mocha-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/mocha-light_wordmark.svg",
+      "dark": "/library/mocha-dark_wordmark.svg"
+    }
+  },
+  {
+    "id": "model-context-protocol",
+    "title": "Model Context Protocol",
+    "categories": [
+      "AI",
+      "Framework"
+    ],
+    "url": "https://modelcontextprotocol.io/",
+    "route": {
+      "light": "/library/model-context-protocol-light.svg",
+      "dark": "/library/model-context-protocol-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/model-context-protocol-wordmark-light.svg",
+      "dark": "/library/model-context-protocol-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "monero",
+    "title": "Monero",
+    "categories": [
+      "Crypto"
+    ],
+    "url": "https://www.getmonero.org/",
+    "route": "/library/monero.svg"
+  },
+  {
+    "id": "mongodb",
+    "title": "MongoDB",
+    "categories": [
+      "Database"
+    ],
+    "url": "https://www.mongodb.com",
+    "route": {
+      "light": "/library/mongodb-icon-light.svg",
+      "dark": "/library/mongodb-icon-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/mongodb-wordmark-light.svg",
+      "dark": "/library/mongodb-wordmark-dark.svg"
+    },
+    "brandUrl": "https://www.mongodb.com/company/newsroom/brand-resources"
+  },
+  {
+    "id": "monkeytype",
+    "title": "Monkeytype",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://monkeytype.com/",
+    "route": "/library/monkeytype.svg",
+    "wordmark": {
+      "light": "/library/monkeytype-wordmark-light.svg",
+      "dark": "/library/monkeytype-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "moon",
+    "title": "Moon",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://moonjs.org/",
+    "route": "/library/moon.svg"
+  },
+  {
+    "id": "motion",
+    "title": "Motion",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://motion.dev/",
+    "route": {
+      "light": "/library/motion.svg",
+      "dark": "/library/motion_dark.svg"
+    }
+  },
+  {
+    "id": "mulesoft",
+    "title": "Mulesoft",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.mulesoft.com/",
+    "route": "/library/mulesoft.svg"
+  },
+  {
+    "id": "muse",
+    "title": "Muse",
+    "categories": [
+      "AI",
+      "Platform"
+    ],
+    "url": "https://ai.meta.com/muse/",
+    "route": "/library/muse.svg"
+  },
+  {
+    "id": "mysql",
+    "title": "MySQL",
+    "categories": [
+      "Database"
+    ],
+    "url": "https://www.mysql.com",
+    "route": {
+      "light": "/library/mysql-icon-light.svg",
+      "dark": "/library/mysql-icon-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/mysql-wordmark-light.svg",
+      "dark": "/library/mysql-wordmark-dark.svg"
+    },
+    "brandUrl": "https://www.mysql.com/about/legal/logos.html"
+  },
+  {
+    "id": "n8n",
+    "title": "n8n",
+    "categories": [
+      "Platform",
+      "Automation",
+      "AI"
+    ],
+    "url": "https://n8n.io/",
+    "route": "/library/n8n.svg",
+    "wordmark": {
+      "light": "/library/n8n-wordmark-light.svg",
+      "dark": "/library/n8n-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "nano",
+    "title": "Nano",
+    "categories": [
+      "Crypto"
+    ],
+    "url": "https://nano.org",
+    "route": {
+      "light": "/library/nano.svg",
+      "dark": "/library/nano-white.svg"
+    },
+    "wordmark": {
+      "light": "/library/nano-wordmark.svg",
+      "dark": "/library/nano-wordmark-white.svg"
+    },
+    "brandUrl": "https://assets.nano.org/"
+  },
+  {
+    "id": "neon",
+    "title": "Neon",
+    "categories": [
+      "Database"
+    ],
+    "url": "https://neon.com/",
+    "route": "/library/neon.svg",
+    "wordmark": {
+      "light": "/library/neon-wordmark-light.svg",
+      "dark": "/library/neon-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "neovim",
+    "title": "Neovim",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://neovim.io/",
+    "route": "/library/neovim.svg"
+  },
+  {
+    "id": "nestjs",
+    "title": "NestJS",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://nestjs.com/",
+    "route": "/library/nestjs.svg"
+  },
+  {
+    "id": "netflix",
+    "title": "Netflix",
+    "categories": [
+      "Entertainment"
+    ],
+    "url": "https://www.netflix.com",
+    "route": "/library/netflix-icon.svg",
+    "wordmark": "/library/netflix-wordmark.svg",
+    "brandUrl": "https://brand.netflix.com/en/assets/logos"
+  },
+  {
+    "id": "netlify",
+    "title": "Netlify",
+    "categories": [
+      "Hosting"
+    ],
+    "url": "https://www.netlify.com/",
+    "route": "/library/netlify.svg"
+  },
+  {
+    "id": "next-js",
+    "title": "Next.js",
+    "categories": [
+      "Framework",
+      "Vercel"
+    ],
+    "url": "https://nextjs.org/",
+    "route": "/library/nextjs_icon_dark.svg",
+    "wordmark": {
+      "light": "/library/nextjs_logo_light.svg",
+      "dark": "/library/nextjs_logo_dark.svg"
+    }
+  },
+  {
+    "id": "nginx",
+    "title": "Nginx",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://nginx.org/",
+    "route": "/library/nginx.svg"
+  },
+  {
+    "id": "ngrok",
+    "title": "Ngrok",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://ngrok.com",
+    "route": {
+      "light": "/library/ngrok-light.svg",
+      "dark": "/library/ngrok-dark.svg"
+    }
+  },
+  {
+    "id": "nhost",
+    "title": "NHost",
+    "categories": [
+      "Hosting"
+    ],
+    "url": "https://nhost.io/",
+    "route": "/library/nhost.svg"
+  },
+  {
+    "id": "node-js",
+    "title": "Node.js",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://nodejs.org/",
+    "route": "/library/nodejs.svg",
+    "brandUrl": "https://nodejs.org/en/about/branding"
+  },
+  {
+    "id": "notion",
+    "title": "Notion",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://notion.so/",
+    "route": "/library/notion.svg"
+  },
+  {
+    "id": "npm",
+    "title": "NPM",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.npmjs.com/",
+    "route": "/library/npm.svg",
+    "wordmark": "/library/npm-wordmark.svg"
+  },
+  {
+    "id": "nuget",
+    "title": "Nuget",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.nuget.org/",
+    "route": "/library/nuget.svg"
+  },
+  {
+    "id": "nuqs",
+    "title": "nuqs",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://nuqs.47ng.com/",
+    "route": {
+      "light": "/library/nuqs.svg",
+      "dark": "/library/nuqs_dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/nuqs-wordmark.svg",
+      "dark": "/library/nuqs-wordmark_dark.svg"
+    }
+  },
+  {
+    "id": "nuxt",
+    "title": "Nuxt",
+    "categories": [
+      "Framework",
+      "Nuxt"
+    ],
+    "url": "https://nuxt.com/",
+    "route": "/library/nuxt.svg",
+    "wordmark": {
+      "light": "/library/nuxt-wordmark-light.svg",
+      "dark": "/library/nuxt-wordmark-dark.svg"
+    },
+    "brandUrl": "https://nuxt.com/design-kit"
+  },
+  {
+    "id": "nuxt-content",
+    "title": "Nuxt Content",
+    "categories": [
+      "Library",
+      "Nuxt"
+    ],
+    "url": "https://content.nuxt.com/",
+    "route": {
+      "light": "/library/nuxt-content-wordmark-light.svg",
+      "dark": "/library/nuxt-content-wordmark-dark.svg"
+    },
+    "brandUrl": "https://nuxt.com/design-kit"
+  },
+  {
+    "id": "nuxt-studio",
+    "title": "Nuxt Studio",
+    "categories": [
+      "Library",
+      "Nuxt"
+    ],
+    "url": "https://studio.nuxt.com/",
+    "route": {
+      "light": "/library/nuxt-studio-wordmark-light.svg",
+      "dark": "/library/nuxt-studio-wordmark-dark.svg"
+    },
+    "brandUrl": "https://nuxt.com/design-kit"
+  },
+  {
+    "id": "nuxt-ui",
+    "title": "Nuxt UI",
+    "categories": [
+      "Library",
+      "Nuxt"
+    ],
+    "url": "https://ui.nuxt.com/",
+    "route": {
+      "light": "/library/nuxt-ui-wordmark-light.svg",
+      "dark": "/library/nuxt-ui-wordmark-dark.svg"
+    },
+    "brandUrl": "https://nuxt.com/design-kit"
+  },
+  {
+    "id": "nuxthub",
+    "title": "NuxtHub",
+    "categories": [
+      "Library",
+      "Nuxt"
+    ],
+    "url": "https://hub.nuxt.com/",
+    "route": "/library/nuxthub.svg",
+    "wordmark": {
+      "light": "/library/nuxthub-wordmark-light.svg",
+      "dark": "/library/nuxthub-wordmark-dark.svg"
+    },
+    "brandUrl": "https://nuxt.com/design-kit"
+  },
+  {
+    "id": "nvidia",
+    "title": "NVIDIA",
+    "categories": [
+      "AI",
+      "Hardware",
+      "Platform"
+    ],
+    "url": "https://www.nvidia.com",
+    "route": {
+      "light": "/library/nvidia-icon-light.svg",
+      "dark": "/library/nvidia-icon-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/nvidia-wordmark-light.svg",
+      "dark": "/library/nvidia-wordmark-dark.svg"
+    },
+    "brandUrl": "https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage"
+  },
+  {
+    "id": "nx",
+    "title": "Nx",
+    "categories": [
+      "Devtool",
+      "Monorepo"
+    ],
+    "url": "https://nx.dev",
+    "route": {
+      "light": "/library/nx_light.svg",
+      "dark": "/library/nx_dark.svg"
+    },
+    "brandUrl": "https://nx.dev/brands"
+  },
+  {
+    "id": "obs",
+    "title": "OBS",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://obsproject.com/",
+    "route": "/library/obs.svg"
+  },
+  {
+    "id": "obsidian",
+    "title": "Obsidian",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://obsidian.md/",
+    "route": "/library/obsidian.svg",
+    "brandUrl": "https://obsidian.md/brand"
+  },
+  {
+    "id": "ollama",
+    "title": "Ollama",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://www.ollama.com/",
+    "route": {
+      "light": "/library/ollama_light.svg",
+      "dark": "/library/ollama_dark.svg"
+    }
+  },
+  {
+    "id": "open-webui",
+    "title": "Open WebUI",
+    "categories": [
+      "AI",
+      "Software"
+    ],
+    "url": "https://openwebui.com/",
+    "route": "/library/openwebui.svg"
+  },
+  {
+    "id": "openai",
+    "title": "OpenAI",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://openai.com/",
+    "route": {
+      "light": "/library/openai.svg",
+      "dark": "/library/openai_dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/openai_wordmark_light.svg",
+      "dark": "/library/openai_wordmark_dark.svg"
+    },
+    "brandUrl": "https://openai.com/brand/"
+  },
+  {
+    "id": "openbootcamp",
+    "title": "OpenBootcamp",
+    "categories": [
+      "Education"
+    ],
+    "url": "https://open-bootcamp.com/",
+    "route": "/library/openbootcamp.svg"
+  },
+  {
+    "id": "openclaw",
+    "title": "OpenClaw",
+    "categories": [
+      "AI",
+      "Software"
+    ],
+    "url": "https://openclaw.ai/",
+    "route": "/library/openclaw.svg"
+  },
+  {
+    "id": "opencode",
+    "title": "OpenCode",
+    "categories": [
+      "AI",
+      "Software"
+    ],
+    "url": "https://opencode.ai/",
+    "route": {
+      "light": "/library/opencode.svg",
+      "dark": "/library/opencode-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/opencode-wordmark.svg",
+      "dark": "/library/opencode-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "openhunts",
+    "title": "OpenHunts",
+    "categories": [
+      "Community"
+    ],
+    "url": "https://openhunts.com",
+    "route": "/library/openhunts.svg"
+  },
+  {
+    "id": "openrouter",
+    "title": "OpenRouter",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://openrouter.ai/",
+    "route": {
+      "light": "/library/openrouter_light.svg",
+      "dark": "/library/openrouter_dark.svg"
+    }
+  },
+  {
+    "id": "opensea",
+    "title": "OpenSea",
+    "categories": [
+      "Crypto"
+    ],
+    "url": "https://opensea.io/",
+    "route": "/library/opensea.svg"
+  },
+  {
+    "id": "opera",
+    "title": "Opera",
+    "categories": [
+      "Browser"
+    ],
+    "url": "https://www.opera.com",
+    "route": "/library/opera.svg",
+    "brandUrl": "https://brand.opera.com/"
+  },
+  {
+    "id": "orshot",
+    "title": "Orshot",
+    "categories": [
+      "Platform",
+      "Design",
+      "Automation",
+      "AI"
+    ],
+    "url": "https://orshot.com",
+    "route": "/library/orshot.svg",
+    "wordmark": {
+      "light": "/library/orshot_wordmark_light.svg",
+      "dark": "/library/orshot_wordmark_dark.svg"
+    },
+    "brandUrl": "https://orshot.com/brand"
+  },
+  {
+    "id": "ossium",
+    "title": "Ossium",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://ossium.in/",
+    "route": "/library/ossium_logo.svg",
+    "brandUrl": "https://ossium.in/brand"
+  },
+  {
+    "id": "oxc",
+    "title": "Oxc",
+    "categories": [
+      "Devtool",
+      "VoidZero"
+    ],
+    "url": "https://oxc.rs/",
+    "route": "/library/oxc.svg"
+  },
+  {
+    "id": "pandacss",
+    "title": "PandaCSS",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://panda-css.com/",
+    "route": "/library/pandacss.svg"
+  },
+  {
+    "id": "paper",
+    "title": "Paper",
+    "categories": [
+      "Design",
+      "Software",
+      "Platform"
+    ],
+    "url": "https://paper.design/",
+    "route": "/library/paper.svg",
+    "wordmark": {
+      "light": "/library/paper-wordmark-light.svg",
+      "dark": "/library/paper-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "parcel",
+    "title": "Parcel",
+    "categories": [
+      "Compiler"
+    ],
+    "url": "https://parceljs.org/",
+    "route": "/library/parcel.svg"
+  },
+  {
+    "id": "patreon",
+    "title": "Patreon",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://www.patreon.com/",
+    "route": {
+      "light": "/library/patreon.svg",
+      "dark": "/library/patreon_dark.svg"
+    }
+  },
+  {
+    "id": "payload-cms",
+    "title": "Payload CMS",
+    "categories": [
+      "CMS"
+    ],
+    "url": "https://payloadcms.com",
+    "route": {
+      "light": "/library/payload.svg",
+      "dark": "/library/payload_dark.svg"
+    }
+  },
+  {
+    "id": "paypal",
+    "title": "PayPal",
+    "categories": [
+      "Payment"
+    ],
+    "url": "https://paypal.com",
+    "route": "/library/paypal.svg",
+    "wordmark": "/library/paypal-wordmark.svg"
+  },
+  {
+    "id": "pdf",
+    "title": "PDF",
+    "categories": [
+      "Library",
+      "Design",
+      "Education"
+    ],
+    "url": "https://www.adobe.com/acrobat.html",
+    "route": "/library/pdf.svg"
+  },
+  {
+    "id": "peerlist",
+    "title": "Peerlist",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://www.peerlist.io/",
+    "route": "/library/peerlist.svg"
+  },
+  {
+    "id": "penpot",
+    "title": "Penpot",
+    "categories": [
+      "Design"
+    ],
+    "url": "https://penpot.app/",
+    "route": {
+      "light": "/library/penpot.svg",
+      "dark": "/library/penpot_dark.svg"
+    }
+  },
+  {
+    "id": "perplexity-ai",
+    "title": "Perplexity AI",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://perplexity.ai/",
+    "route": "/library/perplexity.svg",
+    "wordmark": {
+      "light": "/library/perplexity_wordmark_light.svg",
+      "dark": "/library/perplexity_wordmark_dark.svg"
+    }
+  },
+  {
+    "id": "perspective",
+    "title": "Perspective",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://perspective.co/",
+    "route": {
+      "light": "/library/perspective-light.svg",
+      "dark": "/library/perspective-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/perspective-wordmark-light.svg",
+      "dark": "/library/perspective-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "photopea",
+    "title": "Photopea",
+    "categories": [
+      "Design",
+      "Software"
+    ],
+    "url": "https://www.photopea.com/",
+    "route": "/library/photopea.svg"
+  },
+  {
+    "id": "photoshop",
+    "title": "Photoshop",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design"
+    ],
+    "url": "https://www.adobe.com/products/photoshop",
+    "route": "/library/photoshop.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "photoshop-2",
+    "title": "Photoshop",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design"
+    ],
+    "url": "https://www.adobe.com/products/photoshop",
+    "route": "/library/ps_appicon_64_grayscale.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "photoshop-camera",
+    "title": "Photoshop Camera",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design",
+      "Entertainment"
+    ],
+    "url": "https://www.adobe.com/products/photoshop-camera",
+    "route": "/library/photoshop-camera.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "photoshop-elements",
+    "title": "Photoshop Elements",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design"
+    ],
+    "url": "https://www.adobe.com/products/photoshop-elements",
+    "route": "/library/photoshop-elements.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "photoshop-express",
+    "title": "Photoshop Express",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design",
+      "Entertainment"
+    ],
+    "url": "https://www.adobe.com/express/photoshop",
+    "route": "/library/photoshop-express.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "php",
+    "title": "Php",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://www.php.net/",
+    "route": {
+      "light": "/library/php.svg",
+      "dark": "/library/php_dark.svg"
+    }
+  },
+  {
+    "id": "pi",
+    "title": "Pi",
+    "categories": [
+      "AI",
+      "Devtool"
+    ],
+    "url": "https://pi.dev",
+    "route": "/library/pi.svg",
+    "brandUrl": "https://pi.dev/press-kit"
+  },
+  {
+    "id": "pi-2",
+    "title": "Pi",
+    "categories": [
+      "AI",
+      "Devtool"
+    ],
+    "url": "https://pi.dev",
+    "route": {
+      "light": "/library/pi-light.svg",
+      "dark": "/library/pi-dark.svg"
+    },
+    "brandUrl": "https://pi.dev/press-kit"
+  },
+  {
+    "id": "pinia",
+    "title": "Pinia",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://pinia.vuejs.org/",
+    "route": "/library/pinia.svg"
+  },
+  {
+    "id": "pinterest",
+    "title": "Pinterest",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://pinterest.com/",
+    "route": "/library/pinterest.svg"
+  },
+  {
+    "id": "pitch",
+    "title": "Pitch",
+    "categories": [
+      "Design"
+    ],
+    "url": "https://pitch.com",
+    "route": "/library/pitch.svg"
+  },
+  {
+    "id": "plainsignal",
+    "title": "PlainSignal",
+    "categories": [
+      "Analytics"
+    ],
+    "url": "https://plainsignal.com/",
+    "route": "/library/plainsignal.svg"
+  },
+  {
+    "id": "planetscale",
+    "title": "PlanetScale",
+    "categories": [
+      "Database"
+    ],
+    "url": "https://planetscale.com/",
+    "route": {
+      "light": "/library/planetscale.svg",
+      "dark": "/library/planetscale_dark.svg"
+    }
+  },
+  {
+    "id": "platzi",
+    "title": "Platzi",
+    "categories": [
+      "Education"
+    ],
+    "url": "https://platzi.com/",
+    "route": "/library/platzi.svg"
+  },
+  {
+    "id": "plausible-analytics",
+    "title": "Plausible Analytics",
+    "categories": [
+      "Analytics"
+    ],
+    "url": "https://plausible.io/",
+    "route": "/library/plausible.svg",
+    "brandUrl": "https://plausible.io/trademark"
+  },
+  {
+    "id": "playstation",
+    "title": "PlayStation",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.playstation.com/",
+    "route": "/library/playstation.svg"
+  },
+  {
+    "id": "playwright",
+    "title": "Playwright",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://playwright.dev/",
+    "route": "/library/playwright.svg"
+  },
+  {
+    "id": "pm2",
+    "title": "PM2",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://pm2.io/",
+    "route": "/library/pm2.svg"
+  },
+  {
+    "id": "pnpm",
+    "title": "Pnpm",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://pnpm.io/",
+    "route": {
+      "light": "/library/pnpm.svg",
+      "dark": "/library/pnpm_dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/pnpm_wordmark_light.svg",
+      "dark": "/library/pnpm_wordmark_dark.svg"
+    }
+  },
+  {
+    "id": "pocketbase",
+    "title": "Pocketbase",
+    "categories": [
+      "Database"
+    ],
+    "url": "https://pocketbase.io/",
+    "route": "/library/pocket-base.svg"
+  },
+  {
+    "id": "polar",
+    "title": "Polar",
+    "categories": [
+      "Software",
+      "Payment"
+    ],
+    "url": "https://polar.sh/",
+    "route": {
+      "light": "/library/polar-sh_light.svg",
+      "dark": "/library/polar-sh_dark.svg"
+    }
+  },
+  {
+    "id": "polars",
+    "title": "Polars",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://pola.rs/",
+    "route": "/library/polars-logo.svg"
+  },
+  {
+    "id": "polygon",
+    "title": "Polygon",
+    "categories": [
+      "Crypto"
+    ],
+    "url": "https://polygon.technology/",
+    "route": "/library/matic.svg"
+  },
+  {
+    "id": "poper",
+    "title": "Poper",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://www.poper.ai",
+    "route": "/library/poper.svg"
+  },
+  {
+    "id": "portfolio",
+    "title": "Portfolio",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design",
+      "Entertainment"
+    ],
+    "url": "https://www.adobe.com/creativecloud/photography/portfolio",
+    "route": "/library/portfolio.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "postcss",
+    "title": "PostCSS",
+    "categories": [
+      "Compiler"
+    ],
+    "url": "https://postcss.org/",
+    "route": "/library/postcss.svg",
+    "wordmark": "/library/postcss_wordmark.svg"
+  },
+  {
+    "id": "postgresql",
+    "title": "PostgreSQL",
+    "categories": [
+      "Database"
+    ],
+    "url": "https://www.postgresql.org/",
+    "route": "/library/postgresql.svg",
+    "wordmark": {
+      "light": "/library/postgresql-wordmark-light.svg",
+      "dark": "/library/postgresql-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "posthog",
+    "title": "PostHog",
+    "categories": [
+      "Devtool"
+    ],
+    "url": "https://posthog.com/",
+    "route": "/library/posthog.svg",
+    "wordmark": {
+      "light": "/library/posthog-wordmark.svg",
+      "dark": "/library/posthog-wordmark_dark.svg"
+    },
+    "brandUrl": "https://posthog.com/handbook/company/brand-assets"
+  },
+  {
+    "id": "postman",
+    "title": "Postman",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.getpostman.com/",
+    "route": "/library/postman.svg"
+  },
+  {
+    "id": "postqued",
+    "title": "Postqued",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://postqued.com",
+    "route": {
+      "light": "/library/postqued-light.svg",
+      "dark": "/library/postqued-dark.svg"
+    }
+  },
+  {
+    "id": "powershell",
+    "title": "PowerShell",
+    "categories": [
+      "Language",
+      "Microsoft"
+    ],
+    "url": "https://learn.microsoft.com/en-us/powershell/",
+    "route": "/library/powershell.svg"
+  },
+  {
+    "id": "powersync",
+    "title": "PowerSync",
+    "categories": [
+      "Sync Engine",
+      "Database",
+      "Library"
+    ],
+    "url": "https://powersync.com/",
+    "route": "/library/powersync.svg",
+    "wordmark": {
+      "light": "/library/powersync-wordmark-light.svg",
+      "dark": "/library/powersync-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "powertoys",
+    "title": "PowerToys",
+    "categories": [
+      "Software",
+      "Microsoft"
+    ],
+    "url": "https://learn.microsoft.com/en-us/windows/powertoys/",
+    "route": "/library/powertoys.svg"
+  },
+  {
+    "id": "preact",
+    "title": "Preact",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://preactjs.com/",
+    "route": "/library/preact.svg"
+  },
+  {
+    "id": "premiere",
+    "title": "Premiere",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design",
+      "Entertainment"
+    ],
+    "url": "https://www.adobe.com/products/premiere",
+    "route": "/library/premiere.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "premiere-elements",
+    "title": "Premiere Elements",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design",
+      "Entertainment"
+    ],
+    "url": "https://www.adobe.com/products/premiere-elements",
+    "route": "/library/premiere-elements.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "premiere-rush",
+    "title": "Premiere Rush",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design",
+      "Entertainment"
+    ],
+    "url": "https://www.adobe.com/products/premiere-rush",
+    "route": "/library/premiere-rush.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "presenter-video-express",
+    "title": "Presenter Video Express",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Education",
+      "Entertainment"
+    ],
+    "url": "https://www.adobe.com/products/presenter.html",
+    "route": "/library/presenter-video-express.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "prettier",
+    "title": "Prettier",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://prettier.io/",
+    "route": {
+      "light": "/library/prettier-icon-light.svg",
+      "dark": "/library/prettier-icon-dark.svg"
+    }
+  },
+  {
+    "id": "prime-video",
+    "title": "Prime video",
+    "categories": [
+      "Entertainment"
+    ],
+    "url": "https://primevideo.com/",
+    "route": "/library/prime-video.svg"
+  },
+  {
+    "id": "prisma",
+    "title": "Prisma",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://prisma.io/",
+    "route": {
+      "light": "/library/prisma.svg",
+      "dark": "/library/prisma_dark.svg"
+    }
+  },
+  {
+    "id": "procure",
+    "title": "Procure",
+    "categories": [
+      "Marketplace"
+    ],
+    "url": "https://procure.biz/",
+    "route": "/library/procure.svg"
+  },
+  {
+    "id": "product-hunt",
+    "title": "Product Hunt",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.producthunt.com/",
+    "route": "/library/producthunt.svg"
+  },
+  {
+    "id": "proton-mail",
+    "title": "Proton Mail",
+    "categories": [
+      "Software",
+      "Privacy",
+      "Communications"
+    ],
+    "url": "https://mail.proton.me",
+    "route": "/library/protonmail.svg",
+    "wordmark": "/library/protonmail-wordmark.svg",
+    "brandUrl": "https://proton.me/media/kit"
+  },
+  {
+    "id": "proton-vpn",
+    "title": "Proton VPN",
+    "categories": [
+      "Software",
+      "Privacy"
+    ],
+    "url": "https://protonvpn.com/",
+    "route": "/library/protonvpn.svg",
+    "wordmark": "/library/protonvpn-wordmark.svg",
+    "brandUrl": "https://proton.me/media/kit"
+  },
+  {
+    "id": "pulumi",
+    "title": "Pulumi",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.pulumi.com/",
+    "route": "/library/pulumi.svg"
+  },
+  {
+    "id": "putio",
+    "title": "putio",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://put.io/",
+    "route": "/library/putio.svg"
+  },
+  {
+    "id": "pycharm",
+    "title": "PyCharm",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.jetbrains.com/pycharm/",
+    "route": "/library/pycharm.svg"
+  },
+  {
+    "id": "python",
+    "title": "Python",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://www.python.org/",
+    "route": "/library/python.svg"
+  },
+  {
+    "id": "qdrant",
+    "title": "Qdrant",
+    "categories": [
+      "Database",
+      "AI"
+    ],
+    "url": "https://qdrant.tech/",
+    "route": {
+      "light": "/library/qdrant-icon-light.svg",
+      "dark": "/library/qdrant-icon-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/qdrant-wordmark-light.svg",
+      "dark": "/library/qdrant-wordmark-dark.svg"
+    },
+    "brandUrl": "https://qdrant.tech/brand-resources/"
+  },
+  {
+    "id": "qt",
+    "title": "Qt",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.qt.io/",
+    "route": "/library/qt.svg"
+  },
+  {
+    "id": "qwen",
+    "title": "Qwen",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://chat.qwenlm.ai/",
+    "route": {
+      "light": "/library/qwen_light.svg",
+      "dark": "/library/qwen_dark.svg"
+    }
+  },
+  {
+    "id": "qwik",
+    "title": "Qwik",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://qwik.builder.io/",
+    "route": "/library/qwik.svg"
+  },
+  {
+    "id": "r",
+    "title": "R",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://www.r-project.org/",
+    "route": {
+      "light": "/library/r.svg",
+      "dark": "/library/r_dark.svg"
+    }
+  },
+  {
+    "id": "radius",
+    "title": "Radius",
+    "categories": [
+      "AI",
+      "Devtool"
+    ],
+    "url": "https://radius.earendil.com",
+    "route": "/library/radius.svg",
+    "wordmark": {
+      "light": "/library/radius-wordmark-light.svg",
+      "dark": "/library/radius-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "radius-2",
+    "title": "Radius",
+    "categories": [
+      "AI",
+      "Devtool"
+    ],
+    "url": "https://radius.earendil.com",
+    "route": {
+      "light": "/library/radius-light.svg",
+      "dark": "/library/radius-dark.svg"
+    }
+  },
+  {
+    "id": "radix-ui",
+    "title": "Radix UI",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://www.radix-ui.com/",
+    "route": {
+      "light": "/library/radix-ui_light.svg",
+      "dark": "/library/radix-ui_dark.svg"
+    }
+  },
+  {
+    "id": "railway",
+    "title": "Railway",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://railway.app/",
+    "route": {
+      "light": "/library/railway.svg",
+      "dark": "/library/railway_dark.svg"
+    }
+  },
+  {
+    "id": "raindrop-io",
+    "title": "Raindrop.io",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://raindrop.io/",
+    "route": "/library/raindrop.svg"
+  },
+  {
+    "id": "randevum",
+    "title": "Randevum",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.randevum.co",
+    "route": "/library/randevum.svg"
+  },
+  {
+    "id": "rapid-api",
+    "title": "Rapid API",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://rapidapi.com",
+    "route": "/library/rapidapi.svg"
+  },
+  {
+    "id": "raspberry-pi",
+    "title": "Raspberry PI",
+    "categories": [
+      "Hardware",
+      "Software"
+    ],
+    "url": "https://www.raspberrypi.com/",
+    "route": "/library/raspberry_pi.svg"
+  },
+  {
+    "id": "raycast",
+    "title": "Raycast",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://raycast.com/",
+    "route": "/library/raycast.svg",
+    "wordmark": {
+      "light": "/library/raycast-wordmark-light.svg",
+      "dark": "/library/raycast-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "react",
+    "title": "React",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://react.dev/",
+    "route": {
+      "light": "/library/react_light.svg",
+      "dark": "/library/react_dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/react_wordmark_light.svg",
+      "dark": "/library/react_wordmark_dark.svg"
+    }
+  },
+  {
+    "id": "react-query",
+    "title": "React Query",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://tanstack.com/query/v4",
+    "route": "/library/reactquery.svg"
+  },
+  {
+    "id": "react-router",
+    "title": "React Router",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://reactrouter.com/en/main",
+    "route": "/library/reactrouter.svg"
+  },
+  {
+    "id": "react-wheel-picker",
+    "title": "React Wheel Picker",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://react-wheel-picker.chanhdai.com",
+    "route": {
+      "light": "/library/react-wheel-picker_light.svg",
+      "dark": "/library/react-wheel-picker_dark.svg"
+    }
+  },
+  {
+    "id": "reddit",
+    "title": "Reddit",
+    "categories": [
+      "Social",
+      "Software"
+    ],
+    "url": "https://www.reddit.com/",
+    "route": "/library/reddit.svg",
+    "wordmark": {
+      "light": "/library/reddit-wordmark-orange.svg",
+      "dark": "/library/reddit-wordmark-white.svg"
+    },
+    "brandUrl": "https://redditinc.com/brand"
+  },
+  {
+    "id": "redis",
+    "title": "Redis",
+    "categories": [
+      "Database"
+    ],
+    "url": "https://redis.io/",
+    "route": "/library/redis.svg"
+  },
+  {
+    "id": "redux",
+    "title": "Redux",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://redux.js.org/",
+    "route": "/library/redux.svg"
+  },
+  {
+    "id": "redwoodjs",
+    "title": "RedwoodJS",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://redwoodjs.com/",
+    "route": "/library/redwoodjs.svg"
+  },
+  {
+    "id": "refine",
+    "title": "Refine",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://refine.dev/",
+    "route": {
+      "light": "/library/refine_dark.svg",
+      "dark": "/library/refine_light.svg"
+    }
+  },
+  {
+    "id": "reflex",
+    "title": "Reflex",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://reflex.dev/",
+    "route": {
+      "light": "/library/reflex-dark.svg",
+      "dark": "/library/reflex-light.svg"
+    }
+  },
+  {
+    "id": "relagit",
+    "title": "RelaGit",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://rela.dev",
+    "route": {
+      "light": "/library/relagit-icon-light.svg",
+      "dark": "/library/relagit-icon-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/relagit-wordmark-light.svg",
+      "dark": "/library/relagit-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "remix",
+    "title": "Remix",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://remix.run/",
+    "route": {
+      "light": "/library/remix_light.svg",
+      "dark": "/library/remix_dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/remix_wordmark_light.svg",
+      "dark": "/library/remix_wordmark_dark.svg"
+    },
+    "brandUrl": "https://remix.run/brand"
+  },
+  {
+    "id": "remotion",
+    "title": "Remotion",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://www.remotion.dev/",
+    "route": "/library/remotion.svg"
+  },
+  {
+    "id": "render",
+    "title": "Render",
+    "categories": [
+      "Software",
+      "Hosting"
+    ],
+    "url": "https://render.com/",
+    "route": {
+      "light": "/library/render_black.svg",
+      "dark": "/library/render_white.svg"
+    },
+    "wordmark": {
+      "light": "/library/render_wordmark_black.svg",
+      "dark": "/library/render_wordmark_white.svg"
+    }
+  },
+  {
+    "id": "replicate",
+    "title": "Replicate",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://replicate.com/",
+    "route": {
+      "light": "/library/replicate_light.svg",
+      "dark": "/library/replicate_dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/replicate-wordmark_light.svg",
+      "dark": "/library/replicate-wordmark_dark.svg"
+    }
+  },
+  {
+    "id": "replit",
+    "title": "Replit",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://replit.com/",
+    "route": "/library/replit.svg",
+    "wordmark": {
+      "light": "/library/replit-wordmark-light.svg",
+      "dark": "/library/replit-wordmark-dark.svg"
+    },
+    "brandUrl": "https://replit.com/brandkit"
+  },
+  {
+    "id": "resend",
+    "title": "Resend",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://resend.com/",
+    "route": {
+      "light": "/library/resend-icon-black.svg",
+      "dark": "/library/resend-icon-white.svg"
+    },
+    "wordmark": {
+      "light": "/library/resend-wordmark-black.svg",
+      "dark": "/library/resend-wordmark-white.svg"
+    },
+    "brandUrl": "https://resend.com/brand"
+  },
+  {
+    "id": "retain",
+    "title": "Retain",
+    "categories": [
+      "Analytics",
+      "Software"
+    ],
+    "url": "https://retain.so/",
+    "route": {
+      "light": "/library/retain-light.svg",
+      "dark": "/library/retain-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/retain-wordmark-light.svg",
+      "dark": "/library/retain-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "roblox",
+    "title": "Roblox",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.roblox.com/",
+    "route": {
+      "light": "/library/roblox_light.svg",
+      "dark": "/library/roblox.svg"
+    }
+  },
+  {
+    "id": "robohelp",
+    "title": "RoboHelp",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Devtool"
+    ],
+    "url": "https://www.adobe.com/products/robohelp",
+    "route": "/library/robohelp.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "robohelp-server",
+    "title": "RoboHelp Server",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Devtool",
+      "Platform"
+    ],
+    "url": "https://www.adobe.com/products/robohelp",
+    "route": "/library/robohelp-server.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "rolldown",
+    "title": "Rolldown",
+    "categories": [
+      "Compiler",
+      "VoidZero"
+    ],
+    "url": "https://rolldown.rs/",
+    "route": "/library/rolldown.svg"
+  },
+  {
+    "id": "rowy",
+    "title": "Rowy",
+    "categories": [
+      "CMS"
+    ],
+    "url": "https://www.rowy.io/",
+    "route": "/library/rowy.svg"
+  },
+  {
+    "id": "rsbuild",
+    "title": "Rsbuild",
+    "categories": [
+      "Devtool",
+      "Compiler"
+    ],
+    "url": "https://rsbuild.rs",
+    "route": "/library/rsbuild.svg"
+  },
+  {
+    "id": "rspack",
+    "title": "Rspack",
+    "categories": [
+      "Compiler"
+    ],
+    "url": "https://rspack.rs/",
+    "route": "/library/rspack.svg"
+  },
+  {
+    "id": "ruby",
+    "title": "Ruby",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://www.ruby-lang.org/",
+    "route": "/library/ruby.svg"
+  },
+  {
+    "id": "runframe",
+    "title": "Runframe",
+    "categories": [
+      "Software",
+      "Devtool",
+      "Platform"
+    ],
+    "url": "https://runframe.io",
+    "route": "/library/runframe.svg"
+  },
+  {
+    "id": "runway",
+    "title": "Runway",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://runwayml.com/",
+    "route": "/library/runway.svg"
+  },
+  {
+    "id": "rust",
+    "title": "Rust",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://www.rust-lang.org/",
+    "route": {
+      "light": "/library/rust.svg",
+      "dark": "/library/rust_dark.svg"
+    }
+  },
+  {
+    "id": "rxjs",
+    "title": "RxJS",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://rxjs.dev/",
+    "route": "/library/rxjs.svg"
+  },
+  {
+    "id": "safari",
+    "title": "Safari",
+    "categories": [
+      "Browser"
+    ],
+    "url": "https://www.apple.com/safari",
+    "route": "/library/safari.svg"
+  },
+  {
+    "id": "salesforce",
+    "title": "Salesforce",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.salesforce.com",
+    "route": "/library/salesforce.svg",
+    "brandUrl": "https://brand.salesforce.com/"
+  },
+  {
+    "id": "sanity",
+    "title": "Sanity",
+    "categories": [
+      "CMS",
+      "Software"
+    ],
+    "url": "https://www.sanity.io/",
+    "route": {
+      "light": "/library/sanity-light.svg",
+      "dark": "/library/sanity-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/sanity-wordmark-light.svg",
+      "dark": "/library/sanity-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "sass",
+    "title": "Sass",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://sass-lang.com/",
+    "route": "/library/sass.svg"
+  },
+  {
+    "id": "scala",
+    "title": "Scala",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://www.scala-lang.org/",
+    "route": "/library/scala.svg"
+  },
+  {
+    "id": "sentry",
+    "title": "Sentry",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://sentry.io/",
+    "route": "/library/sentry.svg",
+    "brandUrl": "https://sentry.io/branding/"
+  },
+  {
+    "id": "sequelize",
+    "title": "Sequelize",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://sequelize.org/",
+    "route": "/library/sequelize.svg"
+  },
+  {
+    "id": "shadcn-ui",
+    "title": "shadcn/ui",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://ui.shadcn.com/",
+    "route": {
+      "light": "/library/shadcn-ui.svg",
+      "dark": "/library/shadcn-ui_dark.svg"
+    }
+  },
+  {
+    "id": "shiki",
+    "title": "Shiki",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://shiki.style/",
+    "route": "/library/shiki.svg"
+  },
+  {
+    "id": "shopify",
+    "title": "Shopify",
+    "categories": [
+      "CMS"
+    ],
+    "url": "https://www.shopify.com",
+    "route": "/library/shopify.svg",
+    "wordmark": {
+      "light": "/library/shopify-wordmark-light.svg",
+      "dark": "/library/shopify-wordmark-dark.svg"
+    },
+    "brandUrl": "https://www.shopify.com/brand-assets"
+  },
+  {
+    "id": "sketch",
+    "title": "Sketch",
+    "categories": [
+      "Design"
+    ],
+    "url": "https://www.sketch.com/",
+    "route": {
+      "light": "/library/sketch_light.svg",
+      "dark": "/library/sketch.svg"
+    }
+  },
+  {
+    "id": "sky",
+    "title": "sky",
+    "categories": [
+      "Entertainment"
+    ],
+    "url": "https://www.sky.com",
+    "route": "/library/sky.svg"
+  },
+  {
+    "id": "skype",
+    "title": "Skype",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://www.skype.com/",
+    "route": "/library/skype.svg"
+  },
+  {
+    "id": "slack",
+    "title": "Slack",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.slack.com",
+    "route": "/library/slack.svg",
+    "wordmark": "/library/slack-wordmark.svg"
+  },
+  {
+    "id": "snapchat",
+    "title": "Snapchat",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.snapchat.com",
+    "route": "/library/snapchat.svg"
+  },
+  {
+    "id": "socket-io",
+    "title": "Socket.IO",
+    "categories": [
+      "Software",
+      "Library"
+    ],
+    "url": "https://socket.io",
+    "route": {
+      "light": "/library/socketio-icon-light.svg",
+      "dark": "/library/socketio-icon-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/socketio-wordmark-light.svg",
+      "dark": "/library/socketio-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "solana",
+    "title": "Solana",
+    "categories": [
+      "Crypto"
+    ],
+    "url": "https://solana.com/",
+    "route": "/library/sol.svg"
+  },
+  {
+    "id": "soldera",
+    "title": "Soldera",
+    "categories": [
+      "Platform",
+      "Analytics",
+      "Marketplace",
+      "Software"
+    ],
+    "url": "https://www.soldera.org",
+    "route": {
+      "light": "/library/soldera-icon-light.svg",
+      "dark": "/library/soldera-icon.svg"
+    },
+    "wordmark": {
+      "light": "/library/soldera-wordmark-light.svg",
+      "dark": "/library/soldera-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "solidity",
+    "title": "Solidity",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://soliditylang.org/",
+    "route": "/library/solidity.svg"
+  },
+  {
+    "id": "solidjs",
+    "title": "Solidjs",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://www.solidjs.com/",
+    "route": "/library/solidjs.svg"
+  },
+  {
+    "id": "soundcloud",
+    "title": "SoundCloud",
+    "categories": [
+      "Music"
+    ],
+    "url": "https://soundcloud.com/",
+    "route": {
+      "light": "/library/soundcloud-logo.svg",
+      "dark": "/library/soundcloud-logo_dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/soundcloud-wordmark.svg",
+      "dark": "/library/soundcloud-wordmark_dark.svg"
+    }
+  },
+  {
+    "id": "sourcegraph",
+    "title": "Sourcegraph",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://about.sourcegraph.com/",
+    "route": "/library/sourcegraph.svg"
+  },
+  {
+    "id": "spinnaker",
+    "title": "Spinnaker",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://spinnaker.io/",
+    "route": "/library/spinnaker.svg"
+  },
+  {
+    "id": "spotify",
+    "title": "Spotify",
+    "categories": [
+      "Music"
+    ],
+    "url": "https://www.spotify.com/",
+    "route": "/library/spotify.svg",
+    "wordmark": "/library/spotify_wordmark.svg"
+  },
+  {
+    "id": "spring",
+    "title": "Spring",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://spring.io/",
+    "route": "/library/spring.svg",
+    "wordmark": "/library/spring-wordmark.svg"
+  },
+  {
+    "id": "sqlite",
+    "title": "SQLite",
+    "categories": [
+      "Database"
+    ],
+    "url": "https://www.sqlite.org/",
+    "route": "/library/sqlite.svg"
+  },
+  {
+    "id": "sst",
+    "title": "SST",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://sst.dev/",
+    "route": "/library/sst.svg"
+  },
+  {
+    "id": "stability-ai",
+    "title": "Stability AI",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://stability.ai/",
+    "route": "/library/stability-ai.svg"
+  },
+  {
+    "id": "stack-overflow",
+    "title": "Stack Overflow",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://stackoverflow.com/",
+    "route": "/library/stackoverflow.svg",
+    "wordmark": "/library/stackoverflow_wordmark.svg",
+    "brandUrl": "https://stackoverflow.design/brand/"
+  },
+  {
+    "id": "stackblitz",
+    "title": "Stackblitz",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://stackblitz.com/",
+    "route": "/library/stackblitz.svg"
+  },
+  {
+    "id": "stately-ai",
+    "title": "Stately.ai",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://stately.ai/",
+    "route": {
+      "light": "/library/stately.svg",
+      "dark": "/library/stately_dark.svg"
+    }
+  },
+  {
+    "id": "steam",
+    "title": "Steam",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://store.steampowered.com/",
+    "route": "/library/steam.svg"
+  },
+  {
+    "id": "stimulus",
+    "title": "Stimulus",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://stimulus.hotwired.dev/",
+    "route": "/library/stimulus.svg"
+  },
+  {
+    "id": "storyblok",
+    "title": "Storyblok",
+    "categories": [
+      "CMS"
+    ],
+    "url": "https://www.storyblok.com/",
+    "route": "/library/storyblok.svg"
+  },
+  {
+    "id": "storybook",
+    "title": "Storybook",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://storybook.js.org/",
+    "route": "/library/storybook.svg"
+  },
+  {
+    "id": "strapi",
+    "title": "Strapi",
+    "categories": [
+      "CMS"
+    ],
+    "url": "https://strapi.io/",
+    "route": "/library/strapi.svg",
+    "brandUrl": "https://handbook.strapi.io/strapi-brand-book-2022"
+  },
+  {
+    "id": "stripe",
+    "title": "Stripe",
+    "categories": [
+      "Software",
+      "Payment"
+    ],
+    "url": "https://stripe.com/",
+    "route": "/library/stripe.svg",
+    "wordmark": "/library/stripe_wordmark.svg"
+  },
+  {
+    "id": "styled-components",
+    "title": "Styled Components",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://styled-components.com/",
+    "route": "/library/styledcomponents.svg"
+  },
+  {
+    "id": "sublime-text",
+    "title": "Sublime Text",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.sublimetext.com/",
+    "route": "/library/sublimetext.svg"
+  },
+  {
+    "id": "substance-3d-designer",
+    "title": "Substance 3D Designer",
+    "categories": [
+      "Adobe",
+      "Design",
+      "Software",
+      "Entertainment"
+    ],
+    "url": "https://www.adobe.com/products/substance3d/apps/designer.html",
+    "route": "/library/substance-3d-designer.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "substance-3d-painter",
+    "title": "Substance 3D Painter",
+    "categories": [
+      "Adobe",
+      "Design",
+      "Software",
+      "Entertainment"
+    ],
+    "url": "https://www.adobe.com/products/substance3d/apps/painter.html",
+    "route": "/library/substance-3d-painter.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "substance-3d-sampler",
+    "title": "Substance 3D Sampler",
+    "categories": [
+      "Adobe",
+      "Design",
+      "Software",
+      "Entertainment"
+    ],
+    "url": "https://www.adobe.com/products/substance3d/apps/sampler.html",
+    "route": "/library/substance-3d-sampler.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "substance-3d-stager",
+    "title": "Substance 3D Stager",
+    "categories": [
+      "Adobe",
+      "Design",
+      "Software",
+      "Entertainment"
+    ],
+    "url": "https://www.adobe.com/products/substance3d/apps/stager.html",
+    "route": "/library/substance-3d-stager.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "suno",
+    "title": "Suno",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://suno.com/",
+    "route": "/library/suno.svg",
+    "wordmark": {
+      "light": "/library/suno_wordmark_light.svg",
+      "dark": "/library/suno_wordmark_dark.svg"
+    }
+  },
+  {
+    "id": "supabase",
+    "title": "Supabase",
+    "categories": [
+      "Database"
+    ],
+    "url": "https://supabase.com/",
+    "route": "/library/supabase.svg",
+    "wordmark": {
+      "light": "/library/supabase_wordmark_light.svg",
+      "dark": "/library/supabase_wordmark_dark.svg"
+    },
+    "brandUrl": "https://supabase.com/brand-assets"
+  },
+  {
+    "id": "surrealdb",
+    "title": "Surrealdb",
+    "categories": [
+      "Database"
+    ],
+    "url": "https://surrealdb.com/",
+    "route": "/library/surrealdb.svg"
+  },
+  {
+    "id": "svelte",
+    "title": "Svelte",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://svelte.dev/",
+    "route": "/library/svelte.svg"
+  },
+  {
+    "id": "svg",
+    "title": "SVG",
+    "categories": [
+      "Language",
+      "Design"
+    ],
+    "url": "https://www.w3.org/TR/SVG/",
+    "route": "/library/svg.svg",
+    "wordmark": "/library/svg_wordmark.svg"
+  },
+  {
+    "id": "svgl",
+    "title": "Svgl",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://svgl.app",
+    "route": "/library/svgl.svg"
+  },
+  {
+    "id": "swagger",
+    "title": "Swagger",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://swagger.io/",
+    "route": "/library/swagger.svg"
+  },
+  {
+    "id": "swc",
+    "title": "SWC",
+    "categories": [
+      "Compiler"
+    ],
+    "url": "https://swc.rs/",
+    "route": "/library/swc.svg"
+  },
+  {
+    "id": "swift",
+    "title": "Swift",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://swift.org/",
+    "route": "/library/swift.svg"
+  },
+  {
+    "id": "swr",
+    "title": "SWR",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://swr.vercel.app/",
+    "route": {
+      "light": "/library/swr-light.svg",
+      "dark": "/library/swr-dark.svg"
+    }
+  },
+  {
+    "id": "t3-stack",
+    "title": "T3 Stack",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://create.t3.gg/",
+    "route": {
+      "light": "/library/t3-dark.svg",
+      "dark": "/library/t3-light.svg"
+    }
+  },
+  {
+    "id": "tabby",
+    "title": "Tabby",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://tabby.sh/",
+    "route": "/library/tabby.svg"
+  },
+  {
+    "id": "tailwind-css",
+    "title": "Tailwind CSS",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://tailwindcss.com/",
+    "route": "/library/tailwindcss.svg",
+    "wordmark": {
+      "light": "/library/tailwindcss-wordmark.svg",
+      "dark": "/library/tailwindcss-wordmark-dark.svg"
+    },
+    "brandUrl": "https://tailwindcss.com/brand"
+  },
+  {
+    "id": "tanstack",
+    "title": "TanStack",
+    "categories": [
+      "Software",
+      "Library"
+    ],
+    "url": "https://tanstack.com/",
+    "route": {
+      "light": "/library/tanstack_light.svg",
+      "dark": "/library/tanstack_dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/tanstack_wordmark_light.svg",
+      "dark": "/library/tanstack_wordmark_dark.svg"
+    }
+  },
+  {
+    "id": "tauri",
+    "title": "Tauri",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://tauri.app/",
+    "route": "/library/tauri.svg"
+  },
+  {
+    "id": "technical-communication-suite",
+    "title": "Technical Communication Suite",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Devtool"
+    ],
+    "url": "https://www.adobe.com/products/technicalcommunicationsuite",
+    "route": "/library/technical-communication-suite.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "telegram",
+    "title": "Telegram",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://web.telegram.org/",
+    "route": "/library/telegram.svg"
+  },
+  {
+    "id": "tembo",
+    "title": "Tembo",
+    "categories": [
+      "AI",
+      "Software"
+    ],
+    "url": "https://www.tembo.io/",
+    "route": {
+      "light": "/library/tembo.svg",
+      "dark": "/library/tembo-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/tembo-wordmark.svg",
+      "dark": "/library/tembo-wordmark-dark.svg"
+    },
+    "brandUrl": "https://www.tembo.io/brand-assets"
+  },
+  {
+    "id": "tensorflow",
+    "title": "TensorFlow",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://www.tensorflow.org/",
+    "route": {
+      "light": "/library/tensorflow-icon-light.svg",
+      "dark": "/library/tensorflow-icon-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/tensorflow-wordmark-light.svg",
+      "dark": "/library/tensorflow-wordmark-dark.svg"
+    },
+    "brandUrl": "https://www.tensorflow.org/extras/tensorflow_brand_guidelines.pdf"
+  },
+  {
+    "id": "terraform",
+    "title": "Terraform",
+    "categories": [
+      "Software",
+      "Language",
+      "IaC"
+    ],
+    "url": "https://terraform.io",
+    "route": "/library/terraform.svg",
+    "brandUrl": "https://brand.hashicorp.com"
+  },
+  {
+    "id": "tether",
+    "title": "Tether",
+    "categories": [
+      "Crypto"
+    ],
+    "url": "https://tether.to/",
+    "route": "/library/tether.svg"
+  },
+  {
+    "id": "threads",
+    "title": "Threads",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://threads.net/",
+    "route": {
+      "light": "/library/threads.svg",
+      "dark": "/library/threads_dark.svg"
+    }
+  },
+  {
+    "id": "three-js",
+    "title": "Three.js",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://threejs.org/",
+    "route": {
+      "light": "/library/threejs-light.svg",
+      "dark": "/library/threejs-dark.svg"
+    }
+  },
+  {
+    "id": "tidal",
+    "title": "TIDAL",
+    "categories": [
+      "Music"
+    ],
+    "url": "https://tidal.com/",
+    "route": {
+      "light": "/library/tidal_light.svg",
+      "dark": "/library/tidal_dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/tidal_wordmark_light.svg",
+      "dark": "/library/tidal_wordmark_dark.svg"
+    }
+  },
+  {
+    "id": "tiktok",
+    "title": "TikTok",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://www.tiktok.com",
+    "route": {
+      "light": "/library/tiktok-icon-light.svg",
+      "dark": "/library/tiktok-icon-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/tiktok-wordmark-light.svg",
+      "dark": "/library/tiktok-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "tina",
+    "title": "Tina",
+    "categories": [
+      "CMS"
+    ],
+    "url": "https://tina.io/",
+    "route": "/library/tina.svg",
+    "wordmark": "/library/tina_wordmark.svg"
+  },
+  {
+    "id": "todoist",
+    "title": "Todoist",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://todoist.com/",
+    "route": "/library/todoist.svg",
+    "wordmark": "/library/todoist-wordmark.svg"
+  },
+  {
+    "id": "together-ai",
+    "title": "Together AI",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://www.together.ai/",
+    "route": {
+      "light": "/library/togetherai_light.svg",
+      "dark": "/library/togetherai_dark.svg"
+    }
+  },
+  {
+    "id": "ton",
+    "title": "Ton",
+    "categories": [
+      "Crypto"
+    ],
+    "url": "https://ton.org/",
+    "route": "/library/ton.svg"
+  },
+  {
+    "id": "tor",
+    "title": "Tor",
+    "categories": [
+      "Browser"
+    ],
+    "url": "https://www.torproject.org/",
+    "route": "/library/tor.svg"
+  },
+  {
+    "id": "travelperk",
+    "title": "TravelPerk",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.travelperk.com/",
+    "route": {
+      "light": "/library/travelperk-light.svg",
+      "dark": "/library/travelperk-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/travelperk-wordmark-light.svg",
+      "dark": "/library/travelperk-wordmark-dark.svg"
+    },
+    "brandUrl": "https://www.travelperk.com/media/"
+  },
+  {
+    "id": "trello",
+    "title": "Trello",
+    "categories": [
+      "Software",
+      "Platform"
+    ],
+    "url": "https://trello.com/",
+    "route": "/library/trello.svg",
+    "wordmark": {
+      "light": "/library/trello-wordmark.svg",
+      "dark": "/library/trello-wordmark-dark.svg"
+    },
+    "brandUrl": "https://trello.com/brand"
+  },
+  {
+    "id": "tron",
+    "title": "Tron",
+    "categories": [
+      "Crypto"
+    ],
+    "url": "https://tron.network/",
+    "route": "/library/tron.svg"
+  },
+  {
+    "id": "trpc",
+    "title": "tRPC",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://trpc.io/",
+    "route": "/library/trpc.svg",
+    "wordmark": {
+      "light": "/library/trpc_wordmark_light.svg",
+      "dark": "/library/trpc_wordmark_dark.svg"
+    }
+  },
+  {
+    "id": "trust-wallet",
+    "title": "Trust Wallet",
+    "categories": [
+      "Crypto"
+    ],
+    "url": "https://trustwallet.com/",
+    "route": "/library/trust.svg"
+  },
+  {
+    "id": "trustpilot",
+    "title": "TrustPilot",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.trustpilot.com",
+    "route": "/library/trustpilot.svg"
+  },
+  {
+    "id": "turbopack",
+    "title": "Turbopack",
+    "categories": [
+      "Software",
+      "Devtool",
+      "Vercel"
+    ],
+    "url": "https://nextjs.org/docs/app/api-reference/turbopack",
+    "route": {
+      "light": "/library/turbopack-icon-light.svg",
+      "dark": "/library/turbopack-icon-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/turbopack-wordmark-light.svg",
+      "dark": "/library/turbopack-wordmark-dark.svg"
+    },
+    "brandUrl": "https://vercel.com/geist/brands"
+  },
+  {
+    "id": "turborepo",
+    "title": "Turborepo",
+    "categories": [
+      "Library",
+      "Monorepo",
+      "Vercel"
+    ],
+    "url": "https://turborepo.com",
+    "route": {
+      "light": "/library/turborepo-icon-light.svg",
+      "dark": "/library/turborepo-icon-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/turborepo-wordmark-light.svg",
+      "dark": "/library/turborepo-wordmark-dark.svg"
+    },
+    "brandUrl": "https://vercel.com/geist/brands"
+  },
+  {
+    "id": "turso",
+    "title": "Turso",
+    "categories": [
+      "Database",
+      "Software"
+    ],
+    "url": "https://turso.tech",
+    "route": {
+      "light": "/library/turso-light.svg",
+      "dark": "/library/turso-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/turso-wordmark-light.svg",
+      "dark": "/library/turso-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "twilio",
+    "title": "Twilio",
+    "categories": [
+      "Software",
+      "Authentication"
+    ],
+    "url": "https://twilio.com",
+    "route": "/library/twilio.svg"
+  },
+  {
+    "id": "twitch",
+    "title": "Twitch",
+    "categories": [
+      "Entertainment"
+    ],
+    "url": "https://twitch.tv",
+    "route": "/library/twitch.svg"
+  },
+  {
+    "id": "twitter",
+    "title": "Twitter",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://twitter.com/",
+    "route": "/library/twitter.svg"
+  },
+  {
+    "id": "typegpu",
+    "title": "TypeGPU",
+    "categories": [
+      "Software",
+      "Library"
+    ],
+    "url": "https://typegpu.com",
+    "route": {
+      "light": "/library/typegpu-light.svg",
+      "dark": "/library/typegpu-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/typegpu-wordmark-light.svg",
+      "dark": "/library/typegpu-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "typeorm",
+    "title": "TypeORM",
+    "categories": [
+      "Database"
+    ],
+    "url": "https://typeorm.io/",
+    "route": "/library/typeorm.svg"
+  },
+  {
+    "id": "typesafe-ai",
+    "title": "TypeSafe AI",
+    "categories": [
+      "AI",
+      "Platform"
+    ],
+    "url": "https://typesafe.ai/",
+    "route": {
+      "light": "/library/typesafe-ai-light.svg",
+      "dark": "/library/typesafe-ai-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/typesafe-ai-wordmark-light.svg",
+      "dark": "/library/typesafe-ai-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "typescript",
+    "title": "TypeScript",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://www.typescriptlang.org",
+    "route": "/library/typescript.svg"
+  },
+  {
+    "id": "typesense",
+    "title": "Typesense",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://typesense.org/",
+    "route": "/library/typesense.svg"
+  },
+  {
+    "id": "uber",
+    "title": "Uber",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.uber.com",
+    "route": {
+      "light": "/library/uber_light.svg",
+      "dark": "/library/uber_dark.svg"
+    },
+    "brandUrl": "https://brand.uber.com/"
+  },
+  {
+    "id": "ubuntu",
+    "title": "Ubuntu",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://ubuntu.com/",
+    "route": "/library/ubuntu.svg",
+    "brandUrl": "https://design.ubuntu.com/brand"
+  },
+  {
+    "id": "udacity",
+    "title": "Udacity",
+    "categories": [
+      "Education"
+    ],
+    "url": "https://www.udacity.com/",
+    "route": "/library/udacity.svg"
+  },
+  {
+    "id": "udemy",
+    "title": "Udemy",
+    "categories": [
+      "Education"
+    ],
+    "url": "https://www.udemy.com/",
+    "route": {
+      "light": "/library/udemy.svg",
+      "dark": "/library/udemy_dark.svg"
+    }
+  },
+  {
+    "id": "unity",
+    "title": "Unity",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://unity.com/",
+    "route": {
+      "light": "/library/unity.svg",
+      "dark": "/library/unity_dark.svg"
+    }
+  },
+  {
+    "id": "unjs",
+    "title": "UnJS",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://unjs.io/",
+    "route": "/library/unjs.svg"
+  },
+  {
+    "id": "unocss",
+    "title": "UnoCSS",
+    "categories": [
+      "Devtool"
+    ],
+    "url": "https://unocss.dev/",
+    "route": "/library/unocss.svg"
+  },
+  {
+    "id": "unreal-engine",
+    "title": "Unreal Engine",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.unrealengine.com/",
+    "route": {
+      "light": "/library/unreal_engine.svg",
+      "dark": "/library/unreal_engine_dark.svg"
+    }
+  },
+  {
+    "id": "upleveled",
+    "title": "UpLeveled",
+    "categories": [
+      "Education"
+    ],
+    "url": "https://upleveled.io/",
+    "route": "/library/upleveled.svg",
+    "wordmark": "/library/upleveled-wordmark.svg"
+  },
+  {
+    "id": "upstash",
+    "title": "Upstash",
+    "categories": [
+      "Database"
+    ],
+    "url": "https://upstash.com/",
+    "route": "/library/upstash.svg",
+    "brandUrl": "https://upstash.com/brand"
+  },
+  {
+    "id": "uv",
+    "title": "UV",
+    "categories": [
+      "Devtool"
+    ],
+    "url": "https://docs.astral.sh/uv/",
+    "route": "/library/uv.svg"
+  },
+  {
+    "id": "uxanarangel",
+    "title": "UXAnaRangel",
+    "categories": [
+      "Community"
+    ],
+    "url": "https://uxanarangel.com/",
+    "route": {
+      "light": "/library/uxanarangel-light.svg",
+      "dark": "/library/uxanarangel-dark.svg"
+    }
+  },
+  {
+    "id": "uxcorprangel",
+    "title": "UXCorpRangel",
+    "categories": [
+      "Community"
+    ],
+    "url": "https://github.com/UXCorpRangel/",
+    "route": {
+      "light": "/library/uxcorprangel-light.svg",
+      "dark": "/library/uxcorprangel-dark.svg"
+    }
+  },
+  {
+    "id": "v0",
+    "title": "v0",
+    "categories": [
+      "Vercel"
+    ],
+    "url": "https://v0.dev/",
+    "route": {
+      "light": "/library/v0_light.svg",
+      "dark": "/library/v0_dark.svg"
+    }
+  },
+  {
+    "id": "valibot",
+    "title": "Valibot",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://valibot.dev",
+    "route": "/library/valibot.svg",
+    "wordmark": {
+      "light": "/library/valibot-wordmark-light.svg",
+      "dark": "/library/valibot-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "vercel",
+    "title": "Vercel",
+    "categories": [
+      "Hosting",
+      "Vercel"
+    ],
+    "url": "https://vercel.com/",
+    "route": {
+      "light": "/library/vercel.svg",
+      "dark": "/library/vercel_dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/vercel_wordmark.svg",
+      "dark": "/library/vercel_wordmark_dark.svg"
+    },
+    "brandUrl": "https://vercel.com/geist/brands"
+  },
+  {
+    "id": "vim",
+    "title": "Vim",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.vim.org/",
+    "route": "/library/vim.svg"
+  },
+  {
+    "id": "visual-studio",
+    "title": "Visual Studio",
+    "categories": [
+      "Software",
+      "Microsoft"
+    ],
+    "url": "https://visualstudio.microsoft.com",
+    "route": "/library/visual-studio.svg"
+  },
+  {
+    "id": "visual-studio-code",
+    "title": "Visual Studio Code",
+    "categories": [
+      "Software",
+      "Microsoft"
+    ],
+    "url": "https://code.visualstudio.com/",
+    "route": "/library/vscode.svg",
+    "brandUrl": "https://code.visualstudio.com/brand"
+  },
+  {
+    "id": "vite",
+    "title": "Vite",
+    "categories": [
+      "Devtool",
+      "VoidZero"
+    ],
+    "url": "https://vitejs.dev",
+    "route": "/library/vite.svg"
+  },
+  {
+    "id": "vitest",
+    "title": "Vitest",
+    "categories": [
+      "Framework",
+      "VoidZero"
+    ],
+    "url": "https://vitest.dev/",
+    "route": "/library/vitest.svg"
+  },
+  {
+    "id": "vivaldi",
+    "title": "Vivaldi",
+    "categories": [
+      "Browser"
+    ],
+    "url": "https://vivaldi.com",
+    "route": "/library/vivaldi.svg"
+  },
+  {
+    "id": "vk",
+    "title": "VK",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://vk.com",
+    "route": "/library/vk.svg"
+  },
+  {
+    "id": "vlt",
+    "title": "vlt",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.vlt.sh",
+    "route": {
+      "light": "/library/vlt-light.svg",
+      "dark": "/library/vlt-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/vlt-wordmark-light.svg",
+      "dark": "/library/vlt-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "voicemod",
+    "title": "Voicemod",
+    "categories": [
+      "Entertainment"
+    ],
+    "url": "https://voicemod.net/",
+    "route": {
+      "light": "/library/voicemod_light.svg",
+      "dark": "/library/voicemod_dark.svg"
+    }
+  },
+  {
+    "id": "voidzero",
+    "title": "VoidZero",
+    "categories": [
+      "VoidZero"
+    ],
+    "url": "https://voidzero.dev/",
+    "route": "/library/voidzero.svg"
+  },
+  {
+    "id": "volta",
+    "title": "Volta",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://volta.net/",
+    "route": {
+      "light": "/library/volta-dark.svg",
+      "dark": "/library/volta-light.svg"
+    }
+  },
+  {
+    "id": "vscodium",
+    "title": "VSCodium",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://vscodium.com/",
+    "route": "/library/vscodium.svg"
+  },
+  {
+    "id": "vue",
+    "title": "Vue",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://vuejs.org/",
+    "route": "/library/vue.svg"
+  },
+  {
+    "id": "vuetify",
+    "title": "Vuetify",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://vuetifyjs.com/",
+    "route": "/library/vuetify.svg",
+    "brandUrl": "https://vuetifyjs.com/en/resources/brand-kit/"
+  },
+  {
+    "id": "vueuse",
+    "title": "VueUse",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://vueuse.org/",
+    "route": "/library/vueuse.svg"
+  },
+  {
+    "id": "wakatime",
+    "title": "WakaTime",
+    "categories": [
+      "Devtool"
+    ],
+    "url": "https://wakatime.com",
+    "route": {
+      "light": "/library/wakatime-dark.svg",
+      "dark": "/library/wakatime-light.svg"
+    }
+  },
+  {
+    "id": "warp",
+    "title": "Warp",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.warp.dev/",
+    "route": "/library/warp.svg"
+  },
+  {
+    "id": "web-components",
+    "title": "Web Components",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://www.webcomponents.org/",
+    "route": "/library/webcomponents.svg"
+  },
+  {
+    "id": "web-dev",
+    "title": "Web.dev",
+    "categories": [
+      "Education"
+    ],
+    "url": "https://web.dev/",
+    "route": "/library/webdev.svg"
+  },
+  {
+    "id": "webflow",
+    "title": "Webflow",
+    "categories": [
+      "CMS"
+    ],
+    "url": "https://www.webflow.com",
+    "route": "/library/webflow.svg",
+    "wordmark": {
+      "light": "/library/webflow-wordmark-light.svg",
+      "dark": "/library/webflow-wordmark-dark.svg"
+    },
+    "brandUrl": "https://brand-at.webflow.io/resources"
+  },
+  {
+    "id": "webgl",
+    "title": "WebGL",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://www.khronos.org/webgl/",
+    "route": {
+      "light": "/library/webgl.svg",
+      "dark": "/library/webgl_dark.svg"
+    },
+    "brandUrl": "https://www.khronos.org/legal/trademarks/"
+  },
+  {
+    "id": "webkit",
+    "title": "WebKit",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://webkit.org/",
+    "route": "/library/webkit.svg"
+  },
+  {
+    "id": "whatsapp",
+    "title": "WhatsApp",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://web.whatsapp.com",
+    "route": "/library/whatsapp-icon.svg",
+    "wordmark": "/library/whatsapp-wordmark.svg",
+    "brandUrl": "https://www.meta.com/brand/resources/whatsapp/whatsapp-brand"
+  },
+  {
+    "id": "whop",
+    "title": "Whop",
+    "categories": [
+      "Marketplace"
+    ],
+    "url": "https://whop.com/",
+    "route": {
+      "light": "/library/whop.svg",
+      "dark": "/library/whop-light.svg"
+    }
+  },
+  {
+    "id": "windicss",
+    "title": "WindiCSS",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://windicss.org/",
+    "route": "/library/windicss.svg"
+  },
+  {
+    "id": "windows",
+    "title": "Windows",
+    "categories": [
+      "Software",
+      "Microsoft"
+    ],
+    "url": "https://www.microsoft.com/windows",
+    "route": "/library/windows.svg"
+  },
+  {
+    "id": "windsurf",
+    "title": "Windsurf",
+    "categories": [
+      "Software",
+      "AI"
+    ],
+    "url": "https://windsurf.com/editor",
+    "route": {
+      "light": "/library/windsurf-light.svg",
+      "dark": "/library/windsurf-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/windsurf-wordmark-light.svg",
+      "dark": "/library/windsurf-wordmark-dark.svg"
+    },
+    "brandUrl": "https://windsurf.com/brand"
+  },
+  {
+    "id": "wordpress",
+    "title": "WordPress",
+    "categories": [
+      "Software",
+      "CMS"
+    ],
+    "url": "https://wordpress.org/",
+    "route": "/library/wordpress.svg",
+    "brandUrl": "https://wordpress.org/about/logos/"
+  },
+  {
+    "id": "workos",
+    "title": "WorkOS",
+    "categories": [
+      "Software",
+      "Authentication"
+    ],
+    "url": "https://workos.com/",
+    "route": {
+      "light": "/library/workos.svg",
+      "dark": "/library/workos-light.svg"
+    }
+  },
+  {
+    "id": "x-formerly-twitter",
+    "title": "X (formerly Twitter)",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://x.com",
+    "route": {
+      "light": "/library/x.svg",
+      "dark": "/library/x_dark.svg"
+    },
+    "brandUrl": "https://about.x.com/en/who-we-are/brand-toolkit"
+  },
+  {
+    "id": "xai",
+    "title": "xAI",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://grok.com/",
+    "route": {
+      "light": "/library/xai_light.svg",
+      "dark": "/library/xai_dark.svg"
+    }
+  },
+  {
+    "id": "xata",
+    "title": "Xata",
+    "categories": [
+      "Database",
+      "AI"
+    ],
+    "url": "https://xata.io/",
+    "route": "/library/xata.svg",
+    "wordmark": {
+      "light": "/library/xata_wordmark_black.svg",
+      "dark": "/library/xata_wordmark_white.svg"
+    },
+    "brandUrl": "https://xata.io/brand"
+  },
+  {
+    "id": "xbox",
+    "title": "Xbox",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.xbox.com/",
+    "route": "/library/xbox.svg"
+  },
+  {
+    "id": "xd",
+    "title": "XD",
+    "categories": [
+      "Adobe",
+      "Software",
+      "Design"
+    ],
+    "url": "https://www.adobe.com/products/xd",
+    "route": "/library/adobe-xd.svg",
+    "brandUrl": "https://www.adobe.com/legal/permissions.html"
+  },
+  {
+    "id": "xrp",
+    "title": "XRP",
+    "categories": [
+      "Crypto"
+    ],
+    "url": "https://xrpl.org/",
+    "route": "/library/xrp.svg"
+  },
+  {
+    "id": "xstate",
+    "title": "XState",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://github.com/statelyai/xstate",
+    "route": {
+      "light": "/library/xstate.svg",
+      "dark": "/library/xstate_dark.svg"
+    }
+  },
+  {
+    "id": "yarn",
+    "title": "Yarn",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://yarnpkg.com/",
+    "route": "/library/yarn.svg"
+  },
+  {
+    "id": "ygeeker",
+    "title": "YGeeker",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.ygeeker.com",
+    "route": "/library/ygeeker.svg"
+  },
+  {
+    "id": "youtube",
+    "title": "YouTube",
+    "categories": [
+      "Google",
+      "Social"
+    ],
+    "url": "https://www.youtube.com",
+    "route": "/library/youtube.svg",
+    "wordmark": {
+      "light": "/library/youtube-wordmark-light.svg",
+      "dark": "/library/youtube-wordmark-dark.svg"
+    },
+    "brandUrl": "https://brand.youtube"
+  },
+  {
+    "id": "youtube-music",
+    "title": "Youtube Music",
+    "categories": [
+      "Google",
+      "Music"
+    ],
+    "url": "https://music.youtube.com/",
+    "route": "/library/youtube_music.svg",
+    "wordmark": {
+      "light": "/library/youtube_music_wordmark_light.svg",
+      "dark": "/library/youtube_music_wordmark_dark.svg"
+    }
+  },
+  {
+    "id": "zaia-endless",
+    "title": "Zaia Endless",
+    "categories": [
+      "Software",
+      "AI",
+      "Platform",
+      "Automation"
+    ],
+    "url": "https://zaia.app/",
+    "route": "/library/zaia-endless.svg"
+  },
+  {
+    "id": "zeabur",
+    "title": "Zeabur",
+    "categories": [
+      "Hosting"
+    ],
+    "url": "https://zeabur.com/",
+    "route": {
+      "light": "/library/zeabur-light.svg",
+      "dark": "/library/zeabur-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/zeabur_wordmark_light.svg",
+      "dark": "/library/zeabur_wordmark_dark.svg"
+    }
+  },
+  {
+    "id": "zed",
+    "title": "Zed",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://zed.dev/",
+    "route": {
+      "light": "/library/zed-logo.svg",
+      "dark": "/library/zed-logo_dark.svg"
+    }
+  },
+  {
+    "id": "zen-browser",
+    "title": "Zen Browser",
+    "categories": [
+      "Browser"
+    ],
+    "url": "https://zen-browser.app/",
+    "route": {
+      "light": "/library/zen-browser-light.svg",
+      "dark": "/library/zen-browser-dark.svg"
+    },
+    "wordmark": {
+      "light": "/library/zen-browser-wordmark-light.svg",
+      "dark": "/library/zen-browser-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "zig",
+    "title": "Zig",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://ziglang.org/",
+    "route": "/library/zig.svg"
+  },
+  {
+    "id": "zod",
+    "title": "Zod",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://zod.dev/",
+    "route": "/library/zod.svg"
+  },
+  {
+    "id": "zoom",
+    "title": "Zoom",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://zoom.us/",
+    "route": "/library/zoom.svg"
+  },
+  {
+    "id": "zulip",
+    "title": "Zulip",
+    "categories": [
+      "Software",
+      "Social"
+    ],
+    "url": "https://zulip.com/",
+    "route": "/library/zulip.svg",
+    "wordmark": "/library/zulip-wordmark.svg",
+    "brandUrl": "https://github.com/zulip/zulip/tree/bd29fb3e2691daef570ba5661351922a16782dd2/static/images/logo"
+  },
+  {
+    "id": "zyft",
+    "title": "Zyft",
+    "categories": [
+      "Library"
+    ],
+    "url": "https://zyft.com",
+    "route": "/library/zyft.svg"
+  }
+]

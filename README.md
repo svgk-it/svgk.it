@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# svgk.it
 
-## Getting Started
+A free, open source kit of SVG brand logos for developers. Search, copy as SVG, TSX, JSX or a data URI, download, or pull everything from a static JSON API.
 
-First, run the development server:
+**Missing a logo?** [Submit it here](https://github.com/svgk-it/svgk.it/issues/new?template=logo-request.yml), or add it yourself: see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Features
+
+- Instant search (press `/`) and category filters, with shareable URLs (`?q=`, `?c=`, `?logo=`)
+- Light and dark versions where the brand has them, previewed side by side
+- Wordmarks alongside icons
+- Copy as SVG, typed React component (TSX), JSX, data URI or URL
+- Static JSON API: `/api/v1/logos.json`, `/api/v1/categories.json`
+- Fully static: `pnpm build` writes a plain `out/` folder for any static host
+
+## Develop
+
+Needs Node 22.6 or newer and pnpm.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+pnpm install
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Updating the logos
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The collection comes from [svgl](https://github.com/pheralb/svgl) (MIT). To pull the latest:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+git clone --depth 1 https://github.com/pheralb/svgl.git ../svgl
+pnpm import:svgl ../svgl
+```
 
-## Learn More
+The script reads svgl's `src/data/svgs.ts` as a syntax tree (it never runs it), checks that every referenced file exists with exactly matching case, copies the SVGs to `public/library/`, and writes `src/data/logos.json` and `src/data/source.json` (with the upstream commit).
 
-To learn more about Next.js, take a look at the following resources:
+Logos contributed to svgk.it directly live in `src/data/additions.json` and `public/extra/`. The import never touches them, and an addition with the same `id` as an imported logo replaces it.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Deploy
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+pnpm build   # outputs to out/
+```
 
-## Deploy on Vercel
+Upload `out/` to Cloudflare Pages, Netlify, Vercel or GitHub Pages and point `svgk.it` at it.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+`public/_headers` adds `Access-Control-Allow-Origin: *` to the API and SVG files so other sites can fetch them. Cloudflare Pages and Netlify read that file; on other hosts, set the same header in their config.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The repository URL in `src/lib/site.ts` drives every GitHub link and "Submit a logo" button.
+
+## Contributing
+
+Requests, new logos and fixes are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+The code in this repository is [MIT](LICENSE). The logo collection is imported from svgl under its MIT license; see [NOTICE](NOTICE).
+
+Every logo is a trademark of its owner. Inclusion does not imply endorsement. If you own a brand and want a logo changed or removed, open an issue.

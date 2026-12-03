@@ -1,0 +1,30 @@
+name: Report a problem with a logo
+description: Outdated, broken, low quality or missing a dark version
+title: "[Fix] "
+labels: ["logo fix"]
+body:
+  - type: input
+    id: logo
+    attributes:
+      label: Which logo?
+      description: The name as shown on svgk.it
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What's wrong?
+      options:
+        - Outdated (the brand has a newer logo)
+        - Looks broken or blurry
+        - Hard to see on dark or light backgrounds
+        - Wrong name, link or category
+        - I own this brand and want it changed or removed
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Links to the current official logo help a lot.

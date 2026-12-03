@@ -1,26 +1,105 @@
 @import "tailwindcss";
 
+/* Dark-only palette, after lab.xevrion.dev. */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: dark;
+  --paper: #0a0a0a;
+  --tile: #161616;
+  --tile-hover: #1c1c1c;
+  --ink: #ededed;
+  --muted: #8f8f8f;
+  --line: #262626;
+  --accent: #ff6b5f;
+  --accent-ink: #0a0a0a;
+  --ring: #eeeeee73;
+  /* Fixed swatches for previewing a logo on both backgrounds. */
+  --swatch-light: #f5f5f5;
+  --swatch-dark: #0a0a0a;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-paper: var(--paper);
+  --color-tile: var(--tile);
+  --color-tile-hover: var(--tile-hover);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-ring: var(--ring);
+  --color-swatch-light: var(--swatch-light);
+  --color-swatch-dark: var(--swatch-dark);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --shadow-raised: 0 0 0 1px #ffffff14, 0 1px 2px #0006, 0 6px 16px -6px #0009;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background: var(--paper);
+  color: var(--ink);
+  scrollbar-gutter: stable;
+  scrollbar-color: var(--line) transparent;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+h1,
+h2 {
+  text-wrap: balance;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+/* Dot grid behind logo previews. */
+.dots {
+  background-image: radial-gradient(color-mix(in oklab, var(--ink) 9%, transparent) 1px, transparent 1px);
+  background-size: 14px 14px;
+  background-position: center;
+}
+
+/* Detail dialog: native <dialog> with an entry transition. */
+dialog.sheet {
+  opacity: 0;
+  scale: 0.98;
+  transition:
+    opacity 160ms ease-out,
+    scale 160ms ease-out,
+    overlay 160ms allow-discrete,
+    display 160ms allow-discrete;
+}
+dialog.sheet[open] {
+  opacity: 1;
+  scale: 1;
+}
+@starting-style {
+  dialog.sheet[open] {
+    opacity: 0;
+    scale: 0.98;
+  }
+}
+dialog.sheet::backdrop {
+  background: #000a;
+  backdrop-filter: blur(2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  dialog.sheet {
+    transition: none;
+  }
+}
+
+/* Large grids: let the browser skip layout and paint for off-screen cards. */
+.tile {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 190px;
 }

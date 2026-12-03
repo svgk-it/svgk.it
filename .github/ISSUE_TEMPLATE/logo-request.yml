@@ -1,0 +1,60 @@
+name: Request a logo
+description: Ask for a brand logo to be added to svgk.it
+title: "[Logo] "
+labels: ["logo request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping the kit grow. Please search https://svgk.it first, in case the logo is already there.
+  - type: input
+    id: name
+    attributes:
+      label: Brand or product name
+      placeholder: e.g. Linear
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Official website
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official SVG source (if you know one)
+      description: A press kit, brand page or the site's own SVG. Official sources only, please.
+      placeholder: https://
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - AI
+        - Software
+        - Library
+        - Framework
+        - Devtool
+        - Design
+        - Database
+        - Hosting
+        - Platform
+        - Social
+        - Payment
+        - Other
+  - type: checkboxes
+    id: variants
+    attributes:
+      label: Variants available
+      options:
+        - label: Separate light and dark versions
+        - label: A wordmark (logo with the name)
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Confirmation
+      options:
+        - label: The logo comes from an official source and the brand allows it to be used to refer to its product.
+          required: true
