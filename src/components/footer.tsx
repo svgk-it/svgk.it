@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import Link from "next/link";
 import { site } from "@/lib/site";
 
@@ -18,6 +19,17 @@ export function Footer({ commit }: { commit: string }) {
               About
             </Link>
           </nav>
+          <p>
+            Heavily inspired by{" "}
+            <a href={site.upstream} className="cute-text" aria-label="svgl">
+              {"svgl".split("").map((ch, i) => (
+                <span key={i} aria-hidden style={{ "--i": i } as CSSProperties}>
+                  {ch}
+                </span>
+              ))}
+            </a>
+            . Much love to them <span className="text-new">♥</span>
+          </p>
           <p>
             Collection from{" "}
             <a href={site.upstream} className="text-ink hover:underline">

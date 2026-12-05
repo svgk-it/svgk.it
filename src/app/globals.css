@@ -105,3 +105,45 @@ dialog.sheet::backdrop {
   content-visibility: auto;
   contain-intrinsic-size: auto 190px;
 }
+
+/* Footer thank-you to svgl: a soft pastel shimmer with bouncing letters. */
+.cute-text {
+  display: inline-flex;
+  font-weight: 600;
+}
+.cute-text > span {
+  display: inline-block;
+  background: linear-gradient(90deg, #ff8fcf, #c4a7ff, #7fe0c8, #ffd38a, #ff8fcf);
+  background-size: 400% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation:
+    cute-shimmer 4s linear infinite,
+    cute-bounce 1.6s ease-in-out infinite;
+  animation-delay: calc(var(--i) * -0.4s), calc(var(--i) * 0.12s);
+}
+.cute-text:hover > span {
+  animation-duration: 1.5s, 0.6s;
+}
+@keyframes cute-shimmer {
+  to {
+    background-position: 400% 0;
+  }
+}
+@keyframes cute-bounce {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+  }
+  30% {
+    transform: translateY(-3px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cute-text > span {
+    animation: none;
+    background-position: 0 0;
+  }
+}
