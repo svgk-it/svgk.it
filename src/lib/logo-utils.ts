@@ -11,6 +11,8 @@ export interface Logo {
   route: Asset;
   wordmark?: Asset;
   brandUrl?: string;
+  /** Date the logo was added to svgk.it (YYYY-MM-DD). It shows a "new" tag for NEW_FOR_DAYS days. */
+  added?: string;
 }
 
 export type Category = { name: string; slug: string; count: number };
@@ -26,4 +28,15 @@ export function resolveAsset(asset: Asset, background: "light" | "dark") {
 
 export function isThemed(asset?: Asset): asset is Themed {
   return typeof asset === "object" && asset !== null;
+}
+
+/** How long a logo shows the "new" tag after its `added` date. */
+export const NEW_FOR_DAYS = 7;
+
+export function isNewLogo(logo: Logo, now: number) {
+  if (!logo.added) return false;
+  const added = Date.parse(`${logo.added}T00:00:00Z`);
+  if (Number.isNaN(added)) return false;
+  const age = now - added;
+  return age >= 0 && age < NEW_FOR_DAYS * 24 * 60 * 60 * 1000;
 }

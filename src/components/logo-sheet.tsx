@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { LuArrowUpRight, LuBookOpen, LuCheck, LuCode, LuCopy, LuDownload, LuFlag, LuLink, LuX } from "react-icons/lu";
 import { reportLogoUrl } from "@/lib/contribute";
 import { fetchSvg, toDataUri, toJsx } from "@/lib/formats";
+import { NewTag, useNow } from "./new-tag";
 import { RepoLink } from "./repo-link";
 import { isThemed, resolveAsset, type Asset, type Logo } from "@/lib/logo-utils";
 import { site } from "@/lib/site";
@@ -13,6 +14,7 @@ type Background = "light" | "dark";
 
 export function LogoSheet({ logo, onClose }: { logo: Logo | null; onClose: () => void }) {
   const ref = useRef<HTMLDialogElement>(null);
+  const now = useNow();
   const [variant, setVariant] = useState<Variant>("icon");
   const [background, setBackground] = useState<Background>("dark");
 
@@ -48,9 +50,12 @@ export function LogoSheet({ logo, onClose }: { logo: Logo | null; onClose: () =>
         <div className="flex flex-col">
           <div className="flex items-center justify-between gap-4 px-3 pb-3 pt-2">
             <div className="min-w-0">
-              <h2 id="sheet-title" className="truncate text-[15px] font-medium">
-                {logo.title}
-              </h2>
+              <div className="flex items-center gap-2">
+                <h2 id="sheet-title" className="truncate text-[15px] font-medium">
+                  {logo.title}
+                </h2>
+                <NewTag logo={logo} now={now} className="shrink-0" />
+              </div>
               <p className="truncate text-xs text-muted">{logo.categories.join(", ")}</p>
             </div>
             <div className="flex shrink-0 items-center gap-2">

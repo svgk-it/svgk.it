@@ -21,11 +21,12 @@ Thanks for helping. There are three ways to contribute.
      "url": "https://linear.app",
      "route": { "light": "/extra/linear-light.svg", "dark": "/extra/linear-dark.svg" },
      "wordmark": "/extra/linear-wordmark.svg",
-     "brandUrl": "https://linear.app/brand"
+     "brandUrl": "https://linear.app/brand",
+     "added": "2026-12-05"
    }
    ```
 
-   `route` and `wordmark` take either one path or a `light`/`dark` pair. `wordmark` and `brandUrl` are optional. Use a category that already exists on the site where you can.
+   `route` and `wordmark` take either one path or a `light`/`dark` pair. `wordmark` and `brandUrl` are optional. Set `added` to today's date (YYYY-MM-DD): the logo then shows a pink "new" tag for 7 days. Use a category that already exists on the site where you can.
 5. Run `pnpm dev`, check the logo in the gallery and its panel, then open a pull request.
 
 Logos in `additions.json` are never touched by the svgl import. An entry with the same `id` as an imported logo replaces it, which is how to fix an imported logo.

@@ -2,20 +2,44 @@
   {
     "id": "builtbybit",
     "title": "BuiltByBit",
-    "categories": ["Marketplace"],
+    "categories": [
+      "Marketplace"
+    ],
     "url": "https://builtbybit.com",
     "route": "/extra/builtbybit.svg",
     "wordmark": {
       "light": "/extra/builtbybit-wordmark-light.svg",
       "dark": "/extra/builtbybit-wordmark-dark.svg"
-    }
+    },
+    "added": "2026-12-05"
   },
   {
     "id": "justwatch",
     "title": "JustWatch",
-    "categories": ["Entertainment"],
+    "categories": [
+      "Entertainment"
+    ],
     "url": "https://www.justwatch.com",
     "route": "/extra/justwatch.svg",
-    "wordmark": "/extra/justwatch-wordmark.svg"
+    "wordmark": "/extra/justwatch-wordmark.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "modrinth",
+    "title": "Modrinth",
+    "categories": [
+      "Marketplace",
+      "Community"
+    ],
+    "url": "https://modrinth.com",
+    "route": {
+      "light": "/extra/modrinth-light.svg",
+      "dark": "/extra/modrinth-dark.svg"
+    },
+    "wordmark": {
+      "light": "/extra/modrinth-wordmark-light.svg",
+      "dark": "/extra/modrinth-wordmark-dark.svg"
+    },
+    "added": "2026-12-05"
   }
 ]

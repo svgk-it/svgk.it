@@ -12,6 +12,7 @@
   --accent: #ff6b5f;
   --accent-ink: #0a0a0a;
   --ring: #eeeeee73;
+  --new: #ff8fcf;
   /* Fixed swatches for previewing a logo on both backgrounds. */
   --swatch-light: #f5f5f5;
   --swatch-dark: #0a0a0a;
@@ -27,6 +28,7 @@
   --color-accent: var(--accent);
   --color-accent-ink: var(--accent-ink);
   --color-ring: var(--ring);
+  --color-new: var(--new);
   --color-swatch-light: var(--swatch-light);
   --color-swatch-dark: var(--swatch-dark);
   --font-sans: var(--font-geist-sans);

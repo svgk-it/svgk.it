@@ -6,6 +6,7 @@ import { repoUrl, requestLogoUrl } from "@/lib/contribute";
 import { categorySlug, isThemed, resolveAsset, type Category, type Logo } from "@/lib/logo-utils";
 import { Contribute } from "./contribute";
 import { LogoSheet } from "./logo-sheet";
+import { NewTag, useNow } from "./new-tag";
 import { RepoLink } from "./repo-link";
 import { CategoryButtons, Shell, SidebarNav } from "./shell";
 
@@ -19,6 +20,7 @@ export function Gallery({ logos, categories, footer }: { logos: Logo[]; categori
   const [selected, setSelected] = useState<Logo | null>(null);
   const searchRef = useRef<HTMLInputElement>(null);
   const deferredQuery = useDeferredValue(query);
+  const now = useNow();
 
   // Read ?q=, ?c= and ?logo= once on load, so filtered views and logos can be linked to.
   useEffect(() => {
@@ -189,6 +191,7 @@ export function Gallery({ logos, categories, footer }: { logos: Logo[]; categori
                       decoding="async"
                       className="size-11 object-contain transition-transform duration-200 ease-out group-hover:scale-110 motion-reduce:transition-none"
                     />
+                    <NewTag logo={logo} now={now} className="absolute left-2 top-2" />
                     <span className="absolute right-2.5 top-2.5 flex gap-1.5 text-muted">
                       {isThemed(logo.route) && <LuSunMoon className="size-3" aria-label="Light and dark versions" />}
                       {logo.wordmark && <LuType className="size-3" aria-label="Has wordmark" />}
