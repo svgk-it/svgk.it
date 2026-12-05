@@ -27,7 +27,7 @@ export default function AboutPage() {
       sidebar={
         <>
           <SidebarNav current="about" />
-          <NewFilterLink dates={logos.flatMap((l) => (l.added ? [l.added] : []))} />
+          <NewFilterLink dates={logos.flatMap((l) => (l.added || l.updated ? [{ added: l.added, updated: l.updated }] : []))} />
           <CategoryLinks categories={getCategories()} total={logos.length} />
         </>
       }

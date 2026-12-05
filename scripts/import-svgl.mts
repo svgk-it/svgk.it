@@ -8,6 +8,10 @@
  * It is never executed. Every referenced file is checked with an exact-case match
  * (Windows and macOS hide case mismatches that 404 on a Linux host), then copied to
  * `public/library/`. The script is safe to re-run: it rebuilds the output each time.
+ *
+ * Logo history: when a logo that was already imported comes back with different artwork,
+ * the old files are kept in `public/history/<id>/<date>/` and recorded in
+ * `src/data/history.json`. The site then shows an "updated" tag and the earlier version.
  */
 import { execFileSync } from "node:child_process";
 import fs from "node:fs";
@@ -171,9 +175,69 @@ if (missing.length) {
 
 logos.sort((a, b) => a.title.localeCompare(b.title, "en", { sensitivity: "base" }));
 
-// ---------- Write output ----------
+// ---------- Keep the old artwork of logos that changed ----------
+
+type Version = { until: string; route: Asset; wordmark?: Asset };
+type HistoryFile = Record<string, { updated: string; versions: Version[] }>;
 
 const outLibrary = path.join(root, "public/library");
+const dataDir = path.join(root, "src/data");
+const historyPath = path.join(dataDir, "history.json");
+const history: HistoryFile = fs.existsSync(historyPath) ? JSON.parse(fs.readFileSync(historyPath, "utf8")) : {};
+const previousPath = path.join(dataDir, "logos.json");
+const previous: Logo[] = fs.existsSync(previousPath) ? JSON.parse(fs.readFileSync(previousPath, "utf8")) : [];
+const additionsPath = path.join(dataDir, "additions.json");
+const replacedByAddition = new Set<string>(
+  fs.existsSync(additionsPath) ? (JSON.parse(fs.readFileSync(additionsPath, "utf8")) as Logo[]).map((l) => l.id) : [],
+);
+const today = new Date().toISOString().slice(0, 10);
+
+const files = (a?: Asset) => (a === undefined ? [] : typeof a === "string" ? [a] : [a.light, a.dark]);
+// Whitespace-only changes are not a new logo.
+const normalise = (s: string) => s.replace(/\s+/g, " ").trim();
+const oldContent = (route: string) => {
+  const p = path.join(root, "public", route);
+  return fs.existsSync(p) ? normalise(fs.readFileSync(p, "utf8")) : null;
+};
+const newContent = (route: string) => normalise(fs.readFileSync(path.join(libraryDir, route.replace(/^\/library\//, "")), "utf8"));
+const sameArtwork = (a: Asset | undefined, b: Asset | undefined) => {
+  const fa = files(a);
+  const fb = files(b);
+  if (fa.length !== fb.length) return false;
+  return fa.every((f, i) => oldContent(f) === newContent(fb[i]));
+};
+
+const byId = new Map(logos.map((l) => [l.id, l]));
+const changed: string[] = [];
+for (const old of previous) {
+  const next = byId.get(old.id);
+  if (!next || replacedByAddition.has(old.id)) continue;
+  if (files(old.route).concat(files(old.wordmark)).some((f) => oldContent(f) === null)) continue;
+  if (sameArtwork(old.route, next.route) && sameArtwork(old.wordmark, next.wordmark)) continue;
+
+  const dir = `/history/${old.id}/${today}`;
+  fs.mkdirSync(path.join(root, "public", dir), { recursive: true });
+  const keep = (a?: Asset): Asset | undefined => {
+    if (a === undefined) return undefined;
+    const copy = (f: string) => {
+      const to = `${dir}/${path.basename(f)}`;
+      fs.copyFileSync(path.join(root, "public", f), path.join(root, "public", to));
+      return to;
+    };
+    return typeof a === "string" ? copy(a) : { light: copy(a.light), dark: copy(a.dark) };
+  };
+  const version: Version = { until: today, route: keep(old.route)! };
+  const wordmark = keep(old.wordmark);
+  if (wordmark) version.wordmark = wordmark;
+  const entry = (history[old.id] ??= { updated: today, versions: [] });
+  entry.updated = today;
+  // Re-running the import on the same day keeps one version for that day.
+  entry.versions = [version, ...entry.versions.filter((v) => v.until !== today)];
+  changed.push(old.title);
+}
+
+// ---------- Write output ----------
+
 fs.rmSync(outLibrary, { recursive: true, force: true });
 fs.mkdirSync(outLibrary, { recursive: true });
 for (const file of used) fs.copyFileSync(path.join(libraryDir, file), path.join(outLibrary, file));
@@ -185,8 +249,8 @@ try {
   /* not a git checkout */
 }
 
-const dataDir = path.join(root, "src/data");
 fs.mkdirSync(dataDir, { recursive: true });
+fs.writeFileSync(historyPath, JSON.stringify(history, null, 2) + "\n");
 fs.writeFileSync(path.join(dataDir, "logos.json"), JSON.stringify(logos, null, 2) + "\n");
 fs.writeFileSync(
   path.join(dataDir, "source.json"),
@@ -207,4 +271,5 @@ fs.writeFileSync(
 
 const unused = [...filesOnDisk].filter((f) => f.endsWith(".svg") && !used.has(f));
 console.log(`Imported ${logos.length} logos, copied ${used.size} SVG files from svgl@${commit.slice(0, 7)}.`);
+if (changed.length) console.log(`New artwork for ${changed.length} logo(s), old version kept in public/history: ${changed.join(", ")}`);
 console.log(`${filesOnDisk.size} files in svgl's library, ${unused.length} not referenced by any entry (skipped).`);

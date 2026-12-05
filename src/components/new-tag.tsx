@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState, type CSSProperties } from "react";
-import { isNewLogo, NEW_SLUG, type Logo } from "@/lib/logo-utils";
+import { isFreshLogo, isNewLogo, isUpdatedLogo, NEW_SLUG, type Logo } from "@/lib/logo-utils";
 
 /**
  * The current time, read after hydration. The site is a static export, so "new" is decided in the
@@ -16,7 +16,18 @@ export function useNow() {
 }
 
 export function NewTag({ logo, now, className = "" }: { logo: Logo; now: number | null; className?: string }) {
-  if (now === null || !isNewLogo(logo, now)) return null;
+  if (now === null) return null;
+  if (isUpdatedLogo(logo, now)) {
+    return (
+      <span
+        className={`inline-flex items-center gap-1 rounded-full bg-updated/15 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-updated ring-1 ring-updated/30 ${className}`}
+      >
+        <span aria-hidden>✦</span>
+        updated
+      </span>
+    );
+  }
+  if (!isNewLogo(logo, now)) return null;
   return (
     <span
       className={`inline-flex items-center gap-1 rounded-full bg-new/15 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-new ring-1 ring-new/30 ${className}`}
@@ -60,7 +71,7 @@ const newRowClass = (active: boolean) =>
     active ? "bg-new/10" : ""
   }`;
 
-/** Sidebar filter in the gallery. Hidden until hydration, and when no logo is new. */
+/** Sidebar filter in the gallery (new and updated logos). Hidden until hydration, and when the list is empty. */
 export function NewFilterButton({ count, active, onSelect }: { count: number; active: boolean; onSelect: () => void }) {
   if (count === 0) return null;
   return (
@@ -71,10 +82,10 @@ export function NewFilterButton({ count, active, onSelect }: { count: number; ac
 }
 
 /** Sidebar link on other pages, to the gallery filtered to new logos. */
-export function NewFilterLink({ dates }: { dates: string[] }) {
+export function NewFilterLink({ dates }: { dates: Pick<Logo, "added" | "updated">[] }) {
   const now = useNow();
   if (now === null) return null;
-  const count = dates.filter((added) => isNewLogo({ added } as Logo, now)).length;
+  const count = dates.filter((d) => isFreshLogo(d, now)).length;
   if (count === 0) return null;
   return (
     <Link href={`/?c=${NEW_SLUG}`} className={newRowClass(false)}>

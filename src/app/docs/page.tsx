@@ -50,7 +50,7 @@ export default function ApiPage() {
       sidebar={
         <>
           <SidebarNav current="api" />
-          <NewFilterLink dates={logos.flatMap((l) => (l.added ? [l.added] : []))} />
+          <NewFilterLink dates={logos.flatMap((l) => (l.added || l.updated ? [{ added: l.added, updated: l.updated }] : []))} />
           <CategoryLinks categories={getCategories()} total={logos.length} />
         </>
       }
@@ -69,6 +69,11 @@ export default function ApiPage() {
             <p>
               <Code>route</Code> and <Code>wordmark</Code> are either a URL, or an object with <Code>light</Code> and{" "}
               <Code>dark</Code> URLs. The light file is for light backgrounds.
+            </p>
+            <p>
+              Optional fields: <Code>added</Code> and <Code>updated</Code> are dates (YYYY-MM-DD). <Code>history</Code> lists
+              earlier artwork, newest first, each with the date it was in use <Code>until</Code> and its own{" "}
+              <Code>route</Code> and <Code>wordmark</Code>.
             </p>
           </Endpoint>
 

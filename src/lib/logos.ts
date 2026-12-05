@@ -1,8 +1,9 @@
 // Server-side data access. Client components import from ./logo-utils instead.
 import additions from "@/data/additions.json";
+import history from "@/data/history.json";
 import imported from "@/data/logos.json";
 import source from "@/data/source.json";
-import { categorySlug, type Category, type Logo } from "./logo-utils";
+import { categorySlug, type Category, type Logo, type LogoVersion } from "./logo-utils";
 
 export * from "./logo-utils";
 
@@ -12,9 +13,13 @@ export * from "./logo-utils";
 const extra = additions as Logo[];
 const extraIds = new Set(extra.map((l) => l.id));
 
-export const logos: Logo[] = [...(imported as Logo[]).filter((l) => !extraIds.has(l.id)), ...extra].sort((a, b) =>
-  a.title.localeCompare(b.title, "en", { sensitivity: "base" }),
-);
+// history.json holds earlier artwork, written by the import when a logo changes (files in public/history).
+// It can also be edited by hand when a direct addition gets new artwork.
+const versions = history as Record<string, { updated: string; versions: LogoVersion[] }>;
+
+export const logos: Logo[] = [...(imported as Logo[]).filter((l) => !extraIds.has(l.id)), ...extra]
+  .map((l) => (versions[l.id] ? { ...l, updated: versions[l.id].updated, history: versions[l.id].versions } : l))
+  .sort((a, b) => a.title.localeCompare(b.title, "en", { sensitivity: "base" }));
 export const sourceInfo = source;
 
 export function getCategories(): Category[] {

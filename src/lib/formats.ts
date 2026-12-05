@@ -98,3 +98,54 @@ export function toJsx(svg: string, title: string, typescript = true) {
     ? `import type { SVGProps } from "react";\n\nexport function ${name}(props: SVGProps<SVGSVGElement>) {\n  return (\n${indented}\n  );\n}\n`
     : `export function ${name}(props) {\n  return (\n${indented}\n  );\n}\n`;
 }
+
+const ratio = (aspect: number) => Number(aspect.toFixed(3));
+
+/**
+ * A CSS class that paints the logo in the text colour, with the logo as a mask.
+ * `maskSvg` is the one-colour version, so white parts of the artwork stay see-through.
+ */
+export function toCssMask(maskSvg: string, className: string, aspect: number) {
+  const uri = toDataUri(maskSvg);
+  return `/* <span class="${className}"></span> takes the colour of the text around it. */
+.${className} {
+  display: inline-block;
+  height: 1em;
+  aspect-ratio: ${ratio(aspect)};
+  background-color: currentColor;
+  -webkit-mask: url("${uri}") no-repeat center / contain;
+  mask: url("${uri}") no-repeat center / contain;
+}
+`;
+}
+
+/** The same mask as a Tailwind CSS v4 utility. */
+export function toTailwindUtility(maskSvg: string, className: string, aspect: number) {
+  const uri = toDataUri(maskSvg);
+  return `/* Add to your CSS, then: <span class="${className} h-6 text-sky-500"></span> */
+@utility ${className} {
+  display: inline-block;
+  height: 1em;
+  aspect-ratio: ${ratio(aspect)};
+  background-color: currentColor;
+  -webkit-mask: url("${uri}") no-repeat center / contain;
+  mask: url("${uri}") no-repeat center / contain;
+}
+`;
+}
+
+/** shields.io escapes: "-" → "--", "_" → "__", space → "_". */
+function shieldsText(text: string) {
+  return encodeURIComponent(text.replace(/-/g, "--").replace(/_/g, "__").replace(/ /g, "_"));
+}
+
+/**
+ * A Markdown README badge from shields.io, with the logo embedded (white, on the brand colour).
+ * Very detailed logos make URLs that are too long for shields.io; those throw.
+ */
+export function toBadge(whiteSvg: string, title: string, color: string, link: string) {
+  const logo = encodeURIComponent(toBase64(whiteSvg.replace(/\s+/g, " ")));
+  const url = `https://img.shields.io/badge/${shieldsText(title)}-${color.replace("#", "")}?style=flat&logo=${logo}`;
+  if (url.length > 8000) throw new Error("Logo too detailed for a badge");
+  return `[![${title}](${url})](${link})`;
+}

@@ -10,6 +10,10 @@ A free, open source kit of SVG brand logos for developers.
 - Light and dark variants, previewed side by side
 - Wordmarks alongside icons
 - Copy as SVG, TSX, JSX, data URI or URL, or download the file
+- One-colour versions in any colour, or `currentColor` so a logo takes the colour of the text around it (white parts are cut out, not filled)
+- CSS mask classes, Tailwind CSS v4 utilities and shields.io README badges
+- PNG and WebP at any size, and a favicon pack (`favicon.ico`, `icon.svg`, Apple and Android icons, manifest and HTML)
+- Logo history: when a brand changes its logo, the old version stays available and the logo shows an "updated" tag for 7 days
 - Static JSON API with open CORS
 
 ## API
@@ -19,7 +23,7 @@ A free, open source kit of SVG brand logos for developers.
 | [`/api/v1/logos.json`](https://svgk.it/api/v1/logos.json) | Every logo, with its categories and SVG URLs |
 | [`/api/v1/categories.json`](https://svgk.it/api/v1/categories.json) | Every category, with its logo count |
 
-SVG files live under `/library/` (imported) and `/extra/` (contributed). All of them send `Access-Control-Allow-Origin: *`, so any site can fetch them.
+SVG files live under `/library/` (imported), `/extra/` (contributed) and `/history/` (earlier versions, listed in each logo's `history`). All of them send `Access-Control-Allow-Origin: *`, so any site can fetch them.
 
 ## Development
 
@@ -42,6 +46,8 @@ pnpm import:svgl ../svgl
 ```
 
 The script parses svgl's `src/data/svgs.ts` without running it, checks that every referenced file exists with matching case, copies the SVGs to `public/library/`, and writes `src/data/logos.json` and `src/data/source.json` (with the upstream commit).
+
+When an imported logo comes back with different artwork, the script copies the old files to `public/history/<id>/<date>/` and records them in `src/data/history.json`. The site then lists the old version under the logo and shows an "updated" tag. Commit `public/history/` with the import. To keep the history of a direct addition, copy its old files there and add an entry to `history.json` by hand.
 
 Logos contributed directly live in `src/data/additions.json` and `public/extra/`. The import never touches them, and an addition with the same `id` as an imported logo replaces it.
 

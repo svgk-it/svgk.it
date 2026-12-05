@@ -3,7 +3,7 @@
 import { useDeferredValue, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { LuArrowRight, LuPlus, LuSearch, LuSunMoon, LuType, LuX } from "react-icons/lu";
 import { repoUrl, requestLogoUrl } from "@/lib/contribute";
-import { categorySlug, isNewLogo, isThemed, NEW_SLUG, resolveAsset, type Category, type Logo } from "@/lib/logo-utils";
+import { categorySlug, isFreshLogo, isThemed, NEW_SLUG, resolveAsset, type Category, type Logo } from "@/lib/logo-utils";
 import { Contribute } from "./contribute";
 import { LogoSheet } from "./logo-sheet";
 import { CuteWord, NewFilterButton, NewTag, useNow } from "./new-tag";
@@ -61,7 +61,7 @@ export function Gallery({ logos, categories, footer }: { logos: Logo[]; categori
     const q = normalise(deferredQuery.trim());
     return logos.filter((logo) => {
       if (category === NEW_SLUG) {
-        if (now === null || !isNewLogo(logo, now)) return false;
+        if (now === null || !isFreshLogo(logo, now)) return false;
       } else if (category && !logo.categories.some((c) => categorySlug(c) === category)) return false;
       if (!q) return true;
       return normalise(logo.title).includes(q) || logo.categories.some((c) => normalise(c).includes(q));
@@ -69,7 +69,7 @@ export function Gallery({ logos, categories, footer }: { logos: Logo[]; categori
   }, [logos, deferredQuery, category, now]);
 
   const activeCategory = categories.find((c) => c.slug === category);
-  const newCount = useMemo(() => (now === null ? 0 : logos.filter((l) => isNewLogo(l, now)).length), [logos, now]);
+  const newCount = useMemo(() => (now === null ? 0 : logos.filter((l) => isFreshLogo(l, now)).length), [logos, now]);
 
   function selectCategory(slug: string | null) {
     setCategory(slug);
@@ -190,7 +190,7 @@ export function Gallery({ logos, categories, footer }: { logos: Logo[]; categori
         <div id="logos" className="mb-4 flex scroll-mt-20 items-center justify-between gap-4">
           <h2 className="flex items-center gap-2 text-[15px] font-medium">
             <span className="size-1.5 rounded-full bg-accent" aria-hidden />
-            {category === NEW_SLUG ? "New logos" : (activeCategory?.name ?? "All logos")}
+            {category === NEW_SLUG ? "New and updated" : (activeCategory?.name ?? "All logos")}
           </h2>
           <p className="truncate text-[13px] text-muted" aria-live="polite">
             {results.length} {results.length === 1 ? "logo" : "logos"}

@@ -381,5 +381,453 @@
       "dark": "/extra/aternos-wordmark-dark.svg"
     },
     "added": "2026-12-05"
+  },
+  {
+    "id": "mock-service-worker",
+    "title": "Mock Service Worker",
+    "categories": [
+      "Library",
+      "Devtool"
+    ],
+    "url": "https://mswjs.io/",
+    "route": "/extra/mock-service-worker.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "passport-js",
+    "title": "Passport.js",
+    "categories": [
+      "Authentication",
+      "Library"
+    ],
+    "url": "https://www.passportjs.org/",
+    "route": "/extra/passport-js.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "odoo",
+    "title": "Odoo",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.odoo.com/",
+    "route": "/extra/odoo.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "akeneo",
+    "title": "Akeneo",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.akeneo.com/",
+    "route": "/extra/akeneo.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "scylladb",
+    "title": "ScyllaDB",
+    "categories": [
+      "Database"
+    ],
+    "url": "https://www.scylladb.com/",
+    "route": "/extra/scylladb.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "anchorpoint",
+    "title": "Anchorpoint",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.anchorpoint.app/",
+    "route": {
+      "light": "/extra/anchorpoint-light.svg",
+      "dark": "/extra/anchorpoint-dark.svg"
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "lynx",
+    "title": "Lynx",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://lynxjs.org",
+    "route": {
+      "light": "/extra/lynx-light.svg",
+      "dark": "/extra/lynx-dark.svg"
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "capacitor",
+    "title": "Capacitor",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://capacitorjs.com/",
+    "route": "/extra/capacitor.svg",
+    "added": "2026-12-05",
+    "wordmark": {
+      "light": "/extra/capacitor-wordmark-light.svg",
+      "dark": "/extra/capacitor-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "base",
+    "title": "Base",
+    "categories": [
+      "Crypto"
+    ],
+    "url": "https://base.org",
+    "route": {
+      "light": "/extra/base-light.svg",
+      "dark": "/extra/base-dark.svg"
+    },
+    "wordmark": {
+      "light": "/extra/base-wordmark-light.svg",
+      "dark": "/extra/base-wordmark-dark.svg"
+    },
+    "brandUrl": "https://github.com/base/brand-kit",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "farcaster",
+    "title": "Farcaster",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://farcaster.xyz",
+    "route": {
+      "light": "/extra/farcaster-light.svg",
+      "dark": "/extra/farcaster-dark.svg"
+    },
+    "wordmark": {
+      "light": "/extra/farcaster-wordmark-light.svg",
+      "dark": "/extra/farcaster-wordmark-dark.svg"
+    },
+    "brandUrl": "https://github.com/vrypan/farcaster-brand",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "lobehub",
+    "title": "LobeHub",
+    "categories": [
+      "AI",
+      "Software"
+    ],
+    "url": "https://www.lobehub.com",
+    "route": "/extra/lobehub.svg",
+    "wordmark": {
+      "light": "/extra/lobehub-wordmark-light.svg",
+      "dark": "/extra/lobehub-wordmark-dark.svg"
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "rescript",
+    "title": "ReScript",
+    "categories": [
+      "Language"
+    ],
+    "url": "https://rescript-lang.org",
+    "route": "/extra/rescript.svg",
+    "wordmark": "/extra/rescript-wordmark.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "nativephp",
+    "title": "NativePHP",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://nativephp.com/",
+    "route": {
+      "light": "/extra/nativephp-light.svg",
+      "dark": "/extra/nativephp-dark.svg"
+    },
+    "wordmark": {
+      "light": "/extra/nativephp-wordmark-light.svg",
+      "dark": "/extra/nativephp-wordmark-dark.svg"
+    },
+    "brandUrl": "https://nativephp.com/brand",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "at-protocol",
+    "title": "AT Protocol",
+    "categories": [
+      "Social"
+    ],
+    "url": "https://atproto.com",
+    "route": "/extra/at-protocol.svg",
+    "wordmark": {
+      "light": "/extra/at-protocol-wordmark-light.svg",
+      "dark": "/extra/at-protocol-wordmark-dark.svg"
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "mjml",
+    "title": "MJML",
+    "categories": [
+      "Devtool"
+    ],
+    "url": "https://mjml.io/",
+    "route": "/extra/mjml.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "wear-os",
+    "title": "Wear OS",
+    "categories": [
+      "Google",
+      "Software"
+    ],
+    "url": "https://wearos.google.com/intl/en_us/",
+    "route": "/extra/wear-os.svg",
+    "wordmark": "/extra/wear-os-wordmark.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "google-tv",
+    "title": "Google TV",
+    "categories": [
+      "Google",
+      "Entertainment"
+    ],
+    "url": "https://tv.google/intl/en_us/",
+    "route": "/extra/google-tv.svg",
+    "wordmark": {
+      "light": "/extra/google-tv-wordmark-light.svg",
+      "dark": "/extra/google-tv-wordmark-dark.svg"
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "jetpack-compose",
+    "title": "Jetpack Compose",
+    "categories": [
+      "Framework",
+      "Google"
+    ],
+    "url": "https://developer.android.com/compose",
+    "route": "/extra/jetpack-compose.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "sonarqube",
+    "title": "SonarQube",
+    "categories": [
+      "Devtool",
+      "Cybersecurity"
+    ],
+    "url": "https://www.sonarsource.com/products/sonarqube/",
+    "route": {
+      "light": "/extra/sonarqube-light.svg",
+      "dark": "/extra/sonarqube-dark.svg"
+    },
+    "wordmark": {
+      "light": "/extra/sonarqube-wordmark-light.svg",
+      "dark": "/extra/sonarqube-wordmark-dark.svg"
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "monica",
+    "title": "Monica",
+    "categories": [
+      "AI"
+    ],
+    "url": "https://monica.im/",
+    "route": "/extra/monica.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "windmill",
+    "title": "Windmill",
+    "categories": [
+      "Devtool",
+      "Automation"
+    ],
+    "url": "https://www.windmill.dev/",
+    "route": "/extra/windmill.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "bruno",
+    "title": "Bruno",
+    "categories": [
+      "Software",
+      "Devtool"
+    ],
+    "url": "https://www.usebruno.com/",
+    "route": "/extra/bruno.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "beekeeper-studio",
+    "title": "Beekeeper Studio",
+    "categories": [
+      "Software",
+      "Database"
+    ],
+    "url": "https://www.beekeeperstudio.io/",
+    "route": "/extra/beekeeper-studio.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "twingate",
+    "title": "Twingate",
+    "categories": [
+      "Cybersecurity",
+      "Software"
+    ],
+    "url": "https://www.twingate.com/",
+    "route": {
+      "light": "/extra/twingate-light.svg",
+      "dark": "/extra/twingate-dark.svg"
+    },
+    "wordmark": {
+      "light": "/extra/twingate-wordmark-light.svg",
+      "dark": "/extra/twingate-wordmark-dark.svg"
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "coralogix",
+    "title": "Coralogix",
+    "categories": [
+      "Analytics",
+      "Devtool"
+    ],
+    "url": "https://coralogix.com/",
+    "route": {
+      "light": "/extra/coralogix-light.svg",
+      "dark": "/extra/coralogix-dark.svg"
+    },
+    "wordmark": {
+      "light": "/extra/coralogix-wordmark-light.svg",
+      "dark": "/extra/coralogix-wordmark-dark.svg"
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "composio",
+    "title": "Composio",
+    "categories": [
+      "Devtool",
+      "Software"
+    ],
+    "url": "https://composio.dev/",
+    "route": "/extra/composio.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "kubearmor",
+    "title": "KubeArmor",
+    "categories": [
+      "Cybersecurity",
+      "Software"
+    ],
+    "url": "https://kubearmor.io/",
+    "route": "/extra/kubearmor.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "airbyte",
+    "title": "Airbyte",
+    "categories": [
+      "Automation",
+      "Database"
+    ],
+    "url": "https://airbyte.com/",
+    "route": "/extra/airbyte.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "bigquery",
+    "title": "BigQuery",
+    "categories": [
+      "Database",
+      "Google"
+    ],
+    "url": "https://cloud.google.com/bigquery",
+    "route": "/extra/bigquery.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "hud",
+    "title": "HUD",
+    "categories": [
+      "AI",
+      "Platform"
+    ],
+    "url": "https://hud.ai/",
+    "route": {
+      "light": "/extra/hud-light.svg",
+      "dark": "/extra/hud-dark.svg"
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "make",
+    "title": "Make",
+    "categories": [
+      "Automation"
+    ],
+    "url": "https://www.make.com/",
+    "route": "/extra/make.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "monday",
+    "title": "monday.com",
+    "categories": [
+      "Automation",
+      "Software"
+    ],
+    "url": "https://monday.com/",
+    "route": "/extra/monday.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "tableau",
+    "title": "Tableau",
+    "categories": [
+      "Analytics"
+    ],
+    "url": "https://www.tableau.com/",
+    "route": "/extra/tableau.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "zapier",
+    "title": "Zapier",
+    "categories": [
+      "Automation"
+    ],
+    "url": "https://zapier.com/",
+    "route": "/extra/zapier.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "rocket-chat",
+    "title": "Rocket.Chat",
+    "categories": [
+      "Software",
+      "Communications"
+    ],
+    "url": "https://www.rocket.chat",
+    "route": {
+      "light": "/extra/rocket-chat-light.svg",
+      "dark": "/extra/rocket-chat-dark.svg"
+    },
+    "wordmark": {
+      "light": "/extra/rocket-chat-wordmark-light.svg",
+      "dark": "/extra/rocket-chat-wordmark-dark.svg"
+    },
+    "added": "2026-12-05"
   }
 ]
