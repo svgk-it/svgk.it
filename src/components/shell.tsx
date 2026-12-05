@@ -10,9 +10,27 @@ import { RepoLink } from "./repo-link";
 
 type Page = "logos" | "api" | "about";
 
+/** The svgk.it mark (same artwork as app/icon.svg), on a raised tile so it shows on the page background. */
+export function Mark({ className = "" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 32 32" aria-hidden className={`shrink-0 rounded-[7px] shadow-raised ${className}`}>
+      <rect width="32" height="32" rx="8" className="fill-tile" />
+      <path
+        d="M20.5 10.2c-1.6-2-8.6-2.5-9 1.9-.4 4.4 9.6 3 9.2 7.9-.4 4.3-7.6 4.1-9.7 1.8"
+        fill="none"
+        className="stroke-ink"
+        strokeWidth="2.8"
+        strokeLinecap="round"
+      />
+      <circle cx="24.3" cy="23" r="2.3" className="fill-accent" />
+    </svg>
+  );
+}
+
 export function Brand({ className = "" }: { className?: string }) {
   return (
-    <Link href="/" className={`flex shrink-0 items-baseline gap-1.5 whitespace-nowrap ${className}`}>
+    <Link href="/" className={`flex shrink-0 items-center gap-1.5 whitespace-nowrap ${className}`}>
+      <Mark className="mr-0.5 size-[22px]" />
       <span className="text-[15px] font-semibold tracking-tight">
         svgk<span className="text-accent">.</span>it
       </span>
