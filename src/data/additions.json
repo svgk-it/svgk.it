@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "id": "builtbybit",
+    "title": "BuiltByBit",
+    "categories": ["Marketplace"],
+    "url": "https://builtbybit.com",
+    "route": "/extra/builtbybit.svg",
+    "wordmark": {
+      "light": "/extra/builtbybit-wordmark-light.svg",
+      "dark": "/extra/builtbybit-wordmark-dark.svg"
+    }
+  },
+  {
+    "id": "justwatch",
+    "title": "JustWatch",
+    "categories": ["Entertainment"],
+    "url": "https://www.justwatch.com",
+    "route": "/extra/justwatch.svg",
+    "wordmark": "/extra/justwatch-wordmark.svg"
+  }
+]
