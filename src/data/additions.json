@@ -41,5 +41,345 @@
       "dark": "/extra/modrinth-wordmark-dark.svg"
     },
     "added": "2026-12-05"
+  },
+  {
+    "id": "visa",
+    "title": "Visa",
+    "categories": [
+      "Payment"
+    ],
+    "url": "https://visa.com",
+    "route": {
+      "light": "/extra/visa-light.svg",
+      "dark": "/extra/visa-dark.svg"
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "mastercard",
+    "title": "Mastercard",
+    "categories": [
+      "Payment"
+    ],
+    "url": "https://www.mastercard.com",
+    "route": "/extra/mastercard.svg",
+    "brandUrl": "https://brand.mastercard.com",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "apple-pay",
+    "title": "Apple Pay",
+    "categories": [
+      "Payment"
+    ],
+    "url": "https://www.apple.com/apple-pay/",
+    "route": "/extra/apple-pay.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "google-pay",
+    "title": "Google Pay",
+    "categories": [
+      "Payment",
+      "Google"
+    ],
+    "url": "https://pay.google.com",
+    "route": "/extra/google-pay.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "venmo",
+    "title": "Venmo",
+    "categories": [
+      "Payment"
+    ],
+    "url": "https://venmo.com",
+    "route": "/extra/venmo.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "woocommerce",
+    "title": "WooCommerce",
+    "categories": [
+      "CMS",
+      "Marketplace"
+    ],
+    "url": "https://woocommerce.com",
+    "route": "/extra/woocommerce.svg",
+    "wordmark": {
+      "light": "/extra/woocommerce-wordmark-light.svg",
+      "dark": "/extra/woocommerce-wordmark-dark.svg"
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "amazon",
+    "title": "Amazon",
+    "categories": [
+      "Marketplace",
+      "Platform"
+    ],
+    "url": "https://amazon.com",
+    "route": {
+      "light": "/extra/amazon-light.svg",
+      "dark": "/extra/amazon-dark.svg"
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "intel",
+    "title": "Intel",
+    "categories": [
+      "Hardware"
+    ],
+    "url": "https://www.intel.com",
+    "route": "/extra/intel.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "hubspot",
+    "title": "HubSpot",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.hubspot.com",
+    "route": "/extra/hubspot.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "okta",
+    "title": "Okta",
+    "categories": [
+      "Authentication",
+      "Cybersecurity"
+    ],
+    "url": "https://www.okta.com",
+    "route": {
+      "light": "/extra/okta-light.svg",
+      "dark": "/extra/okta-dark.svg"
+    },
+    "wordmark": {
+      "light": "/extra/okta-wordmark-light.svg",
+      "dark": "/extra/okta-wordmark-dark.svg"
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "snowflake",
+    "title": "Snowflake",
+    "categories": [
+      "Database",
+      "Analytics"
+    ],
+    "url": "https://www.snowflake.com",
+    "route": "/extra/snowflake.svg",
+    "brandUrl": "https://www.snowflake.com/en/brand-guidelines/",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "databricks",
+    "title": "Databricks",
+    "categories": [
+      "Database",
+      "AI"
+    ],
+    "url": "https://www.databricks.com",
+    "route": "/extra/databricks.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "clickhouse",
+    "title": "ClickHouse",
+    "categories": [
+      "Database"
+    ],
+    "url": "https://clickhouse.com",
+    "route": "/extra/clickhouse.svg",
+    "wordmark": {
+      "light": "/extra/clickhouse-wordmark-light.svg",
+      "dark": "/extra/clickhouse-wordmark-dark.svg"
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "airtable",
+    "title": "Airtable",
+    "categories": [
+      "Database",
+      "Software"
+    ],
+    "url": "https://www.airtable.com",
+    "route": "/extra/airtable.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "box",
+    "title": "Box",
+    "categories": [
+      "Software",
+      "Hosting"
+    ],
+    "url": "https://www.box.com",
+    "route": "/extra/box.svg",
+    "brandUrl": "https://support.box.com/hc/en-us/articles/360052362674-Box-Branding-101-Guidelines-and-Assets",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "zendesk",
+    "title": "Zendesk",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://www.zendesk.com",
+    "route": {
+      "light": "/extra/zendesk-light.svg",
+      "dark": "/extra/zendesk-dark.svg"
+    },
+    "wordmark": {
+      "light": "/extra/zendesk-wordmark-light.svg",
+      "dark": "/extra/zendesk-wordmark-dark.svg"
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "snyk",
+    "title": "Snyk",
+    "categories": [
+      "Cybersecurity",
+      "Devtool"
+    ],
+    "url": "https://snyk.io",
+    "route": "/extra/snyk.svg",
+    "wordmark": {
+      "light": "/extra/snyk-wordmark-light.svg",
+      "dark": "/extra/snyk-wordmark-dark.svg"
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "jfrog",
+    "title": "JFrog",
+    "categories": [
+      "Devtool"
+    ],
+    "url": "https://jfrog.com",
+    "route": "/extra/jfrog.svg",
+    "wordmark": "/extra/jfrog-wordmark.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "quarkus",
+    "title": "Quarkus",
+    "categories": [
+      "Framework"
+    ],
+    "url": "https://quarkus.io",
+    "route": {
+      "light": "/extra/quarkus-light.svg",
+      "dark": "/extra/quarkus-dark.svg"
+    },
+    "wordmark": {
+      "light": "/extra/quarkus-wordmark-light.svg",
+      "dark": "/extra/quarkus-wordmark-dark.svg"
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "ffmpeg",
+    "title": "FFmpeg",
+    "categories": [
+      "Software"
+    ],
+    "url": "https://ffmpeg.org",
+    "route": "/extra/ffmpeg.svg",
+    "wordmark": {
+      "light": "/extra/ffmpeg-wordmark-light.svg",
+      "dark": "/extra/ffmpeg-wordmark-dark.svg"
+    },
+    "brandUrl": "https://ffmpeg.org/legal.html",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "arduino",
+    "title": "Arduino",
+    "categories": [
+      "Hardware",
+      "IoT"
+    ],
+    "url": "https://www.arduino.cc",
+    "route": "/extra/arduino.svg",
+    "wordmark": "/extra/arduino-wordmark.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "windows-11",
+    "title": "Windows 11",
+    "categories": [
+      "Microsoft",
+      "Software"
+    ],
+    "url": "https://www.microsoft.com/windows",
+    "route": "/extra/windows-11.svg",
+    "wordmark": "/extra/windows-11-wordmark.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "plex",
+    "title": "Plex",
+    "categories": [
+      "Entertainment"
+    ],
+    "url": "https://www.plex.tv",
+    "route": {
+      "light": "/extra/plex-light.svg",
+      "dark": "/extra/plex-dark.svg"
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "amazon-music",
+    "title": "Amazon Music",
+    "categories": [
+      "Music"
+    ],
+    "url": "https://music.amazon.com",
+    "route": "/extra/amazon-music.svg",
+    "wordmark": {
+      "light": "/extra/amazon-music-wordmark-light.svg",
+      "dark": "/extra/amazon-music-wordmark-dark.svg"
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "proton-authenticator",
+    "title": "Proton Authenticator",
+    "categories": [
+      "Authentication",
+      "Privacy"
+    ],
+    "url": "https://proton.me/authenticator",
+    "route": "/extra/proton-authenticator.svg",
+    "wordmark": {
+      "light": "/extra/proton-authenticator-wordmark-light.svg",
+      "dark": "/extra/proton-authenticator-wordmark-dark.svg"
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "aternos",
+    "title": "Aternos",
+    "categories": [
+      "Hosting"
+    ],
+    "url": "https://aternos.org",
+    "route": {
+      "light": "/extra/aternos-light.svg",
+      "dark": "/extra/aternos-dark.svg"
+    },
+    "wordmark": {
+      "light": "/extra/aternos-wordmark-light.svg",
+      "dark": "/extra/aternos-wordmark-dark.svg"
+    },
+    "added": "2026-12-05"
   }
 ]
