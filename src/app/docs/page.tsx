@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Footer } from "@/components/footer";
 import { CategoryLinks, Shell, SidebarNav } from "@/components/shell";
-import { getCategories, logos, sourceInfo } from "@/lib/logos";
+import { getCategories, logos } from "@/lib/logos";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = { title: "API" };
@@ -45,7 +45,7 @@ export default function ApiPage() {
   return (
     <Shell
       title="API"
-      footer={<Footer commit={sourceInfo.commit} />}
+      footer={<Footer />}
       sidebar={
         <>
           <SidebarNav current="api" />

@@ -22,7 +22,7 @@ export default function AboutPage() {
   return (
     <Shell
       title="About"
-      footer={<Footer commit={sourceInfo.commit} />}
+      footer={<Footer />}
       sidebar={
         <>
           <SidebarNav current="about" />

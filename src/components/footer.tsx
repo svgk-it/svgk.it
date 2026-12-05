@@ -2,7 +2,7 @@ import type { CSSProperties } from "react";
 import Link from "next/link";
 import { site } from "@/lib/site";
 
-export function Footer({ commit }: { commit: string }) {
+export function Footer() {
   return (
     <footer className="border-t border-line">
       <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-8 text-[13px] text-muted sm:px-6 md:flex-row md:justify-between">
@@ -30,13 +30,7 @@ export function Footer({ commit }: { commit: string }) {
             </a>
             . Much love to them <span className="text-new">♥</span>
           </p>
-          <p>
-            Collection from{" "}
-            <a href={site.upstream} className="text-ink hover:underline">
-              svgl
-            </a>{" "}
-            (MIT) at <span className="font-mono">{commit.slice(0, 7)}</span>. svgk.it is MIT licensed.
-          </p>
+          <p>svgk.it is MIT licensed.</p>
         </div>
       </div>
     </footer>
