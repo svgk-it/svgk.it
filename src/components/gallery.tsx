@@ -3,10 +3,10 @@
 import { useDeferredValue, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { LuArrowRight, LuPlus, LuSearch, LuSunMoon, LuType, LuX } from "react-icons/lu";
 import { repoUrl, requestLogoUrl } from "@/lib/contribute";
-import { categorySlug, isThemed, resolveAsset, type Category, type Logo } from "@/lib/logo-utils";
+import { categorySlug, isNewLogo, isThemed, NEW_SLUG, resolveAsset, type Category, type Logo } from "@/lib/logo-utils";
 import { Contribute } from "./contribute";
 import { LogoSheet } from "./logo-sheet";
-import { NewTag, useNow } from "./new-tag";
+import { CuteWord, NewFilterButton, NewTag, useNow } from "./new-tag";
 import { RepoLink } from "./repo-link";
 import { CategoryButtons, Shell, SidebarNav } from "./shell";
 
@@ -30,7 +30,7 @@ export function Gallery({ logos, categories, footer }: { logos: Logo[]; categori
     const logo = params.get("logo");
     /* eslint-disable react-hooks/set-state-in-effect -- syncing from the URL once on mount */
     if (q) setQuery(q);
-    if (c && categories.some((x) => x.slug === c)) setCategory(c);
+    if (c && (c === NEW_SLUG || categories.some((x) => x.slug === c))) setCategory(c);
     if (logo) setSelected(logos.find((l) => l.id === logo) ?? null);
     /* eslint-enable react-hooks/set-state-in-effect */
   }, [categories, logos]);
@@ -60,13 +60,16 @@ export function Gallery({ logos, categories, footer }: { logos: Logo[]; categori
   const results = useMemo(() => {
     const q = normalise(deferredQuery.trim());
     return logos.filter((logo) => {
-      if (category && !logo.categories.some((c) => categorySlug(c) === category)) return false;
+      if (category === NEW_SLUG) {
+        if (now === null || !isNewLogo(logo, now)) return false;
+      } else if (category && !logo.categories.some((c) => categorySlug(c) === category)) return false;
       if (!q) return true;
       return normalise(logo.title).includes(q) || logo.categories.some((c) => normalise(c).includes(q));
     });
-  }, [logos, deferredQuery, category]);
+  }, [logos, deferredQuery, category, now]);
 
   const activeCategory = categories.find((c) => c.slug === category);
+  const newCount = useMemo(() => (now === null ? 0 : logos.filter((l) => isNewLogo(l, now)).length), [logos, now]);
 
   function selectCategory(slug: string | null) {
     setCategory(slug);
@@ -107,6 +110,11 @@ export function Gallery({ logos, categories, footer }: { logos: Logo[]; categori
       sidebar={
         <>
           <SidebarNav current="logos" />
+          <NewFilterButton
+            count={newCount}
+            active={category === NEW_SLUG}
+            onSelect={() => selectCategory(category === NEW_SLUG ? null : NEW_SLUG)}
+          />
           <CategoryButtons categories={categories} total={logos.length} active={category} onSelect={selectCategory} />
         </>
       }
@@ -144,6 +152,24 @@ export function Gallery({ logos, categories, footer }: { logos: Logo[]; categori
       <section aria-label="Logos" className="mx-auto max-w-6xl px-4 pb-20 sm:px-6">
         {/* Category chips on small screens, where the sidebar is hidden. */}
         <ul className="-mx-4 mb-6 flex gap-1.5 overflow-x-auto px-4 pb-1 lg:hidden">
+          {newCount > 0 && (
+            <li>
+              <button
+                type="button"
+                aria-pressed={category === NEW_SLUG}
+                onClick={() => selectCategory(category === NEW_SLUG ? null : NEW_SLUG)}
+                className={`new-row flex h-8 items-center gap-1.5 whitespace-nowrap rounded-full px-3 text-[13px] transition-colors ${
+                  category === NEW_SLUG ? "bg-new/15" : "bg-tile"
+                }`}
+              >
+                <span className="new-flower text-new" aria-hidden>
+                  ✿
+                </span>
+                <CuteWord word="new" />
+                <span className="text-[11px] text-new">{newCount}</span>
+              </button>
+            </li>
+          )}
           {[{ name: "All", slug: null as string | null, count: logos.length }, ...categories].map((c) => (
             <li key={c.slug ?? "all"}>
               <button
@@ -164,7 +190,7 @@ export function Gallery({ logos, categories, footer }: { logos: Logo[]; categori
         <div id="logos" className="mb-4 flex scroll-mt-20 items-center justify-between gap-4">
           <h2 className="flex items-center gap-2 text-[15px] font-medium">
             <span className="size-1.5 rounded-full bg-accent" aria-hidden />
-            {activeCategory?.name ?? "All logos"}
+            {category === NEW_SLUG ? "New logos" : (activeCategory?.name ?? "All logos")}
           </h2>
           <p className="truncate text-[13px] text-muted" aria-live="polite">
             {results.length} {results.length === 1 ? "logo" : "logos"}

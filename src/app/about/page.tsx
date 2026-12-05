@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Footer } from "@/components/footer";
+import { NewFilterLink } from "@/components/new-tag";
 import { CategoryLinks, Shell, SidebarNav } from "@/components/shell";
 import { requestLogoUrl } from "@/lib/contribute";
 import { getCategories, logos, sourceInfo } from "@/lib/logos";
@@ -26,6 +27,7 @@ export default function AboutPage() {
       sidebar={
         <>
           <SidebarNav current="about" />
+          <NewFilterLink dates={logos.flatMap((l) => (l.added ? [l.added] : []))} />
           <CategoryLinks categories={getCategories()} total={logos.length} />
         </>
       }

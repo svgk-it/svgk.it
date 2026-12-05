@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Footer } from "@/components/footer";
+import { NewFilterLink } from "@/components/new-tag";
 import { CategoryLinks, Shell, SidebarNav } from "@/components/shell";
 import { getCategories, logos } from "@/lib/logos";
 import { site } from "@/lib/site";
@@ -49,6 +50,7 @@ export default function ApiPage() {
       sidebar={
         <>
           <SidebarNav current="api" />
+          <NewFilterLink dates={logos.flatMap((l) => (l.added ? [l.added] : []))} />
           <CategoryLinks categories={getCategories()} total={logos.length} />
         </>
       }

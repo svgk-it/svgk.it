@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { isNewLogo, type Logo } from "@/lib/logo-utils";
+import Link from "next/link";
+import { useEffect, useState, type CSSProperties } from "react";
+import { isNewLogo, NEW_SLUG, type Logo } from "@/lib/logo-utils";
 
 /**
  * The current time, read after hydration. The site is a static export, so "new" is decided in the
@@ -23,5 +24,61 @@ export function NewTag({ logo, now, className = "" }: { logo: Logo; now: number 
       <span aria-hidden>✿</span>
       new
     </span>
+  );
+}
+
+/** "new" in pastel shimmer, one bouncing span per letter (styles in globals.css). */
+export function CuteWord({ word }: { word: string }) {
+  return (
+    <span className="cute-text" aria-label={word}>
+      {word.split("").map((ch, i) => (
+        <span key={i} aria-hidden style={{ "--i": i } as CSSProperties}>
+          {ch}
+        </span>
+      ))}
+    </span>
+  );
+}
+
+function NewRow({ count, active }: { count: number; active: boolean }) {
+  return (
+    <>
+      <span className="flex items-center gap-2">
+        <span className="new-flower text-new" aria-hidden>
+          ✿
+        </span>
+        <CuteWord word="new" />
+        {active && <span className="size-1.5 shrink-0 rounded-full bg-new" aria-hidden />}
+      </span>
+      <span className="text-xs text-new">{count}</span>
+    </>
+  );
+}
+
+const newRowClass = (active: boolean) =>
+  `new-row mb-5 flex h-8 w-full items-center justify-between gap-3 rounded-lg px-3 text-left text-[13px] transition-colors hover:bg-new/10 ${
+    active ? "bg-new/10" : ""
+  }`;
+
+/** Sidebar filter in the gallery. Hidden until hydration, and when no logo is new. */
+export function NewFilterButton({ count, active, onSelect }: { count: number; active: boolean; onSelect: () => void }) {
+  if (count === 0) return null;
+  return (
+    <button type="button" aria-pressed={active} onClick={onSelect} className={newRowClass(active)}>
+      <NewRow count={count} active={active} />
+    </button>
+  );
+}
+
+/** Sidebar link on other pages, to the gallery filtered to new logos. */
+export function NewFilterLink({ dates }: { dates: string[] }) {
+  const now = useNow();
+  if (now === null) return null;
+  const count = dates.filter((added) => isNewLogo({ added } as Logo, now)).length;
+  if (count === 0) return null;
+  return (
+    <Link href={`/?c=${NEW_SLUG}`} className={newRowClass(false)}>
+      <NewRow count={count} active={false} />
+    </Link>
   );
 }

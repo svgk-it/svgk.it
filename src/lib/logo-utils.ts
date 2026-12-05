@@ -30,6 +30,9 @@ export function isThemed(asset?: Asset): asset is Themed {
   return typeof asset === "object" && asset !== null;
 }
 
+/** Gallery filter value (?c=new) for logos that still show the "new" tag. */
+export const NEW_SLUG = "new";
+
 /** How long a logo shows the "new" tag after its `added` date. */
 export const NEW_FOR_DAYS = 7;
 
