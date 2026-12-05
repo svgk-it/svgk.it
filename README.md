@@ -1,58 +1,65 @@
 # svgk.it
 
-A free, open source kit of SVG brand logos for developers. Search, copy as SVG, TSX, JSX or a data URI, download, or pull everything from a static JSON API.
+A free, open source kit of SVG brand logos for developers.
 
-**Missing a logo?** [Submit it here](https://github.com/svgk-it/svgk.it/issues/new?template=logo-request.yml), or add it yourself: see [CONTRIBUTING.md](CONTRIBUTING.md).
+**[svgk.it](https://svgk.it)** · [Request a logo](https://github.com/svgk-it/svgk.it/issues/new?template=logo-request.yml) · [Contribute](CONTRIBUTING.md)
 
 ## Features
 
 - Instant search (press `/`) and category filters, with shareable URLs (`?q=`, `?c=`, `?logo=`)
-- Light and dark versions where the brand has them, previewed side by side
+- Light and dark variants, previewed side by side
 - Wordmarks alongside icons
-- Copy as SVG, typed React component (TSX), JSX, data URI or URL
-- Static JSON API: `/api/v1/logos.json`, `/api/v1/categories.json`
-- Fully static: `pnpm build` writes a plain `out/` folder for any static host
+- Copy as SVG, TSX, JSX, data URI or URL, or download the file
+- Static JSON API with open CORS
 
-## Develop
+## API
 
-Needs Node 22.6 or newer and pnpm.
+| Endpoint | Returns |
+| --- | --- |
+| [`/api/v1/logos.json`](https://svgk.it/api/v1/logos.json) | Every logo, with its categories and SVG URLs |
+| [`/api/v1/categories.json`](https://svgk.it/api/v1/categories.json) | Every category, with its logo count |
+
+SVG files live under `/library/` (imported) and `/extra/` (contributed). All of them send `Access-Control-Allow-Origin: *`, so any site can fetch them.
+
+## Development
+
+Requires Node 22.6+ and pnpm.
 
 ```bash
 pnpm install
-pnpm dev
+pnpm dev        # http://localhost:3000
+pnpm build      # static export to out/
+pnpm preview    # build, then serve out/ with Wrangler as production does
 ```
 
 ## Updating the logos
 
-The collection comes from [svgl](https://github.com/pheralb/svgl) (MIT). To pull the latest:
+The collection is imported from [svgl](https://github.com/pheralb/svgl) (MIT):
 
 ```bash
 git clone --depth 1 https://github.com/pheralb/svgl.git ../svgl
 pnpm import:svgl ../svgl
 ```
 
-The script reads svgl's `src/data/svgs.ts` as a syntax tree (it never runs it), checks that every referenced file exists with exactly matching case, copies the SVGs to `public/library/`, and writes `src/data/logos.json` and `src/data/source.json` (with the upstream commit).
+The script parses svgl's `src/data/svgs.ts` without running it, checks that every referenced file exists with matching case, copies the SVGs to `public/library/`, and writes `src/data/logos.json` and `src/data/source.json` (with the upstream commit).
 
-Logos contributed to svgk.it directly live in `src/data/additions.json` and `public/extra/`. The import never touches them, and an addition with the same `id` as an imported logo replaces it.
+Logos contributed directly live in `src/data/additions.json` and `public/extra/`. The import never touches them, and an addition with the same `id` as an imported logo replaces it.
 
-## Deploy
+## Deployment
+
+The site runs on Cloudflare Workers Static Assets at `svgk.it`, configured in [`wrangler.jsonc`](wrangler.jsonc). No Worker code runs: Cloudflare serves the `out/` folder directly.
 
 ```bash
-pnpm build   # outputs to out/
+pnpm wrangler login   # once
+pnpm run deploy       # build and deploy to production
 ```
 
-Upload `out/` to Cloudflare Pages, Netlify, Vercel or GitHub Pages and point `svgk.it` at it.
-
-`public/_headers` adds `Access-Control-Allow-Origin: *` to the API and SVG files so other sites can fetch them. Cloudflare Pages and Netlify read that file; on other hosts, set the same header in their config.
-
-The repository URL in `src/lib/site.ts` drives every GitHub link and "Submit a logo" button.
-
-## Contributing
-
-Requests, new logos and fixes are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+- [`public/_headers`](public/_headers) sets CORS and cache headers for the API and SVG files.
+- Unknown paths get `out/404.html`.
+- The repository URL in [`src/lib/site.ts`](src/lib/site.ts) drives every GitHub link and "Submit a logo" button.
 
 ## License
 
-The code in this repository is [MIT](LICENSE). The logo collection is imported from svgl under its MIT license; see [NOTICE](NOTICE).
+The code is [MIT](LICENSE). The logo collection is imported from svgl under its MIT license; see [NOTICE](NOTICE).
 
-Every logo is a trademark of its owner. Inclusion does not imply endorsement. If you own a brand and want a logo changed or removed, open an issue.
+Every logo is a trademark of its owner. Inclusion does not imply endorsement. If you own a brand and want a logo changed or removed, [open an issue](https://github.com/svgk-it/svgk.it/issues/new?template=logo-fix.yml).

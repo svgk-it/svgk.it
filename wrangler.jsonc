@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // svgk.it is a static export: Workers Static Assets serves the `out/` folder.
+  // No Worker script runs. Deploy with `pnpm run deploy`.
+  "name": "svgk-it",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "routes": [{ "pattern": "svgk.it", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
+}
