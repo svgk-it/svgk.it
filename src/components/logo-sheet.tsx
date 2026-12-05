@@ -50,6 +50,8 @@ export function LogoSheet({ logo, onClose }: { logo: Logo | null; onClose: () =>
   const [color, setColor] = useState(TEXT_COLOR);
   const [tab, setTab] = useState<Tab>("code");
   const [size, setSize] = useState(512);
+  /** What is typed in the size field; `size` only takes values in range, so typing "300" passes through "3" and "30". */
+  const [sizeText, setSizeText] = useState("512");
   const [mono, setMono] = useState<{ file: string; svg: string; brand: string | null } | null>(null);
   const [monoError, setMonoError] = useState(false);
 
@@ -121,7 +123,11 @@ export function LogoSheet({ logo, onClose }: { logo: Logo | null; onClose: () =>
     const blob = rasterSvg()
       .then((svg) => drawSvg(svg, { size }))
       .then((canvas) => canvasToBlob(canvas, "image/png"));
-    await navigator.clipboard.write([new ClipboardItem({ "image/png": blob })]);
+    try {
+      await navigator.clipboard.write([new ClipboardItem({ "image/png": blob })]);
+    } catch (e) {
+      throw new Error(e instanceof DOMException && e.name === "NotAllowedError" ? "Browser blocked image copy" : "Copy failed");
+    }
   }
 
   async function exportFavicons() {
@@ -399,7 +405,10 @@ export function LogoSheet({ logo, onClose }: { logo: Logo | null; onClose: () =>
                     key={s}
                     type="button"
                     aria-pressed={size === s}
-                    onClick={() => setSize(s)}
+                    onClick={() => {
+                      setSize(s);
+                      setSizeText(String(s));
+                    }}
                     className={`h-7 rounded-full px-2.5 text-xs tabular-nums transition-colors ${size === s ? "bg-ink text-paper" : "bg-tile text-muted hover:text-ink"}`}
                   >
                     {s}
@@ -410,8 +419,13 @@ export function LogoSheet({ logo, onClose }: { logo: Logo | null; onClose: () =>
                     type="number"
                     min={16}
                     max={4096}
-                    value={size}
-                    onChange={(e) => setSize(Math.min(4096, Math.max(16, Number(e.target.value) || 16)))}
+                    value={sizeText}
+                    onChange={(e) => {
+                      setSizeText(e.target.value);
+                      const n = Number(e.target.value);
+                      if (n >= 16 && n <= 4096) setSize(Math.round(n));
+                    }}
+                    onBlur={() => setSizeText(String(size))}
                     aria-label="Size in pixels (longest side)"
                     className="w-14 bg-transparent text-ink tabular-nums outline-none"
                   />
