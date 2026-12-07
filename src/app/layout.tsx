@@ -8,9 +8,14 @@ const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"]
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: `${site.name} | SVG logo kit`, template: `%s | ${site.name}` },
+  title: { default: `${site.name}: free SVG brand logos for developers`, template: `%s | ${site.name}` },
   description: site.description,
-  openGraph: { title: site.name, description: site.description, url: site.url, siteName: site.name, type: "website" },
+  applicationName: site.name,
+  keywords: ["svg logos", "brand logos", "logo svg", "tech logos", "company logos", "react logo components", "svg icons", "logo api", "free logos", "dark mode logos"],
+  category: "technology",
+  openGraph: { title: site.name, description: site.description, url: "/", siteName: site.name, type: "website", locale: "en_GB" },
+  twitter: { card: "summary_large_image", title: site.name, description: site.description },
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
 };
 
 export const viewport: Viewport = { themeColor: "#0a0a0a", colorScheme: "dark" };

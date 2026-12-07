@@ -141,8 +141,8 @@ const itemClass = (active: boolean) =>
     active ? "bg-tile text-ink" : "text-muted hover:bg-tile hover:text-ink"
   }`;
 
-/** Category list for pages other than the gallery: each item links to the filtered gallery. */
-export function CategoryLinks({ categories, total }: { categories: Category[]; total: number }) {
+/** Category list for pages other than the gallery: each item links to its category page. */
+export function CategoryLinks({ categories, total, active }: { categories: Category[]; total: number; active?: string }) {
   return (
     <>
       <SidebarHeading label="Categories" count={categories.length} />
@@ -155,7 +155,7 @@ export function CategoryLinks({ categories, total }: { categories: Category[]; t
         </li>
         {categories.map((c) => (
           <li key={c.slug}>
-            <Link href={`/?c=${c.slug}`} className={itemClass(false)}>
+            <Link href={`/category/${c.slug}`} aria-current={active === c.slug ? "page" : undefined} className={itemClass(active === c.slug)}>
               <span className="truncate">{c.name}</span>
               <span className="text-xs">{c.count}</span>
             </Link>
@@ -166,7 +166,7 @@ export function CategoryLinks({ categories, total }: { categories: Category[]; t
   );
 }
 
-/** Category list for the gallery itself: buttons that filter in place. */
+/** Category list for the gallery itself: links to the category pages (for crawlers) that filter in place on a plain click. */
 export function CategoryButtons({
   categories,
   total,
@@ -190,10 +190,14 @@ export function CategoryButtons({
         </li>
         {categories.map((c) => (
           <li key={c.slug}>
-            <button
-              type="button"
-              aria-pressed={active === c.slug}
-              onClick={() => onSelect(active === c.slug ? null : c.slug)}
+            <a
+              href={`/category/${c.slug}`}
+              aria-current={active === c.slug ? "true" : undefined}
+              onClick={(e) => {
+                if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+                e.preventDefault();
+                onSelect(active === c.slug ? null : c.slug);
+              }}
               className={itemClass(active === c.slug)}
             >
               <span className="flex min-w-0 items-center gap-2">
@@ -201,7 +205,7 @@ export function CategoryButtons({
                 {active === c.slug && <span className="size-1.5 shrink-0 rounded-full bg-accent" aria-hidden />}
               </span>
               <span className="text-xs">{c.count}</span>
-            </button>
+            </a>
           </li>
         ))}
       </ul>

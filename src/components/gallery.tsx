@@ -31,7 +31,11 @@ export function Gallery({ logos, categories, footer }: { logos: Logo[]; categori
     /* eslint-disable react-hooks/set-state-in-effect -- syncing from the URL once on mount */
     if (q) setQuery(q);
     if (c && (c === NEW_SLUG || categories.some((x) => x.slug === c))) setCategory(c);
-    if (logo) setSelected(logos.find((l) => l.id === logo) ?? null);
+    if (logo) {
+      setSelected(
+        logos.find((l) => l.id === logo || categorySlug(l.title) === logo || l.aliases?.some((a) => categorySlug(a) === logo)) ?? null,
+      );
+    }
     /* eslint-enable react-hooks/set-state-in-effect */
   }, [categories, logos]);
 
@@ -64,7 +68,11 @@ export function Gallery({ logos, categories, footer }: { logos: Logo[]; categori
         if (now === null || !isFreshLogo(logo, now)) return false;
       } else if (category && !logo.categories.some((c) => categorySlug(c) === category)) return false;
       if (!q) return true;
-      return normalise(logo.title).includes(q) || logo.categories.some((c) => normalise(c).includes(q));
+      return (
+        normalise(logo.title).includes(q) ||
+        Boolean(logo.aliases?.some((a) => normalise(a).includes(q))) ||
+        logo.categories.some((c) => normalise(c).includes(q))
+      );
     });
   }, [logos, deferredQuery, category, now]);
 
@@ -202,17 +210,22 @@ export function Gallery({ logos, categories, footer }: { logos: Logo[]; categori
           <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-5">
             {results.map((logo) => (
               <li key={logo.id} className="tile">
-                <button
-                  type="button"
-                  onClick={() => setSelected(logo)}
-                  className="group w-full rounded-[20px] bg-paper p-2 text-left shadow-raised transition-colors duration-150 hover:bg-tile"
+                <a
+                  href={`/logo/${logo.id}`}
+                  onClick={(e) => {
+                    // A plain click opens the sheet in place; new-tab clicks and crawlers get the logo's page.
+                    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+                    e.preventDefault();
+                    setSelected(logo);
+                  }}
+                  className="group block w-full rounded-[20px] bg-paper p-2 text-left shadow-raised transition-colors duration-150 hover:bg-tile"
                 >
                   <span className="dots relative grid aspect-[4/3] place-items-center rounded-xl bg-tile transition-colors duration-150 group-hover:bg-tile-hover">
                     {/* Plain <img> on purpose: third-party SVGs stay sandboxed and are lazy-loaded. */}
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={resolveAsset(logo.route, "dark")}
-                      alt=""
+                      alt={`${logo.title} logo`}
                       loading="lazy"
                       decoding="async"
                       className="size-11 object-contain transition-transform duration-200 ease-out group-hover:scale-110 motion-reduce:transition-none"
@@ -224,10 +237,13 @@ export function Gallery({ logos, categories, footer }: { logos: Logo[]; categori
                     </span>
                   </span>
                   <span className="flex items-baseline justify-between gap-2 px-1.5 pb-1 pt-2.5">
-                    <span className="truncate text-sm font-medium">{logo.title}</span>
+                    <span className="truncate text-sm font-medium">
+                      {logo.title}
+                      {logo.aliases?.length ? <span className="font-normal text-muted"> ({logo.aliases[0]})</span> : null}
+                    </span>
                     <span className="shrink-0 text-xs text-muted">{logo.categories[0]}</span>
                   </span>
-                </button>
+                </a>
               </li>
             ))}
           </ul>

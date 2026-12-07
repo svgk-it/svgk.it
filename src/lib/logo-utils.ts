@@ -6,6 +6,8 @@ export type Asset = string | Themed;
 export interface Logo {
   id: string;
   title: string;
+  /** Other names for the brand (for example a former name after a rebrand), used in search and SEO. */
+  aliases?: string[];
   categories: string[];
   url: string;
   route: Asset;

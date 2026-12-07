@@ -4,9 +4,18 @@ import { NewFilterLink } from "@/components/new-tag";
 import { CategoryLinks, Shell, SidebarNav } from "@/components/shell";
 import { requestLogoUrl } from "@/lib/contribute";
 import { getCategories, logos, sourceInfo } from "@/lib/logos";
+import { siteOgImage } from "@/lib/og";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = { title: "About" };
+const description = `Where the ${logos.length} svgk.it logos come from, how you can use them, and how to add or fix a logo. Open source and MIT licensed.`;
+
+export const metadata: Metadata = {
+  title: "About the free SVG logo kit",
+  description,
+  alternates: { canonical: "/about" },
+  openGraph: { title: `About the free SVG logo kit | ${site.name}`, url: "/about", siteName: site.name, type: "website", description, images: [siteOgImage] },
+  twitter: { card: "summary_large_image", title: `About the free SVG logo kit | ${site.name}`, description, images: [siteOgImage] },
+};
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (

@@ -3,9 +3,18 @@ import { Footer } from "@/components/footer";
 import { NewFilterLink } from "@/components/new-tag";
 import { CategoryLinks, Shell, SidebarNav } from "@/components/shell";
 import { getCategories, logos } from "@/lib/logos";
+import { siteOgImage } from "@/lib/og";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = { title: "API" };
+const description = `A free JSON API with open CORS for ${logos.length} SVG brand logos: every logo with its categories, brand URL and light, dark and wordmark files. No key needed.`;
+
+export const metadata: Metadata = {
+  title: "Logo API: free JSON API for SVG brand logos",
+  description,
+  alternates: { canonical: "/docs" },
+  openGraph: { title: `Logo API: free JSON API for SVG brand logos | ${site.name}`, url: "/docs", siteName: site.name, type: "website", description, images: [siteOgImage] },
+  twitter: { card: "summary_large_image", title: `Logo API: free JSON API for SVG brand logos | ${site.name}`, description, images: [siteOgImage] },
+};
 
 const example = logos.find((l) => l.wordmark && typeof l.route === "object") ?? logos[0];
 
@@ -71,9 +80,10 @@ export default function ApiPage() {
               <Code>dark</Code> URLs. The light file is for light backgrounds.
             </p>
             <p>
-              Optional fields: <Code>added</Code> and <Code>updated</Code> are dates (YYYY-MM-DD). <Code>history</Code> lists
-              earlier artwork, newest first, each with the date it was in use <Code>until</Code> and its own{" "}
-              <Code>route</Code> and <Code>wordmark</Code>.
+              Optional fields: <Code>aliases</Code> lists other or former names for a brand. <Code>added</Code> and{" "}
+              <Code>updated</Code> are dates (YYYY-MM-DD). <Code>history</Code> lists earlier artwork, newest first,
+              each with the date it was in use <Code>until</Code> and its own <Code>route</Code> and{" "}
+              <Code>wordmark</Code>.
             </p>
           </Endpoint>
 

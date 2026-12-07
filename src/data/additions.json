@@ -829,5 +829,27 @@
       "dark": "/extra/rocket-chat-wordmark-dark.svg"
     },
     "added": "2026-12-05"
+  },
+  {
+    "id": "cursor",
+    "title": "Grok Build",
+    "aliases": [
+      "Cursor"
+    ],
+    "categories": [
+      "Software",
+      "AI"
+    ],
+    "url": "https://grok.com/product/build",
+    "route": {
+      "light": "/extra/grok-build-light.svg",
+      "dark": "/extra/grok-build-dark.svg"
+    },
+    "wordmark": {
+      "light": "/extra/cursor-wordmark-light.svg",
+      "dark": "/extra/cursor-wordmark-dark.svg"
+    },
+    "brandUrl": "https://cursor.com/brand",
+    "updated": "2026-12-07"
   }
 ]

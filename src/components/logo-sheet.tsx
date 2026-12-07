@@ -221,7 +221,10 @@ export function LogoSheet({ logo, onClose }: { logo: Logo | null; onClose: () =>
                 </h2>
                 <NewTag logo={logo} now={now} className="shrink-0" />
               </div>
-              <p className="truncate text-xs text-muted">{logo.categories.join(", ")}</p>
+              <p className="truncate text-xs text-muted">
+                {logo.categories.join(", ")}
+                {logo.aliases?.length ? ` · Also ${logo.aliases.join(", ")}` : ""}
+              </p>
             </div>
             <div className="flex shrink-0 items-center gap-2">
               {hasWordmark && (
